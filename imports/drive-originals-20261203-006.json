@@ -1,0 +1,404 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-porteur-de-mort-artillerist-02.png",
+      "sha256": "dcbf0e7c7c2dfdcdda32b0f289ad10a4804ba396fbbe70ff1d03bb056aa1d80d",
+      "bytes": 2744544
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-danoran-fusilier-02.png",
+      "sha256": "a57cb6dfcfe6b53516e49369ff4aa8e11d14242ec600cbf4a1e91128c0dce36a",
+      "bytes": 2346759
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-talus-flow-01-b700192b9f31.png",
+      "sha256": "b700192b9f31712166a83c35a4362e53a6619394a6c591c8dbe4a67417921604",
+      "bytes": 3138872
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swarmofsluaghs-tob1-2023-03-8327de52aa55.png",
+      "sha256": "8327de52aa55e89ee5fef006f004038000f2ba5e494782fec70c62a12aa01d8f",
+      "bytes": 2747465
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-danoran-sailor-01.png",
+      "sha256": "77ba4d62cdd3596348044bee59f2f59925bfe0de2969085986d8c26b756dfe12",
+      "bytes": 2338957
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-porteur-de-mort-sniper-01.png",
+      "sha256": "b289bc24eeda656798f26179abde20a5a2723d1fcce94a3c689785a160238947",
+      "bytes": 2528290
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-porteur-de-mort-artillerist-03.png",
+      "sha256": "177d3abb8ad9ff7335f43debaec2e0e7c06d15e9b9e1a92fc56d8eaa23205c17",
+      "bytes": 2777341
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-talus-flow-02-638005a7eae7.png",
+      "sha256": "638005a7eae74885ab7f8be3a78fa1986bcc83cdc1ffd544867fde1d65c36dc2",
+      "bytes": 3787029
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-porteur-de-mort-artillerist-01.png",
+      "sha256": "c2009cff96790ad7a20e00bcbb211111578e2dc3e2268e5bc387192833c99c89",
+      "bytes": 2918296
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swarmofmanabanescarabs-tob1-2023-02-a040ccb53840.png",
+      "sha256": "a040ccb53840662e7a8a04271a2e0d5d63c1e8ad09bcd88c5c7dd060d9e156de",
+      "bytes": 3001498
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swarmofmanabanescarabs-tob1-2023-01-fe782dfe0318.png",
+      "sha256": "fe782dfe03182ecfc3d60331d93197198111eff8514616eeeb8a5f4ae2b2addb",
+      "bytes": 3057460
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-wriggling-dread-01.png",
+      "sha256": "b0a511af784ff367caa6a6e2c6f7a0c553fb203667871a4cb7caee194984c471",
+      "bytes": 2463215
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-danoran-fusilier-01.png",
+      "sha256": "e6e49d7b6e36849ffb9c682fb5d753703d8245b5c4276181b02145b62d4f091a",
+      "bytes": 2574864
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-wriggling-dread-03.png",
+      "sha256": "6e043b782efe385a01182f99980765af47c53ac81c0fdb3ba6a76d63fbcb25e3",
+      "bytes": 2674792
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swarmofsluaghs-tob1-2023-01-803cd4b7f84a.png",
+      "sha256": "803cd4b7f84abe46c917bd7575ab8d526b9ac0cd571b2ba8664d83238bb5add2",
+      "bytes": 2566416
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-angus-perasmus-01.png",
+      "sha256": "5a12ad37f1c0c7750aba1cdf9a68ecddcc3b2b7807d9a3c3a9dfb353be42c620",
+      "bytes": 2563620
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swarm-of-compsognathus-03-c512ca1cbf77.png",
+      "sha256": "c512ca1cbf77046cd9093e7e27d65628ba5c98bddd4a844a6b01fc2def95b0f5",
+      "bytes": 3306078
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-wriggling-dread-02.png",
+      "sha256": "c8b0dbe18553b7520f4a1f443c1789e6f1fc8afc878b062fc491294d1dde7d5e",
+      "bytes": 2662674
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swarm-of-compsognathus-02-a36d1f3ada1a.png",
+      "sha256": "a36d1f3ada1afbb9fc234ea2ad3a59202b476e8735df30a169fa6d61f7c4570a",
+      "bytes": 2769750
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swarm-of-compsognathus-01-f8d50156ee0a.png",
+      "sha256": "f8d50156ee0a2b99ce129b657a7f02d1838ab58d6be70dfe662c59d7e485635f",
+      "bytes": 3451286
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-serafima-grandis-04.png",
+      "sha256": "84800b77d54db1501fb6ed1f86c4741a1478eff81706b95d77e754b1f9dd31b6",
+      "bytes": 3435263
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-wriggling-dread-04.png",
+      "sha256": "2295310f4e987fe1b1b9e5a05e4d680b454b3017198d085b29887407b69e06eb",
+      "bytes": 2713708
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swarm-ice-borers-01-ee7389d3dcb2.png",
+      "sha256": "ee7389d3dcb2c6deebae2e8ba3e438ed53bd99e9ad73c4b37d162b321e4475b8",
+      "bytes": 2541954
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-master-chief-faradio-04.png",
+      "sha256": "eb1a3f3986aa5617d4ed6dfb405eb5a7801bf2b621a84698025c97781dc748ee",
+      "bytes": 3076980
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swarm-biting-gnat-02-390a09433b52.png",
+      "sha256": "390a09433b52f5c75aba21d7078ccf72ef394cb1c4c48a3ee2be6cad677ef8cb",
+      "bytes": 2192945
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swarm-biting-gnat-01-41bb5e8c160a.png",
+      "sha256": "41bb5e8c160ac81e693ac43eedf933d18fc1b9be3cd2d4084ebcbfba7fe5f670",
+      "bytes": 2354450
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swamp-lily-01-293f8b21e2ae.png",
+      "sha256": "293f8b21e2ae4e2570c8b884275d8d7daebf69fde5c3163c21f714ee0131777f",
+      "bytes": 2773980
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swamp-lily-03-aee762fade56.png",
+      "sha256": "aee762fade564a5351f51b7d7cd154969d6aca7d758feebce3abb9c4a28bb258",
+      "bytes": 2568248
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-master-chief-faradio-03.png",
+      "sha256": "080097be7185ad756f593eb8b5426d9a06f3f206c3830bb8232cced0e1c49a11",
+      "bytes": 2413143
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-serafima-grandis-03.png",
+      "sha256": "c657625b14a6d4c6759d585355a9ce804ffda38565eb026cad213a1b8c8f2bda",
+      "bytes": 2719376
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swamp-lily-02-0c2830ef4455.png",
+      "sha256": "0c2830ef445515c70cfa6b732641a68112ae3f7930e2da2c37081316cbced111",
+      "bytes": 2399289
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-le-grand-patron-04.png",
+      "sha256": "9c071c3cd6e3eba9f657c0fff1af835abb0bef75f8f5027927ede797878669c7",
+      "bytes": 3127935
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-master-chief-faradio-02.png",
+      "sha256": "d373d3e784f766addc9dee5dc44cdfe1953fbfc14be6cc487a0e8d2a387bf7c0",
+      "bytes": 2703565
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-storm-lord-03-fa51c264bedd.png",
+      "sha256": "fa51c264bedd1fa2bc09688f47055b785675fd1539e477424f4b50eb48858639",
+      "bytes": 2755322
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-suturefly-02-9d15a1981362.png",
+      "sha256": "9d15a1981362829412a4b644b14e300f868a4589b12a4602bfbc94d7c338ac20",
+      "bytes": 2481822
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-suturefly-04-47b5fba2c619.png",
+      "sha256": "47b5fba2c619d01db39c016e58c4675ac4239d44c0c94b5e855f7285b1f1980e",
+      "bytes": 2734271
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-le-grand-patron-03.png",
+      "sha256": "399a0ffecc5402a110c899b88b94d1127171c05da8e2ccad7ac34646a802854a",
+      "bytes": 2865017
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-zombie-horde-04.png",
+      "sha256": "f1b552a4465a2f1b49f8b58b64a1e682b51613275ee8079a90aa9593e415ab24",
+      "bytes": 2947551
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-suturefly-01-8ffe56d4e4b7.png",
+      "sha256": "8ffe56d4e4b77e730e5d9dcbe2c96ec9923c28f1b18dd8004e79ecc51580c223",
+      "bytes": 2618191
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-stygian-fat-tailed-scorpion-02-af2e7ef75143.png",
+      "sha256": "af2e7ef75143ab1692e3f3ebefd807f90bbd51446785c1593078deaef15b8d5b",
+      "bytes": 2429023
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-storm-lord-01-6fbe611f2851.png",
+      "sha256": "6fbe611f2851ed3931976a66d9a1e4cafa8da33f31effc9c72a988ab4bf77c5f",
+      "bytes": 2651600
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-le-grand-patron-02.png",
+      "sha256": "39aa0f129c39486c682ba3da98fe861413c4488b554aaa1043714c7c69b77035",
+      "bytes": 3094564
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-master-chief-faradio-01.png",
+      "sha256": "eb41b69ef8553740909ebb55193f8e628dda3b28ed923dee2050687e9a845a0a",
+      "bytes": 2853054
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-serafima-grandis-02.png",
+      "sha256": "bf28e6275e47f6ea5eb70edf8308984e414cd6574208a8e41e1cd591dd232846",
+      "bytes": 3523468
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-elfaivar-levy-soldier-04.png",
+      "sha256": "7cfd1b5f5f1599fc2c3e0a4cf7743bf386c2e02c1a46613bdc9e818067c644f5",
+      "bytes": 3080098
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-stegosaurus-a5e-02-6682c9a638c3.png",
+      "sha256": "6682c9a638c3d964e67062227563be60e3c808250632688d660ade1de6fc520a",
+      "bytes": 3033608
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-stained-glass-moth-02-1f664f89ee7b.png",
+      "sha256": "1f664f89ee7b8f136b07abc9a3082a2e2f787c76575b46ad39b6f120627764bc",
+      "bytes": 2711214
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-zombie-horde-03.png",
+      "sha256": "2936add16062a045e37f2bc38ad77cd8703519dae4d6abb31c3d6b21ebc31811",
+      "bytes": 2825645
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-spy-03-48382f86e210.png",
+      "sha256": "48382f86e210263d7fe2e607cff09f24f08a2be7bd1ca74da4e6fd205d3c598f",
+      "bytes": 2422804
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-golden-legionnaire-03.png",
+      "sha256": "14851209f79ed5248f13080bc9ea73eebf6dce6c32838930370b26f1b0b51192",
+      "bytes": 3137090
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-le-grand-patron-01.png",
+      "sha256": "f32531f0ddba09e1c10b97b3297a84209f92ac6825d196647ec15d7d5362d079",
+      "bytes": 2942956
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-spider_giant_wolf_bf-04-d92d40767ce2.png",
+      "sha256": "d92d40767ce2292b7c38834cd188d767f3c6a78cdda7f2518de564b0de0f7db9",
+      "bytes": 3435536
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-spider_giant_wolf_bf-02-ef2663272c2d.png",
+      "sha256": "ef2663272c2df86de09bf4c49ba891d88f63373fc8a59394602599a6b6ddec40",
+      "bytes": 3204168
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-serafima-grandis-01.png",
+      "sha256": "e8b35f8898ec672cdfc5adfaed8490ee582144abcc69783a59936a9b11754395",
+      "bytes": 2766976
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-golden-legionnaire-04.png",
+      "sha256": "f005ace05853f2a6d15696a2088485baea7467d1e5abbc62459eaafc4af9348c",
+      "bytes": 3427348
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-clergy-armsman-04.png",
+      "sha256": "819506efd604ac395d9e135ce6317299b0195ce8225094ebdeada20af548736b",
+      "bytes": 3119480
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sootwing-04-acfd47e5d001.png",
+      "sha256": "acfd47e5d0019c88ba921a606ed962fa47a3b8b37d366504472116898e0a9b7a",
+      "bytes": 2927334
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-spider_giant_bf-01-b609bc1ba00b.png",
+      "sha256": "b609bc1ba00b2c41c29226c3fc2bd8e3a042347fc76378766adb2c85220f9a10",
+      "bytes": 2979781
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-spark-mephit-a5e-01-1eb9695b5306.png",
+      "sha256": "1eb9695b5306ce44caffc817eeaec8d010790e203f82d128ad6418f37a279f25",
+      "bytes": 2473688
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-elfaivar-levy-soldier-03.png",
+      "sha256": "d20f2008630ceef197d7096b6075ec1098eea3c13fb42081647aa31d3b721bc5",
+      "bytes": 2469013
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-pemberbot-03.png",
+      "sha256": "6b5335f061630656ba26a2d5bca0215f98a7657d6081aa1e0f39a561f131af94",
+      "bytes": 2599034
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-pemberbot-04.png",
+      "sha256": "9b6d437585b2a386d5886fc3fdd3d706d390df87cf0bbef7f6bbdf6a269c5bf0",
+      "bytes": 2981321
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-zombie-horde-02.png",
+      "sha256": "fe3b15340b0bd7f5226ca0be113f6c103577514ac52e7a4da9e3a2308b9bd078",
+      "bytes": 2675413
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-spider_giant_bf-02-4c08569a3aad.png",
+      "sha256": "4c08569a3aad51bee5b7207dcb1f7e433fd71bbc1d2334dfac0d5d8a65596dca",
+      "bytes": 2666009
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-slithy-tove-02-109a67dafb13.png",
+      "sha256": "109a67dafb13b8c6c1a1877fa5f3354428bf18e55d4173fade6ca702696e7aee",
+      "bytes": 2842053
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-pemberbot-02.png",
+      "sha256": "a7b49d7b3e9c838289ea3b4492dfe16bb10d27ae80dc4ba48d793454135dbc22",
+      "bytes": 2728720
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sootwing-01-d1b72161fb90.png",
+      "sha256": "d1b72161fb90704071e07381845c544cd755f52e965286af87e3c77db5805a1f",
+      "bytes": 2873647
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-golden-legionnaire-01.png",
+      "sha256": "34d55da9057f836b513dad0c11bad514759664a5a819acd6590344502be2ea51",
+      "bytes": 2749698
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-soldier-squad-a5e-02-6f3847b1dfbd.png",
+      "sha256": "6f3847b1dfbdb66ffd94fe624211bd666f359ee3c42044c260f969dc2ba26b0d",
+      "bytes": 2689830
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-clergy-armsman-03.png",
+      "sha256": "06a073cc5f80d6fab3409c911d63e348f395f7421f6cb8d94fb2c8705b07032c",
+      "bytes": 2567521
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-soldier-squad-a5e-03-b8ea1459176d.png",
+      "sha256": "b8ea1459176dc78e6121d017a134d618ce69be5d5d728f79db64d1772f5515f5",
+      "bytes": 2866358
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sootwing-02-2406a86cf7aa.png",
+      "sha256": "2406a86cf7aa49bd58fd5db7b5a744def13f6c1b2590abc444419731371f3688",
+      "bytes": 3044259
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-soldier-squad-a5e-01-e3824481b150.png",
+      "sha256": "e3824481b150345d415f4b8a027d3d2fd76ab13419ea34b1937371e8be2c2c7e",
+      "bytes": 2718235
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-elfaivar-levy-soldier-02.png",
+      "sha256": "ec0a311b4e9ea9e7a83aae007cbcfd3a138adfc028fc7b41bc06705ff62f0f9f",
+      "bytes": 2791473
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-zombie-horde-01.png",
+      "sha256": "e5948fcd2b2ae3abcfcc51e196c05c8f3c71de5349b13e6e323f4b5e0c692398",
+      "bytes": 2848445
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-golden-legionnaire-02.png",
+      "sha256": "98c36bb78cb96edf8028f2bb75c87b0b4d576a1fe7369ee5a601c263c81aec8b",
+      "bytes": 3062660
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-skeletal-warhorse-a5e-04-f351cdcc3b76.png",
+      "sha256": "f351cdcc3b7669d8feb432e1e596fc9a60d06aab986cb8c7014900df690fbda4",
+      "bytes": 2539617
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-skeletal-tyrannosaurus-rex-a5e-04-cd9dfb47a3c3.png",
+      "sha256": "cd9dfb47a3c3854450ce39a59a17b956f5a757aa0f1820fd4ce3e0d171dc9aca",
+      "bytes": 2797098
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-slithy-tove-01-dc9f791e7680.png",
+      "sha256": "dc9f791e7680cab92a09f90b2c89dc77a8fa6444f62eaf60d0f42cf6a2950459",
+      "bytes": 2607267
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-skeletal-warhorse-a5e-02-9809baf8f74c.png",
+      "sha256": "9809baf8f74c8b9732c628ba24adeff3d9dbdcb8dff7f77a464483c82d849146",
+      "bytes": 2882825
+    }
+  ]
+}
