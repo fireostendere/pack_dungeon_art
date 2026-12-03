@@ -1,0 +1,389 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-danoran-lookout-02.png",
+      "sha256": "ec7990dba5b8f29d5dfe5a6922f1b456d7c5a42bb11c56d45ccb9aef88c00f07",
+      "bytes": 2534342
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-danoran-lookout-03.png",
+      "sha256": "b42d205944905f78bc4c94fccff58eb367f5217d0d43e98e8c9e3138fbd2cc74",
+      "bytes": 2609925
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-stygian-fat-tailed-scorpion-04-5b5e2db34162.png",
+      "sha256": "5b5e2db3416225637f9330c7864948dc962dfd74bdb8728233099dd4f320e0da",
+      "bytes": 3042192
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-bleak-lantern-golem-03.png",
+      "sha256": "4f32dbf0fc407ec93436767b10b4f4284ba1732bfe80fed2e8a1117e54a7c251",
+      "bytes": 3145381
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-bleak-lantern-golem-02.png",
+      "sha256": "f76b111a76863de96e1602ac0560cc20860b70e4fc47b9422d2e307361ccbd71",
+      "bytes": 2736600
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-psoglav-tob1-2023-02-ac1cc42c3116.png",
+      "sha256": "ac1cc42c31168de272eaa4c19d60136cf6e45bc0ebcfbfddb5f1a90843203d4c",
+      "bytes": 2631905
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-danoran-lookout-01.png",
+      "sha256": "f621d9683d0c7f49382c8692b821ed26f3aeb9ac865bc97eee7930fb7bc40045",
+      "bytes": 2517771
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-wraith-assassination-horde-04.png",
+      "sha256": "4f06819b76f7e91c09ccd0d316b2a66676d7322d1284635ef9e4a76b430517e4",
+      "bytes": 3123187
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swarm-swamp-slirghs-04-6877f0c5e36e.png",
+      "sha256": "6877f0c5e36e0b2ff2d360035700147868cbb8b3f08f1ccfc13ee8671db1d0f8",
+      "bytes": 3050497
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-wraith-assassination-horde-01.png",
+      "sha256": "f7638fd54e5827a80e63b9700971ebe63a22afc9ba21c27950821f6a58fb3bd7",
+      "bytes": 2931714
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-draconic-witchoil-golem-01.png",
+      "sha256": "31b764628dcdd6313ec04282d583d6a5ed7717d8ca014e3ba81f33cb8fff1111",
+      "bytes": 2635679
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swarm-swamp-slirghs-03-cae9270e032e.png",
+      "sha256": "cae9270e032eed5420ecbbf52ce010c976b4f99b67268b2a2ef0c1f8f7bb6f38",
+      "bytes": 3062606
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-wraith-assassination-horde-03.png",
+      "sha256": "184011c28bac787320bc84a20f787c6f32384ed309b95f29a5afeef51d277571",
+      "bytes": 3079842
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-psoglav-demon-03-93d601326945.png",
+      "sha256": "93d601326945c72e94a69405fbffd6284a3322229b146d7dda12f2e205b06b4d",
+      "bytes": 2335646
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-wraith-assassination-horde-02.png",
+      "sha256": "943fe060f7ed0b5e035df710bbaa131d0b6e8a47ca0f4ce89664d41d64095db5",
+      "bytes": 3104716
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-obscurati-squad-04.png",
+      "sha256": "3bd39fa6cd0e25a6208e612fd0b502ecbbb763e305e2a8367b7786afe2cbb384",
+      "bytes": 2929353
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-wendigo-02-cb584854b639.png",
+      "sha256": "cb584854b639a97e240915821f5dc05079095e2aa1f7927af271a1b5b41cc942",
+      "bytes": 2843714
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-bleak-lantern-golem-01.png",
+      "sha256": "453af38881218b066c771c248e51d3fe1904c38b0540da8b12f7f0a79bcf44b9",
+      "bytes": 2654417
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-the-flesh-03-a8af07c35c70.png",
+      "sha256": "a8af07c35c70011db80dfa957f4ae3153a3ce997c4d14d3d68fca7cbb9234efe",
+      "bytes": 2540045
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-the-flesh-02-76fd1afc3396.png",
+      "sha256": "76fd1afc33960608762c0f0c7a557f14d1d6d40eb840d122178acfec4e3a4a42",
+      "bytes": 2385411
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-the-flesh-01-074ed5a0d964.png",
+      "sha256": "074ed5a0d964441e93d0ad573c3f72843ee34786126f86cb4be8f2951e7df0b2",
+      "bytes": 2770081
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-obscurati-squad-03.png",
+      "sha256": "51e7a2b880c8b0dc9896b627f17ce4fa626216a27ef278bb7e2cfd5c93c1731c",
+      "bytes": 3118271
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tendrilpuppet-tob1-2023-03-1306a5643bc7.png",
+      "sha256": "1306a5643bc73f5ab76f8b738ab2be1d7e986d4b13517e559356b8066165a607",
+      "bytes": 2675778
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-obscurati-squad-02.png",
+      "sha256": "87271809772484bcbb5b53576cdd4b35479235cd1c078cfdec95015e401e6afb",
+      "bytes": 2642648
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-bleak-gate-killer-03.png",
+      "sha256": "faae3768039e72f0e8e93b76dbc8c97a49e43ec832317be3d953b873c5d9d060",
+      "bytes": 2610876
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-bleak-gate-killer-04.png",
+      "sha256": "5478f0d89c5635acef267ba681ab848eff6ca61f098ab4175d5312348530682c",
+      "bytes": 2803003
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swarm-swamp-slirghs-01-f6f6aa424f9e.png",
+      "sha256": "f6f6aa424f9e3ef314efa16ff4724e51fe94426ca4871eb946712a1c3b806817",
+      "bytes": 3154143
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-the-barbed-02-d3da9aa104a0.png",
+      "sha256": "d3da9aa104a0752dbd8be804b98d088b35d8bb83164835ebc0aa7c5a8c13386f",
+      "bytes": 2260332
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-the-barbed-01-83a283957643.png",
+      "sha256": "83a283957643fdc2de785035ee6c5e1ea7a4a39ee19ec9a81ca428671996ee09",
+      "bytes": 2815777
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-the-barbed-03-f260e02af51a.png",
+      "sha256": "f260e02af51a8c17b2e53fa719806e247278422ae711fdebcd8c49c11099eb41",
+      "bytes": 2560519
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-wendigo-03-41b984df7be6.png",
+      "sha256": "41b984df7be697fb3be7d828d964f222653d113a5b12ea25b8f9addef20e325f",
+      "bytes": 2792801
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-professor-bugge-03.png",
+      "sha256": "af9db06a342e50870f51a6c825db9d3c739acd3d9d9565a1b197ac12356aff2f",
+      "bytes": 2516639
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-professor-bugge-04.png",
+      "sha256": "4f3b44dc0c31d0d0743b214b1e09a95f89609280581ce378d2852f428104b4ad",
+      "bytes": 2785952
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tendrilpuppet-tob1-2023-02-dac4bde27fdd.png",
+      "sha256": "dac4bde27fdd85fb3d5f282de5fdfe72c0e30facfb22a1cc0dbb78094b644f0b",
+      "bytes": 2452119
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swarm-swamp-slirghs-02-3b9281445687.png",
+      "sha256": "3b9281445687beff808f79a6f5585668c76df2daa01d9f17b419d6bc1d557b50",
+      "bytes": 2971599
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-bleak-gate-killer-02.png",
+      "sha256": "6695acf2769b32a53354d883f874e7664278a653ee089424d5ea8adc7dd3d9d6",
+      "bytes": 2536222
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tendrilpuppet-tob1-2023-01-c3f07e16a0b2.png",
+      "sha256": "c3f07e16a0b2d458cef32be06a73c9cf9c69fc5a288bfdf101ccb13d6756c9c8",
+      "bytes": 2963334
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-wendigo-01-23417e8bc99b.png",
+      "sha256": "23417e8bc99b3e6db7874e7b8fe66691aac06f4e0ca2034dce873ebaf18197f3",
+      "bytes": 3035475
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-professor-bugge-02.png",
+      "sha256": "a632f129d4998724257e3178dee7fb9b74be777c5d1a41af7684b1b20b4cb43f",
+      "bytes": 2525569
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-psoglav-tob1-2023-04-06f4086e39fd.png",
+      "sha256": "06f4086e39fd21f5cb2550f9207c559ac376e07977a9a004ec0e2bbea7cffed1",
+      "bytes": 2401752
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-psoglav-demon-01-1e41755412ea.png",
+      "sha256": "1e41755412eab82ef92c024930e15e2635ec25f535738f6d382f7e9336a34cf0",
+      "bytes": 2649151
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-dread-wight-04.png",
+      "sha256": "ae4d6c00f6165a451af3225cdd4dbe795d8062bb3927fdf43cdda5cd34c2d1b5",
+      "bytes": 2447320
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-bleak-gate-killer-01.png",
+      "sha256": "244c1677a17a7b20360c9f719b913107a8c5358b5ee62532a8d90353947e14de",
+      "bytes": 2374047
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-dread-wight-03.png",
+      "sha256": "29c8681f7d37687f95b633090171441e669d7121a3b42dcc4e5b0d92ffd0a067",
+      "bytes": 2291927
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-dread-wight-02.png",
+      "sha256": "bed2f4c4db153e63aee81d62ee47a753abc1a4aea7424f3e24a08e0f650e1934",
+      "bytes": 2472376
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-wendigo-04-e11279adc066.png",
+      "sha256": "e11279adc0664087d6c0199ebbc6f7d501da515246d6b4c1dc9d750facdf52ac",
+      "bytes": 2840325
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-obscurati-squad-01.png",
+      "sha256": "6a1d95964ac47723fe2a638044da178663e4887171a2ceca1793f9822c4c7fb5",
+      "bytes": 2682967
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-dread-wight-01.png",
+      "sha256": "b64e640580ef2d6035b4f36a61027a65989d89f7d04aa8079d52ab6fd23406b7",
+      "bytes": 2253371
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-exoskeletal-ettercap-gang-03.png",
+      "sha256": "c5d55856264c6463de6bcde29f59cefd0a4b9768fc090fb1231acf6a75ccbd5d",
+      "bytes": 3146230
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-exoskeletal-ettercap-gang-04.png",
+      "sha256": "09112c5d4857fad07f30dd26922c9a6e41de1dffa6b418b1af6309c6def2e39d",
+      "bytes": 3439254
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-psoglav-demon-04-fe3203235d16.png",
+      "sha256": "fe3203235d1616178aa333866f7b7f881a08de5605fdf641541d7616bbca8017",
+      "bytes": 2672557
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-psoglav-demon-02-059147f48ce8.png",
+      "sha256": "059147f48ce8509d3f7b5219f9b50b792d0fda5fdb45922c8267d9fb01e90da4",
+      "bytes": 2693944
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-psoglav-tob1-2023-01-1488aa608858.png",
+      "sha256": "1488aa6088589541e966742c1e2e61b8216a894c2cdeb49a2abfd5d6ed9f4093",
+      "bytes": 2845046
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-exoskeletal-ettercap-gang-02.png",
+      "sha256": "85769b76e8268a9860aaa41f86cc1707933694dd85fe8fea0d43f329be0cd944",
+      "bytes": 3257364
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-hivebound_bf-04-caa8210529ad.png",
+      "sha256": "caa8210529ad0e21c74b681d744b8f1c17937148197f557294d3fbb97614be2e",
+      "bytes": 2451355
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-hivebound_bf-03-bb708193aa8e.png",
+      "sha256": "bb708193aa8e7bba6ae3b5eeae548bd395727ca2de7b69487fac54df4caf76d8",
+      "bytes": 2235613
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-hivebound_bf-01-cf33172317b8.png",
+      "sha256": "cf33172317b87816bb9bb2957a5757d755d843ea52f7881e2aba4973d3a54cd5",
+      "bytes": 2319401
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-ghost-council-detachment-04.png",
+      "sha256": "8872c5cb1d87224b2ae419fde99f4460f390650bb80dc830f6a9c9bf2bbc29f4",
+      "bytes": 2917534
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-professor-bugge-01.png",
+      "sha256": "1d2c9b4fb66eb0ce8885e3ba776a1980b87d460dd502863847c32fc223e56519",
+      "bytes": 2329436
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-hivebound_bf-02-ce81f27ad89e.png",
+      "sha256": "ce81f27ad89ebf8a8ddec26289bdf953f02c73ae1770b180ef1601e0f0b6da17",
+      "bytes": 2401912
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-centaur-cavalry-unit-04.png",
+      "sha256": "8434c03b52abb369ca01f19ad6d94954726ee844bbb0ac49fa64de792bcc42f3",
+      "bytes": 3189347
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-centaur-cavalry-unit-03.png",
+      "sha256": "97521a0eee5d8450a795dcc605fc7f61296afb604e8309c41a2c3a595ea3edd6",
+      "bytes": 3099262
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-insatiable_brood_bf-04-57068cc22dbd.png",
+      "sha256": "57068cc22dbdbdd1d733bd79e6151dedf24ad49478f8c3a9c45a7399f67afd89",
+      "bytes": 2014664
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-unska_bf-02-f82650742a16.png",
+      "sha256": "f82650742a167be6e24a499fbff86186ae96b3cbddcc5515a0b8236dbcaee849",
+      "bytes": 2640692
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-dreaming-ettercap-04.png",
+      "sha256": "7ce2f1ba9706af26dfcb53dfc0dec8f4003ff295726e2eb711bc79b07cc2d525",
+      "bytes": 3268194
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-ghost-council-detachment-03.png",
+      "sha256": "fc9f38e86efb6d5a5f890b8a3c26956219b77b7786f624d5a0483d073b9f379e",
+      "bytes": 2403569
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-ghost-council-detachment-02.png",
+      "sha256": "4b218da3bdbce9f24b640218a607e423f2317ed4f014acb6fdb616b8fecbd69e",
+      "bytes": 2841882
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-insatiable_brood_bf-02-f269e800fed0.png",
+      "sha256": "f269e800fed0005e20ffc98757a4323376147b54549dd303044e7e28e5d38247",
+      "bytes": 2432940
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-insatiable_brood_bf-01-8c73376eeadb.png",
+      "sha256": "8c73376eeadbb3780082f1fdcff522a9322386075d0ffa831cb29f6b3a70894f",
+      "bytes": 2467916
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-pugwampi-fox-rider-03.png",
+      "sha256": "b60de7ee5d5252b449a787a0c65b48760bf4c05bb51a93fff5182d4013396482",
+      "bytes": 2855636
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-unska_bf-03-c84486f98824.png",
+      "sha256": "c84486f98824e14edc9e4db2f837d9a58ad1f21c432130b89ac4cdc2ac1266d2",
+      "bytes": 2231923
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-unska_bf-04-de1e477c4ffd.png",
+      "sha256": "de1e477c4ffdfb853f6b2760cb7df3d2f5741ae0fdeb3e2345b8e861fd97e995",
+      "bytes": 2586348
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-satarre_bf-03-e067b952791e.png",
+      "sha256": "e067b952791e09a23208355e437cb772f2b46416d05125821d56388fd06890f3",
+      "bytes": 2144224
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-satarre_bf-02-e0336a978209.png",
+      "sha256": "e0336a9782095cc806f76f83a74786afb2898cae17eae39275667b7b0876c6b1",
+      "bytes": 2588044
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-pugwampi-fox-rider-04.png",
+      "sha256": "c94c4b589d96f99e5e4d04eb3fd1e00885613eeeebf8908263b21a22c82a23e8",
+      "bytes": 3254141
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-unska_bf-01-a85eb0476e87.png",
+      "sha256": "a85eb0476e878f24bb5d43bf8e52e9279aabab8d0671717b120286f86311eb5a",
+      "bytes": 2521450
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-exoskeletal-ettercap-gang-01.png",
+      "sha256": "0fcf94de4a2d66bcb71499a18908f86144d08dcf2836ce6fb3f0f29fa8a50121",
+      "bytes": 3101211
+    }
+  ]
+}
