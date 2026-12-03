@@ -1,0 +1,964 @@
+{
+  "images": [
+    {
+      "path": "public/assets/creature-avatars/young-blue-dragon-zombie/01.webp",
+      "subjectId": "young-blue-dragon-zombie",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 38280,
+      "sha256": "8d8b297b79c153dd1ef77fa9ae8581ea519b13b162700b991ec2bb42a72a2dee",
+      "gitBlobSha": "bc3409e4a51dca5d406b101890d544daa95fafcd"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-blue-dragon-zombie/03.webp",
+      "subjectId": "young-blue-dragon-zombie",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 40044,
+      "sha256": "2b15a1205432cf2efb06d85300a29bc2bc815bd1b21d314df63d8c14d1cb7fb8",
+      "gitBlobSha": "4f5dc679141eb1f6a9c09bdab403b6658943ea2c"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-blue-dragon-zombie/02.webp",
+      "subjectId": "young-blue-dragon-zombie",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 37462,
+      "sha256": "e8da66ef566868c5e6df572acc45129e00ff0d73050167b4576db4b7d84ee050",
+      "gitBlobSha": "3e97cd628aa72bf8d761cb30a7e98d82c8d5f2d0"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/pugwampi-fox-rider/04.webp",
+      "subjectId": "pugwampi-fox-rider",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 121922,
+      "sha256": "3d7f836fe7781f9e5cefed9a130694ef34283ec3c423a04b1d111bcb0e9afddf",
+      "gitBlobSha": "412e8fba998c8ecb1365e6c5c7086965076000d7"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-blue-dragon-zombie/04.webp",
+      "subjectId": "young-blue-dragon-zombie",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 37906,
+      "sha256": "938241c0c8f96e7f7d4a1c9335cbf4d1788c75b9b6f67ec90a69d13b72e78b51",
+      "gitBlobSha": "0bec3f8d697a77d241812dcb03d9e5c044efa915"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/dreaming-ettercap/04.webp",
+      "subjectId": "dreaming-ettercap",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 121856,
+      "sha256": "0c3cd1562fa9bf9ac19f034bf9b3dc9fb749fdd5ebd89a6eadd7bf13e8673d64",
+      "gitBlobSha": "9e1afb04010da379d757bd4caa38d5ef5f332388"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/exoskeletal-ettercap-gang/01.webp",
+      "subjectId": "exoskeletal-ettercap-gang",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 106260,
+      "sha256": "657296675bebaa74fd7ca9f29a51622c5d9601e7944b550c7f45795379058922",
+      "gitBlobSha": "c51f7e2378749264bfb4211a555f12a98456765b"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/centaur-cavalry-unit/02.webp",
+      "subjectId": "centaur-cavalry-unit",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 114044,
+      "sha256": "f83376a852f621f573b94693851d9b5b5cfca483167fa0199a3db34b1dcd5cd1",
+      "gitBlobSha": "43c7719cd49de112b80387597f754f6525b0ec2e"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-blue-dragon/02.webp",
+      "subjectId": "young-blue-dragon",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 38714,
+      "sha256": "6be0b581a03edc382256fe0be8cdb687547b0cc19d908a9dc4f17d407b0227d9",
+      "gitBlobSha": "b28ba8220e921625cf485e7f1471ed158e21ed25"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-blue-dragon/03.webp",
+      "subjectId": "young-blue-dragon",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 40536,
+      "sha256": "8ab38c3500ce1eb1ee6e82daecd4bdb4a3dc5a5079e4d8f054900f7e6e37605b",
+      "gitBlobSha": "472d826b650b2d7862b4346a9e8a249547b73385"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-blue-dragon/04.webp",
+      "subjectId": "young-blue-dragon",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 39324,
+      "sha256": "2e485a6bad949064c1c21e6be082402340dffb09e14e979f6f9efc7b5e276354",
+      "gitBlobSha": "00a122676c0e3a607a5edd574664a113933c0ead"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-blue-dragon/01.webp",
+      "subjectId": "young-blue-dragon",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 35814,
+      "sha256": "5963838da6f1df74a798bbc33e890cf94f9349ffe15d4d697b9568e6c8015c42",
+      "gitBlobSha": "7fce825895a2213fbf402789e13cc0699db92653"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-boreal-dragon/01.webp",
+      "subjectId": "young-boreal-dragon",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 56722,
+      "sha256": "ebf7aa8b5bbdfade84f90bbd8bc8bec6271e942479db509cedfa273dffea99a0",
+      "gitBlobSha": "880ca098a33abc29328e1c64d72491fd8beafa25"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-boreal-dragon/03.webp",
+      "subjectId": "young-boreal-dragon",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 62538,
+      "sha256": "a0dcb06bb2d1380196212b897c3f3b7883bf5441dd4307448b1487f74108370d",
+      "gitBlobSha": "9131167b4ee4dde4b6d99f0a07eed57a72d04050"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-boreal-dragon/02.webp",
+      "subjectId": "young-boreal-dragon",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 74606,
+      "sha256": "7835a3c4d36a90885752e9522da4434f11518350deaee180413fd778936b167b",
+      "gitBlobSha": "a03ab64e1e038c361840578e01c1a74cec886fd1"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/centaur-cavalry-unit/03.webp",
+      "subjectId": "centaur-cavalry-unit",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 110864,
+      "sha256": "8bf3ea0c63aeb1b12a3510f396fc0965103626ec27951636525008557e264e6c",
+      "gitBlobSha": "ab642253edac4c8e7e82d975ba06dfd422145e06"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/centaur-cavalry-unit/04.webp",
+      "subjectId": "centaur-cavalry-unit",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 116790,
+      "sha256": "6f07dd8f833491b1f499057b3df834e400f7c38061588c66763ac7eb7e066ad8",
+      "gitBlobSha": "102507982aec448a8d8007e46bcc5e26e8f83206"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-boreal-dragon/04.webp",
+      "subjectId": "young-boreal-dragon",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 60072,
+      "sha256": "452c4942f5a4e75c731b2bcddeec011f63632f5d8dea5886f21ae17f7e9f9400",
+      "gitBlobSha": "b8fc0abb65849bd78c232b8cb4beaee008ed04e1"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/ghost-council-detachment/03.webp",
+      "subjectId": "ghost-council-detachment",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 56926,
+      "sha256": "d96191b79104701cca46814bc5e4d2165bfa75bf7347f5ead1e4e12e38cd3bbd",
+      "gitBlobSha": "abfb66c696ea2e4233efb400f95252fea5a8ddbe"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-brass-dragon/02.webp",
+      "subjectId": "young-brass-dragon",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 55020,
+      "sha256": "437ceba11e4bf3db1d5aa163b0984f237d2c401f081b22596201f92a6235642d",
+      "gitBlobSha": "73827504ba0aadac34c14f9be9202dfd26f49aef"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-brass-dragon/04.webp",
+      "subjectId": "young-brass-dragon",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 46452,
+      "sha256": "9b4cc5ad183f45a7c768f5c075c07731e0ec67abfbee734376a1acac61edbefb",
+      "gitBlobSha": "0c7ec6bb4d6ead69ec1ffee018472f58b0e3bd5b"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/ghost-council-detachment/02.webp",
+      "subjectId": "ghost-council-detachment",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 89884,
+      "sha256": "08a577c9e0bfc5ac62caec70a672fe5e7370338ef3316e8fb6192c56f66721bb",
+      "gitBlobSha": "941c6c81f9ec30642090972de83d69becffc2fb6"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-brass-dragon/03.webp",
+      "subjectId": "young-brass-dragon",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 58872,
+      "sha256": "61b1b8de0c4e78ef4cb982d6aa3cac018d0c388d698a4bbe07aacb1d5bbefb5f",
+      "gitBlobSha": "ca130e3595c5f8b1c6e3d649d309aae7bedefe1f"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-brass-dragon/01.webp",
+      "subjectId": "young-brass-dragon",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 44464,
+      "sha256": "4048f518453666dc1f110090d33c6a7877dc42d90024f3ae5a62940b2b6d72a9",
+      "gitBlobSha": "57b011ad74f61ffa0476b2967999848eea3d656a"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/professor-bugge/01.webp",
+      "subjectId": "professor-bugge",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 60496,
+      "sha256": "ef132fbc6a04860f1f4ba695f84932c6ee8d67c6e806efa11ca2275757b4b499",
+      "gitBlobSha": "42ce27840b83a13284dfc4736aa74b9629e54193"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-bronze-dragon/01.webp",
+      "subjectId": "young-bronze-dragon",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 47588,
+      "sha256": "97c9042799cfa8943a0f075fdd14ff9cc631b766f6bf43305dcf5885803dbafa",
+      "gitBlobSha": "70e24638396fc116be642fe42710377dc9e5ca9e"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-bronze-dragon/02.webp",
+      "subjectId": "young-bronze-dragon",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 47616,
+      "sha256": "73cab142f61339f6e7c8c1f459df3ae0409e7225d946a45f14c3f8667f16834e",
+      "gitBlobSha": "2abcfa5e53b115195b0bed3644ab923bb9d0a287"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-bronze-dragon/04.webp",
+      "subjectId": "young-bronze-dragon",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 46812,
+      "sha256": "42824805319d14c08b5e5d129be5f4a6734f09a37b898d23b22a997cea23b6ea",
+      "gitBlobSha": "afe8c9d2bcd21fe2ea1050aef54b5886a07ffda6"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/ghost-council-detachment/04.webp",
+      "subjectId": "ghost-council-detachment",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 103094,
+      "sha256": "d0894096607028f07a9fa06f138145d0a0d904c82d792faa1441e7e72eb9fbc7",
+      "gitBlobSha": "1bdadc0f4b7926c7c277128d6c1894b2ade1229e"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-bronze-dragon/03.webp",
+      "subjectId": "young-bronze-dragon",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 52378,
+      "sha256": "84af319173ad688fac91a85c46b0dc69e670666c5b3c6759b95d02dabe0c242c",
+      "gitBlobSha": "7edc73986cdd38530b73173f6f7d490eaaa213dc"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-cave-dragon/01.webp",
+      "subjectId": "young-cave-dragon",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 43846,
+      "sha256": "62c47f56bd6ed79bd5a19dc460aa0bae690521d039fd027aa3de8bf2cfec35ec",
+      "gitBlobSha": "25b1ec61870358eb35374abf6eca372d76ac517d"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/exoskeletal-ettercap-gang/02.webp",
+      "subjectId": "exoskeletal-ettercap-gang",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 121214,
+      "sha256": "a79a7cb86cbf128f1b5cb714c9ffa2e4618f64d3a65908e226c36de5c2be584a",
+      "gitBlobSha": "a7842adce1c1bc3f7cb4c2d67c41d92547cd6dcb"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-cave-dragon/02.webp",
+      "subjectId": "young-cave-dragon",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 43232,
+      "sha256": "1f50c1b45f5d4eca7fa323f4efa811382e74f9b47e32704744a5c5bd3d510c37",
+      "gitBlobSha": "e0a8fae7fdd1f910b984a26c0ea79e97c0794b4b"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-cave-dragon/04.webp",
+      "subjectId": "young-cave-dragon",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 30162,
+      "sha256": "aba138c341e31b8ae1a20725f8e124a329e6d751b7d242ca6ab6ce6d8958a7e8",
+      "gitBlobSha": "32f4aa4a224100bc804622515d3b5c7ce1c6c437"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-cave-dragon/03.webp",
+      "subjectId": "young-cave-dragon",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 41774,
+      "sha256": "ec0e5b8df0302c3fb6657ceb0ece6fd27ffd03c320f28cbfbf5dc3813d46caa1",
+      "gitBlobSha": "99769e5ba1aec5ec0fc90e802843c82732f06599"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/exoskeletal-ettercap-gang/03.webp",
+      "subjectId": "exoskeletal-ettercap-gang",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 109158,
+      "sha256": "a0c8d08d3d9db9c9edfa67da1e444ad6ee33e82487d7505478c6eb19f06fc278",
+      "gitBlobSha": "aec4be9ce93e49004004921de8fab8a3d10b10dd"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-copper-dragon/03.webp",
+      "subjectId": "young-copper-dragon",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 57856,
+      "sha256": "0077dcc0fa8b599d1142d9b1ccfaf8346e722aca9ee200240a1c9a62af0b3bd1",
+      "gitBlobSha": "769c530b8324acec6046f48f90e31993edc81e9f"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/exoskeletal-ettercap-gang/04.webp",
+      "subjectId": "exoskeletal-ettercap-gang",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 130962,
+      "sha256": "71b075c09696a1c55e9fbda34823dea4e317c567b9b45ec1a7f8f7a09a8157a0",
+      "gitBlobSha": "f1902e10e165166f69eac294ffeff275bf92afc2"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-copper-dragon/04.webp",
+      "subjectId": "young-copper-dragon",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 62552,
+      "sha256": "710336dded01d5944af836c13169a1c088917bdabd083a620ad39db671f55861",
+      "gitBlobSha": "ad73301b7918ef9731fac462b23aa88e3d5c7bdc"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/dread-wight/01.webp",
+      "subjectId": "dread-wight",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 58326,
+      "sha256": "d062f507a66979cc2bf51e21768d1d64ac1a03fb6a5f00c0fb81ad4594cdbb58",
+      "gitBlobSha": "04cfd01b53833a6c1b40322b35c685d3cfb63269"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-copper-dragon/02.webp",
+      "subjectId": "young-copper-dragon",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 64546,
+      "sha256": "83d94611e22664a775d26647da61f7a649ba777c1f7790bdd7ccb559b006dd25",
+      "gitBlobSha": "b477c731562d2aa7ac2714932ce4ae3f47cddfa7"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-copper-dragon/01.webp",
+      "subjectId": "young-copper-dragon",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 60628,
+      "sha256": "73cc68571ab249259015466c4b1cb3544a64b15a542510dae9d43cf35fb02013",
+      "gitBlobSha": "c738d7bc0424c6a0dff70f3b37886690e15f4abe"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-earth-dragon-a5e/03.webp",
+      "subjectId": "young-earth-dragon-a5e",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 54596,
+      "sha256": "a499074f5db7fd69ca5b497c6d970061509729edfbe8244261f251cce9cb247b",
+      "gitBlobSha": "1e976c1d2e622008f9c0f95b2b5a5a1a317363b6"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-earth-dragon-a5e/01.webp",
+      "subjectId": "young-earth-dragon-a5e",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 57960,
+      "sha256": "1277abc775d1576661822016ffa0aa6a61a0fc5abe6ed21de140af0b0fd67230",
+      "gitBlobSha": "5a861391d57e7578559472adc8537955d8bebb1b"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-earth-dragon-a5e/02.webp",
+      "subjectId": "young-earth-dragon-a5e",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 56200,
+      "sha256": "634424a0e37399d016ab31ce3a8d0f5d504898b1c2932eb6ce2e2a81b7fe41ac",
+      "gitBlobSha": "3799627e2eed7c0e4ec1c8554d1d2e654df9d4f4"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-earth-dragon-a5e/04.webp",
+      "subjectId": "young-earth-dragon-a5e",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 56650,
+      "sha256": "8194f147d283681fd244f577cc6dd49119be3d8fc90cf6b3d1debe0249f3a230",
+      "gitBlobSha": "2faddc60cf8472c1cb12843497909233a3cd6523"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/obscurati-squad/01.webp",
+      "subjectId": "obscurati-squad",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 78834,
+      "sha256": "5e3edbf397d02d181b1427c97c789854ea4367da9efc602518f1502686bc8673",
+      "gitBlobSha": "ce4d8a4f863d42329716f1899ed5b20759353253"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/bleak-gate-killer/01.webp",
+      "subjectId": "bleak-gate-killer",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 58782,
+      "sha256": "82ec26e1ffc1ee60f3329677613af5111c9acba8c2b2037db2630011c3128ea4",
+      "gitBlobSha": "e10c473bbe112ead134c501e3d0018e0c0484f3c"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-emerald-dragon-a5e/01.webp",
+      "subjectId": "young-emerald-dragon-a5e",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 43856,
+      "sha256": "54b668c1abc480ea065c45c2771c38fdee93e16370f972f7dfcb58f8e2149fd6",
+      "gitBlobSha": "8c8eb42b4ea0ff8951df8719bc5a3b807a5d5c48"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-emerald-dragon-a5e/04.webp",
+      "subjectId": "young-emerald-dragon-a5e",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 39050,
+      "sha256": "601c103996f368b6c1a044bcfeb97c83069381cc6e7eaca255e5e908aea845b1",
+      "gitBlobSha": "4e1af80a775c01ed6827bb3b9d720ddd299f8550"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-emerald-dragon-a5e/02.webp",
+      "subjectId": "young-emerald-dragon-a5e",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 46154,
+      "sha256": "f07e49b54e30e2764476d498ec9a86860c6622e1d2071dea8aca641af7c1ed44",
+      "gitBlobSha": "cfb3f99e4fb9af1386470d029bc3e7c4b13a7e57"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-emerald-dragon-a5e/03.webp",
+      "subjectId": "young-emerald-dragon-a5e",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 44512,
+      "sha256": "be71d3cf48c61950ea3f4e984271d82721f141d0788bb817e84c23e45e83d117",
+      "gitBlobSha": "ddfe43ed0fd7281e0c56992bfb47c9b54fcfa7e7"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/dread-wight/02.webp",
+      "subjectId": "dread-wight",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 62234,
+      "sha256": "41ac7b0f8551b2e85ce2661d9604f4ab89edb6104cb6ec2b80983e8bb0cf4143",
+      "gitBlobSha": "63521ffbc88a7d66e4b7b4b44a20e4ba91c423d2"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/dread-wight/03.webp",
+      "subjectId": "dread-wight",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 55400,
+      "sha256": "05e7c04f19efbec18f38f700b44acc7a195b3933123eb5a48d4844c8555b5423",
+      "gitBlobSha": "b097c03f734cf096b21ee64b269f253b0f883e6b"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-flame-dragon/01.webp",
+      "subjectId": "young-flame-dragon",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 29650,
+      "sha256": "21f714b6f5295056057f9761f91fdf0c7e50e8f50cad9dbfe52383dc44883c52",
+      "gitBlobSha": "1d1c28a9ce055da3c4a06b266e5500cfcf2147ca"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-flame-dragon/02.webp",
+      "subjectId": "young-flame-dragon",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 30806,
+      "sha256": "48d4eb6f9ba4d4d8da4a069e0479a1d230acbb21357f4658082a5a8576202360",
+      "gitBlobSha": "c0c73968864d434d55c4be8984e8e7acdb845874"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-flame-dragon/04.webp",
+      "subjectId": "young-flame-dragon",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 29798,
+      "sha256": "cf017c6d6d018483be8ec014e89db4b1a0238af3dd53068b7b85015ccfff56cd",
+      "gitBlobSha": "2f8372d52fe704581bd1777f86b87874605dadf9"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-flame-dragon/03.webp",
+      "subjectId": "young-flame-dragon",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 31014,
+      "sha256": "76f8106ad193e369af871c07548951b02720993ae0fad442b89d6b32e0e76993",
+      "gitBlobSha": "e77d57ab652e79a1469d4f038f5e16da5aac24b6"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/dread-wight/04.webp",
+      "subjectId": "dread-wight",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 79692,
+      "sha256": "fa5f4600eaab4fd09dddc2264fd7c4a99a59b651fbe0a9d10eff61e03ea133c8",
+      "gitBlobSha": "5ddadbf3e17f3d77f1058ecd5dbabf8334746b0c"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/professor-bugge/02.webp",
+      "subjectId": "professor-bugge",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 78376,
+      "sha256": "e972cb4c9d9580c9c8c08b08aee24c91fde225b5a3398352abe4d3ce15d2c877",
+      "gitBlobSha": "17188dc8b39c5b77128ccc293cee7c95b415ffcd"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/professor-bugge/03.webp",
+      "subjectId": "professor-bugge",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 68674,
+      "sha256": "4a0252e9670300c8ca0756016226b56a62e13ade1e9083098533597bca892872",
+      "gitBlobSha": "6759261589eb583680ac4e436f0187bc621f405a"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-gold-dragon/03.webp",
+      "subjectId": "young-gold-dragon",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 71570,
+      "sha256": "133c438592df32ef6deb95ecf3a6e70e0157284fabb24a336f64355db269287a",
+      "gitBlobSha": "4e2b0189c34a3ea6d62859a201f44ea6f4d8cba5"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-gold-dragon/02.webp",
+      "subjectId": "young-gold-dragon",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 60354,
+      "sha256": "3b8dbd4b741eb4b25301c1c3f1edfae743d95aee25547fcf9fc479afac1a2f53",
+      "gitBlobSha": "f5c697fb94d6845dbd1ee54205314369154e1bc0"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/bleak-gate-killer/02.webp",
+      "subjectId": "bleak-gate-killer",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 75168,
+      "sha256": "61f3f36ea9d343dc4593a1520fbe46ea0d505292dee7e58ae48e8c564a8ab588",
+      "gitBlobSha": "31035aa7b6a1365ecd377463f8b1ced28a8b17f0"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-gold-dragon/01.webp",
+      "subjectId": "young-gold-dragon",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 58428,
+      "sha256": "e5a78e8e543435b03db94374df27f4216acd239877e314bafa2c1bf060010080",
+      "gitBlobSha": "dafb090ec9645db5b81b1891a8cf689e19ad23bf"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-gold-dragon/04.webp",
+      "subjectId": "young-gold-dragon",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 65956,
+      "sha256": "43cceda29097ecbe135a5bea74be78193a4e3b36c9c5bbe58a94e78aa8ae71fb",
+      "gitBlobSha": "573b4a813230e14ca7e7ecf7d7b92212cb213708"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-green-dragon/04.webp",
+      "subjectId": "young-green-dragon",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 54908,
+      "sha256": "1a612a8baceecdc8ad8d19fdada0834103edd24250a421c6ea335ddc913eb134",
+      "gitBlobSha": "2e0c762a84cf669e493270fa28308fade537dd5b"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/bleak-gate-killer/04.webp",
+      "subjectId": "bleak-gate-killer",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 95248,
+      "sha256": "13d1ef8e463922cb56a2c28de7c9a697ba9b82a61fef6885eccfcb73a20c1a9e",
+      "gitBlobSha": "63046e9619e27e0f3403ae5233ac34db0c395ddb"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-green-dragon/02.webp",
+      "subjectId": "young-green-dragon",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 55716,
+      "sha256": "4720c709a42b92633a70c4d7da7b28295edea1b2c19d2101c5819c06843e6f3b",
+      "gitBlobSha": "61e632d59164b4b83838ed5960487e5acf4347ad"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/bleak-gate-killer/03.webp",
+      "subjectId": "bleak-gate-killer",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 73644,
+      "sha256": "2cf705b13414ac093b7163ad43e4999be7d971b13a338d79165dde754d5f343d",
+      "gitBlobSha": "9d2cb2d793a75c8516ca72db595a40dddcc25c8b"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-green-dragon/03.webp",
+      "subjectId": "young-green-dragon",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 61174,
+      "sha256": "71df5ecd9dda8f612ab8a837fa66e248bb1a3245c4f1c5d504a6875e3b3d3c4d",
+      "gitBlobSha": "a86444001aa813fc6c3319033f70755139b8b3f5"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-green-dragon/01.webp",
+      "subjectId": "young-green-dragon",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 62552,
+      "sha256": "14070bc77533e06ac9f896634b04693595b413c92f4d089861d75fe254f54254",
+      "gitBlobSha": "958caaacc3d5aac66ae504bda9ac42222951f071"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-imperial-dragon/02.webp",
+      "subjectId": "young-imperial-dragon",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 43870,
+      "sha256": "46478abfa7a3e5e330344b3e70e50244547ee07ae1626af70b063e90c20a2532",
+      "gitBlobSha": "9a7c1c0487804ba453e5b6942f27e9e5222d92cd"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-imperial-dragon/03.webp",
+      "subjectId": "young-imperial-dragon",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 37328,
+      "sha256": "3d1143c75b774f9d14ea8012246fc0fa175b2aca58dd25ec96f6bb9d42fd797c",
+      "gitBlobSha": "f7c72cac4fe1fe5fc26e5cd99c3f1c455b23c26b"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-imperial-dragon/01.webp",
+      "subjectId": "young-imperial-dragon",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 40828,
+      "sha256": "76e06616e41d40589fb00d11d1e8c2a9884694dbaf120ed0956878eaf4da1059",
+      "gitBlobSha": "3234948ca037c37f878c58dfe63c06aba7480240"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-imperial-dragon/04.webp",
+      "subjectId": "young-imperial-dragon",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 43352,
+      "sha256": "43438125373ae7d3382d0ff480165892e8e612f47f3e116652f788a70129d905",
+      "gitBlobSha": "7d916b7284357babdfd9aa9ca4112f6d5daa7b48"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/professor-bugge/04.webp",
+      "subjectId": "professor-bugge",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 81838,
+      "sha256": "b7a23562b34d1971ddd35cb25c1d7790858361e917a8fc7a485ed880ce129339",
+      "gitBlobSha": "6de10a48d2a60eea6d8a04258910f56c9bf317dd"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/bleak-lantern-golem/01.webp",
+      "subjectId": "bleak-lantern-golem",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 83344,
+      "sha256": "6a7c17d9e54e19a8f7129d43a6929f15dd3f8da4eb68dbd72c75b0a15c6bab17",
+      "gitBlobSha": "5b60f5d4169c678d3f2e63e95a790738e14a2378"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/obscurati-squad/03.webp",
+      "subjectId": "obscurati-squad",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 105902,
+      "sha256": "18f198eb55f3222803dab73da1fdc9643e3144a6448188ac25a0d519fd58125c",
+      "gitBlobSha": "5da8009b158c209defeef4f788c5026ae19d995d"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-light-dragon/01.webp",
+      "subjectId": "young-light-dragon",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 28828,
+      "sha256": "bde8dae3260cecb0a29941af9a1d849486d694ce4a5b6c7ba11f22ff95409f22",
+      "gitBlobSha": "3df20573e6022d3e3d25a6d1601d4e13abc89548"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-light-dragon/02.webp",
+      "subjectId": "young-light-dragon",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 31210,
+      "sha256": "33bdd6733b3a0a080053a93024a62d3b061d2cd1f290cceff9657e47d9ce604e",
+      "gitBlobSha": "c8e33010082d1df37a03823acd14aef0599437ac"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/obscurati-squad/02.webp",
+      "subjectId": "obscurati-squad",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 82554,
+      "sha256": "7d734d4218b380cf37dd1928e2b15b1eb02ea0ddc228dc309374173f210017bb",
+      "gitBlobSha": "7d72207f65adabafe6aaf30f8c1c5751b18d4056"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-light-dragon/04.webp",
+      "subjectId": "young-light-dragon",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 23188,
+      "sha256": "80c9ce457a03927e75d999bde0fa4e6b570d8b2785aaaa6687a609342d4cf49d",
+      "gitBlobSha": "3886660307c0a38aa91e782b620b61bc641863f7"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-light-dragon/03.webp",
+      "subjectId": "young-light-dragon",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 24582,
+      "sha256": "9fe51b519a76156142c75141cd82cdcfcc840186478680a78c76b9e650118abd",
+      "gitBlobSha": "e9e7b9c191baa3a083dbc9a44c56ed6b3cee8c42"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-mithral-dragon/02.webp",
+      "subjectId": "young-mithral-dragon",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 40080,
+      "sha256": "9436e422df967c328e8d1bcdc7c07cf8e44627333c3c10b65bd2cfdbe43ea2d4",
+      "gitBlobSha": "de97ee860f0b91f82d98fd13be8d7dbc7c702ae3"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-mithral-dragon/01.webp",
+      "subjectId": "young-mithral-dragon",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 38978,
+      "sha256": "5972bf8034282182ed99b53113f5c61f3ad2218323fd432d52ea6afa6d9adb64",
+      "gitBlobSha": "07925d766f49f65ad025bca17ef476492305b666"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-mithral-dragon/03.webp",
+      "subjectId": "young-mithral-dragon",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 43388,
+      "sha256": "7f47a621685d93e9317f350845f3873cac8e90c2e47fad3056d9e9f3f0726cdb",
+      "gitBlobSha": "d2c33664a76cef6ee7097fa82fb2735c1f38ede6"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-mithral-dragon/04.webp",
+      "subjectId": "young-mithral-dragon",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 45950,
+      "sha256": "e83a65f7e870a395d9966a09527699e2b741361ee274d8b4f871ded3681ee4f6",
+      "gitBlobSha": "c766a661cb671cf243dcc0b0622612d39cf4326b"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/steam-walker/01.webp",
+      "subjectId": "steam-walker",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 115620,
+      "sha256": "61465256a02459bc8173c419e76fe912a900533adbead95a0d18242de6d58413",
+      "gitBlobSha": "2df55914a088919297ff49ab3881db65007b6c66"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/obscurati-squad/04.webp",
+      "subjectId": "obscurati-squad",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 105190,
+      "sha256": "87b0f6c9d48e767edeb3d44f8dfde8428f6a3b31b73490dfd7e81a82d66c7ec7",
+      "gitBlobSha": "4e5280f95c3c37fadaf6a2fa3823ef32958ceca3"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-red-dragon-zombie-a5e/04.webp",
+      "subjectId": "young-red-dragon-zombie-a5e",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 51614,
+      "sha256": "fbf85aeb5e66a6210b13ac16b1a7dbe8c63981faf993c3a50ff0028afe33c14c",
+      "gitBlobSha": "b79c4939c2387197e603be0b8183870ce4ff7047"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-red-dragon-zombie-a5e/03.webp",
+      "subjectId": "young-red-dragon-zombie-a5e",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 47884,
+      "sha256": "a039be24ec8991b6282506281b43f63a0af0226ed67012a16fcc7ff3135b801e",
+      "gitBlobSha": "c1481af2a66cb9c1856797cf6981c6917044fb67"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-red-dragon-zombie-a5e/01.webp",
+      "subjectId": "young-red-dragon-zombie-a5e",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 51768,
+      "sha256": "fb74989b5c72878a436ab055b947f1fa5ea7af415f45f347bf08572753dec7fa",
+      "gitBlobSha": "b5f8ec3e6f292d48e0462d187ab2fdfe046379ae"
+    },
+    {
+      "path": "public/assets/creature-avatars/young-red-dragon-zombie-a5e/02.webp",
+      "subjectId": "young-red-dragon-zombie-a5e",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 42142,
+      "sha256": "3199e237dc7b8dd40f4c9d56e168b18867f52d0cb5a377aa49de416db2cc8704",
+      "gitBlobSha": "fa7227a5e750a5397783f7fa4a699f4087fa5dd7"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/bleak-lantern-golem/03.webp",
+      "subjectId": "bleak-lantern-golem",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 109876,
+      "sha256": "c70caa04b054ccd21384036a0905dfbfbac000a86e4dc6d3352985a7378eb202",
+      "gitBlobSha": "ab75039637a20da8abac6bf6fae546b113523a7c"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/bleak-lantern-golem/02.webp",
+      "subjectId": "bleak-lantern-golem",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 81284,
+      "sha256": "02627b21580b58ae5511d13091ab7645a1c33ebc90e4f2ba62d9cb4454faa994",
+      "gitBlobSha": "c631c15b80fde1c6baf155283df03dc701089f2a"
+    }
+  ]
+}
