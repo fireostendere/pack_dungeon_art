@@ -1,0 +1,184 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-tveirherjar-01-654912b3d88f.png",
+      "sha256": "654912b3d88fdd05aac9fecbdb5c69b6275de62ae1984ce14ff94db4d6b98065",
+      "bytes": 2074975
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-psoglav-tob1-2023-03-9ec7c8d0e32c.png",
+      "sha256": "9ec7c8d0e32ced438ea1bcbbfafa371532e033297f73f6f5af2be90d7c6bc54f",
+      "bytes": 2598230
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swarmofprismaticbeetles-tob1-2023-02-8539b0cc4ac7.png",
+      "sha256": "8539b0cc4ac78076fd6af80c52b152a0980abc5f2f6c50cce02970879016b1c4",
+      "bytes": 2743714
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tveirherjar-04-8e21617fe09c.png",
+      "sha256": "8e21617fe09c7ce9591a81bf565d3f936a2157fc22c70dbd817f5e8830d57fff",
+      "bytes": 2109318
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-violet-fungus-01-2e4be1a4b2a8.png",
+      "sha256": "2e4be1a4b2a829344e3cea3212aeb3a39d7f751bf523f569e8dbe9cdcd864aea",
+      "bytes": 2004423
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sea-hag-01-8d128e66917d.png",
+      "sha256": "8d128e66917db24881e43501bd92884aa08ae42a2c4b1394927e39db14fa3129",
+      "bytes": 2556799
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vile-barber-01-89d9441ebb4d.png",
+      "sha256": "89d9441ebb4d1203040c33261987c46c2ca96c0249a59750c3f2adb26fe9d731",
+      "bytes": 2128513
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swarmofprismaticbeetles-tob1-2023-03-297f5ee89e6d.png",
+      "sha256": "297f5ee89e6d0de5ad075f96645c3f37374507f9992a74c8cfbbe79afca94d0a",
+      "bytes": 2899333
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tveirherjar-02-54bad75f3991.png",
+      "sha256": "54bad75f3991f998a0ba10f54dd8824f3fda59a3c911eee2d5cb0ed50127593b",
+      "bytes": 2504175
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vile-barber-03-3cb249004f37.png",
+      "sha256": "3cb249004f37873e11356c60dfe1421327a1dc5bf61a5850cd8e0a4a5c6c0fe2",
+      "bytes": 1964835
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swarmofprismaticbeetles-tob1-2023-01-d349a4e8bba1.png",
+      "sha256": "d349a4e8bba12c00d2da74c327826776899130034da07a218aaced261b6f66ce",
+      "bytes": 2985366
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ushabti-03-7b4b0056fa7b.png",
+      "sha256": "7b4b0056fa7b1a7ffd18dfe287b7fdb6c5c207e33e7b98b56ff94436ba0e6d67",
+      "bytes": 2154839
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ushabti-02-baaf1c1f785e.png",
+      "sha256": "baaf1c1f785e0c043c90f652b0eb15937b3b3ac84e4cfb2326ec1b61f81a14e5",
+      "bytes": 2537182
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ushabti-04-273b57c81cbb.png",
+      "sha256": "273b57c81cbb1127a0f5dd49e613ce250e3c6c90099a98558ef0e532cc978324",
+      "bytes": 1942793
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tosculi-elite-bow-raider-04-ecbac6a458a2.png",
+      "sha256": "ecbac6a458a252f35a9a371ff3864bf75fd3beaf2c6c8215be6a03c03beb3831",
+      "bytes": 2515905
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ushabti-01-1051e93fc8c2.png",
+      "sha256": "1051e93fc8c23b2bc70e8730cd57efd74d69064c2cc086b3aa43bb7fc6964458",
+      "bytes": 2159805
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tosculi-elite-bow-raider-03-7e0adadc0927.png",
+      "sha256": "7e0adadc092761ff323592a925d4be3117e91b174a3c7b5600e6bb257625945d",
+      "bytes": 2718003
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tosculi-elite-bow-raider-02-ad4623867f72.png",
+      "sha256": "ad4623867f724e82581d51c0ad3668d381180833ced986ff400fb3e837bc36e5",
+      "bytes": 2675888
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-moonkite-04-4dee75fedc78.png",
+      "sha256": "4dee75fedc786c470acbf441555f3935dff27529b2e0d486ccce3ecd3903fbd4",
+      "bytes": 2496598
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-storm-lord-02-86d5eae1ff9a.png",
+      "sha256": "86d5eae1ff9a31d9b92e304aeeba5c56d58239d978211b90e45a7ea5b5559dc4",
+      "bytes": 2855109
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-veritigibbet-04-12b16c162233.png",
+      "sha256": "12b16c162233eb5a8825201473f6d285461453098c25d6ae108df1bd2f8b3737",
+      "bytes": 2322657
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-moonkite-01-490c490265f9.png",
+      "sha256": "490c490265f9cbf311c4b9f4f399dbde5e6468fd8f7f2d92886701e8f2b203d6",
+      "bytes": 2385399
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-urochar-tob1-2023-02-d91be1976150.png",
+      "sha256": "d91be1976150ef4b1442fbf6041aaf6208f7ef9dbdfe00d1a31ed58ef715a8e2",
+      "bytes": 2780924
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-moonkite-03-a9fa11daf190.png",
+      "sha256": "a9fa11daf190d93cd6c6ad7d2e7c09c2ddcdd271c7295ad9ad58acb6ef726ee5",
+      "bytes": 2393983
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tosculi-elite-bow-raider-01-3b6678045874.png",
+      "sha256": "3b667804587467c90c7c881b0a8251f5815ecd054dc1b576ab6fde5ab8b60c9a",
+      "bytes": 2539910
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-venomous-mummy-04-e4c952b07cf7.png",
+      "sha256": "e4c952b07cf72b135ad5dea4cea01b0f84555998675842558747ad91d62ecb90",
+      "bytes": 2247550
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-moonkite-02-01c9412e4047.png",
+      "sha256": "01c9412e4047b05ce1566bd050ecf4e20133986dda20ca2e01a608be8ca04ed2",
+      "bytes": 2378573
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-spawn-of-arbeyach-04-1deb1aed3f53.png",
+      "sha256": "1deb1aed3f5377f572a2e5abfa057685be853fc9d5dc5528edd8170b841bf60f",
+      "bytes": 2274513
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-veritigibbet-02-7f97fa6f088d.png",
+      "sha256": "7f97fa6f088da19a22c47f250a04c29c79ec8938b8bbe64da3d649e25319ab14",
+      "bytes": 2225348
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-spawn-of-arbeyach-01-094fbaafec39.png",
+      "sha256": "094fbaafec39f89846c679000a45174954db315cdf2d36e09589cf9f38c8ca99",
+      "bytes": 2093672
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-spawn-of-arbeyach-03-5a25dc16fdcd.png",
+      "sha256": "5a25dc16fdcd18f251330ab7f93a7d6022163454a84a8515235fce1b7b609b39",
+      "bytes": 2210464
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-snake_flying_bf-01-1a9847d85fff.png",
+      "sha256": "1a9847d85fff9c0ac3e210e3489eda53ceb7b3f3edae50834951974d476cffae",
+      "bytes": 2513956
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vine-drake-03-6392aae91f07.png",
+      "sha256": "6392aae91f07fffc305362e9bebfe5edded7e18fe34b40939fd9bc884788ac09",
+      "bytes": 3391550
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-war_horse_skeleton_bf-04-27d932df24e1.png",
+      "sha256": "27d932df24e1e94666a58d66d6ecc9e6d22ea913bbd65707c36088f31cb8bbf6",
+      "bytes": 2165919
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-war_horse_skeleton_bf-03-5226748fb996.png",
+      "sha256": "5226748fb996623ebee85885495d4ca6c09cc58a4fbed1c50fe8db03c5556b8d",
+      "bytes": 2250832
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-stirge-04-35f1d8071528.png",
+      "sha256": "35f1d8071528e6e539f275bf796c0e1fce3cf1a6ccf40b1fd865295600ee59a9",
+      "bytes": 2316868
+    }
+  ]
+}
