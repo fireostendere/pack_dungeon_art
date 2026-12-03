@@ -1,0 +1,964 @@
+{
+  "images": [
+    {
+      "path": "public/assets/creature-avatars/zeitgeist/02.webp",
+      "subjectId": "zeitgeist",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 69240,
+      "sha256": "3c20ea890c7701a666ea958e132fda2798859f6da561d5515e997ef82caaf88d",
+      "gitBlobSha": "917d8b9c7e8f3032bbb39475a8f0065735c84f93"
+    },
+    {
+      "path": "public/assets/creature-avatars/zeitgeist/01.webp",
+      "subjectId": "zeitgeist",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 53514,
+      "sha256": "601c75ee0ef7d26ceb521ea574a897abd6f98cde63530f71666c7c79922a1fbb",
+      "gitBlobSha": "2cddcb4b35e67be3753d94eea9e7b3ab23ff36d4"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/the-voice-of-rot-zg12/01.webp",
+      "subjectId": "the-voice-of-rot-zg12",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 84616,
+      "sha256": "319b38cb8a3dee0f99414f1cdf5728f699c99a9738f6760733d1a92cb3a0ccd8",
+      "gitBlobSha": "e329db1bd2b567fafe02bd7538ee1a694012f5cb"
+    },
+    {
+      "path": "public/assets/creature-avatars/zeitgeist/03.webp",
+      "subjectId": "zeitgeist",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 54106,
+      "sha256": "c5463f6cf8e4ab171bcb84bf2b3429566a86d8e34e92e44e31181669dbf4ef3d",
+      "gitBlobSha": "da66af12379c791736c03114ccb64797574af5dd"
+    },
+    {
+      "path": "public/assets/creature-avatars/zeitgeist/04.webp",
+      "subjectId": "zeitgeist",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 64154,
+      "sha256": "d9d6ae0df1df459a21f12f32cdf849d9b8806f4ad92982ce8defbf47f7b04df4",
+      "gitBlobSha": "7a8f635ca00eecd36eee8246963bcd2ce69c82bd"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/the-dread-borenbog/04.webp",
+      "subjectId": "the-dread-borenbog",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 130406,
+      "sha256": "da77da7186a39144ff136635e5f02c3d93bfa72dfddd353aaeb96c5ab7755e56",
+      "gitBlobSha": "8e13a4ba7c70cc576cf3813f2d80847924b4df02"
+    },
+    {
+      "path": "public/assets/creature-avatars/zilaq/01.webp",
+      "subjectId": "zilaq",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 41770,
+      "sha256": "18260a128377bcd32c125f0f5b1c43fce5c53cd1ce50d12ee326777815880da6",
+      "gitBlobSha": "6579621e87a3c5979dbe0cbb5ea47e89c011c48e"
+    },
+    {
+      "path": "public/assets/creature-avatars/zilaq/02.webp",
+      "subjectId": "zilaq",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 46000,
+      "sha256": "e82e5a56959011f95e5d5b73974c09e134b4eab3b41af12f5a083cf2d9f810d8",
+      "gitBlobSha": "776be9511154deaed681a37538a3e0b56103c5b5"
+    },
+    {
+      "path": "public/assets/creature-avatars/zilaq/03.webp",
+      "subjectId": "zilaq",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 46752,
+      "sha256": "d3ac8879a59ed76fc2fe22b831f769fbf7df8a715eeed03289294a1ffcd986c8",
+      "gitBlobSha": "b23e058df2a1304f8c39943088ec4a07a585601e"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/swordsman-incarnation/01.webp",
+      "subjectId": "swordsman-incarnation",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 58782,
+      "sha256": "c53cfc498586f8c45ccf2b08588249d2e79b222747e12cb6eb0ad4cee3b72fb7",
+      "gitBlobSha": "c308ad84adaf9ffdc2c983b9f3639b1419fa3a73"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/doppelganger-agent/01.webp",
+      "subjectId": "doppelganger-agent",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 51212,
+      "sha256": "3cc7570f564a5259d018da3be386f6aae6ad49b45934451a112a2e8c67a8af7c",
+      "gitBlobSha": "cf0ffa7caa7bb334323aadf1a5d37b6558fd832f"
+    },
+    {
+      "path": "public/assets/creature-avatars/zilaq/04.webp",
+      "subjectId": "zilaq",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 41934,
+      "sha256": "4b471907f0f0731ecccce09eed34d1eb7383827a946f0889d26c9b798f6c54e2",
+      "gitBlobSha": "4bd086658928c9ea8aa73d4e387444f2b2f33d10"
+    },
+    {
+      "path": "public/assets/creature-avatars/zimwi/04.webp",
+      "subjectId": "zimwi",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 49830,
+      "sha256": "57a91bb13725dd65686bbae012dbce6602a67ebed40dad735d40ba9072aaadb3",
+      "gitBlobSha": "ce6ccb20e7371f5fe15344177fc5cab7fac0549e"
+    },
+    {
+      "path": "public/assets/creature-avatars/zimwi/01.webp",
+      "subjectId": "zimwi",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 44260,
+      "sha256": "9eb3b203f233ffe14f8398908753ab1ca69bab65ccde767693161b67490d8a97",
+      "gitBlobSha": "7c904c82b5c58a1e02d42327bdb9d79f04bd5ca4"
+    },
+    {
+      "path": "public/assets/creature-avatars/zimwi/02.webp",
+      "subjectId": "zimwi",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 29086,
+      "sha256": "7d5a33692dabf77a624af1e2a836a05d13494e64e40720c363a45d6b9e056511",
+      "gitBlobSha": "1fa5c95f07fbf1bd1427902a18c0f13546618d40"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/the-voice-of-rot-zg09/03.webp",
+      "subjectId": "the-voice-of-rot-zg09",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 102114,
+      "sha256": "8a50c3fa62f44b42bf2fe9f7a6e933c2b66067f3fc16e32d984c2cd2aa73bcb1",
+      "gitBlobSha": "e95c0cacae81534b795f3a5ca086476fd82d6d23"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/the-voice-of-rot-zg09/02.webp",
+      "subjectId": "the-voice-of-rot-zg09",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 91234,
+      "sha256": "ec87cf68176393b6970f4502a598188bd6f069ac3f7ffc8eec9b784866733a3a",
+      "gitBlobSha": "39e588aa995aa49a34771b34dacb9aa0f917d627"
+    },
+    {
+      "path": "public/assets/creature-avatars/zimwi/03.webp",
+      "subjectId": "zimwi",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 46496,
+      "sha256": "b4c15f83391c4bbc66ddfd48844898ad97bc63cc1ae0ebeeec47d634248edbd4",
+      "gitBlobSha": "8f50f11455f2c675c8cbf6549c9d32ebedde4843"
+    },
+    {
+      "path": "public/assets/creature-avatars/ziphius/02.webp",
+      "subjectId": "ziphius",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 41280,
+      "sha256": "518c589022d559b49dca905ffec9923d2e34de8613bf9d8cdb5c0d264d2f1654",
+      "gitBlobSha": "aabca77beb7d5398ab7e5794e4ac7c5775eec42c"
+    },
+    {
+      "path": "public/assets/creature-avatars/ziphius/03.webp",
+      "subjectId": "ziphius",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 24004,
+      "sha256": "73f4a011322d35f8cac42e72f1180514510faff55417f797e55d778805c6b4a6",
+      "gitBlobSha": "3a39bb9bee4f0dfe746e4d41ed4821292d56e0cc"
+    },
+    {
+      "path": "public/assets/creature-avatars/ziphius/04.webp",
+      "subjectId": "ziphius",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 29110,
+      "sha256": "49dcbd0707586b358c0a010e34c7df19529001c96e7b34d761ac7dd150a1d3d9",
+      "gitBlobSha": "61422d1fecc1077ab3c730e2c9c541ff7e32f29c"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/conspirator-incarnation/01.webp",
+      "subjectId": "conspirator-incarnation",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 56902,
+      "sha256": "250288bc74730a0b8e0664e16d94f77feb62c2f70e58837c8cc1328506218317",
+      "gitBlobSha": "638708bee5b1640d3e50ae2c12f6f0ee319df2a3"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/the-voice-of-rot-zg09/04.webp",
+      "subjectId": "the-voice-of-rot-zg09",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 114418,
+      "sha256": "217ae43b4b00f2a32f98c4093c53250b2d6a2e27ed1f7000c805bc850dc9e87e",
+      "gitBlobSha": "2c37de9e7b949cde026786c3714cb02dfea0acbf"
+    },
+    {
+      "path": "public/assets/creature-avatars/ziphius/01.webp",
+      "subjectId": "ziphius",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 27208,
+      "sha256": "24b096deb73b584d9f4e628d2356850108837b4f926e23a3e9d585e338ebb8d4",
+      "gitBlobSha": "86ae785791929e63d9c897d6f40c6ce48cd0641e"
+    },
+    {
+      "path": "public/assets/creature-avatars/zmey-headling/02.webp",
+      "subjectId": "zmey-headling",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 74588,
+      "sha256": "c08d31837da8f17c47fc160139acc5ae76ae629833deb007d16b8fe95c3a9a32",
+      "gitBlobSha": "495755d44e236d56a036512a0a241025ba6ba672"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/doppelganger-agent/02.webp",
+      "subjectId": "doppelganger-agent",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 64458,
+      "sha256": "2cc01182d6a1ebd9143d9c4993af0a20bbe45c60a089478df28d1bb7dffb4cf8",
+      "gitBlobSha": "a87105931d118cf9ec49dd09a461fbd5cdcd1dbb"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/doppelganger-agent/03.webp",
+      "subjectId": "doppelganger-agent",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 66330,
+      "sha256": "1ab9af977fd20ed48fc5de397f1760e802777c7c053d8bdaea2d6378bb18cb49",
+      "gitBlobSha": "a272b04867fbd78a9ad7433dfce9ef8ee21c98f6"
+    },
+    {
+      "path": "public/assets/creature-avatars/zmey-headling/03.webp",
+      "subjectId": "zmey-headling",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 71244,
+      "sha256": "a0b3f68e0c7bd5a14824491c3154d9f1276bd77a1035298cf91eab494b34a17b",
+      "gitBlobSha": "3b01b6b4ef15b08b9cdb95976994bdd6185e893b"
+    },
+    {
+      "path": "public/assets/creature-avatars/zmey-headling/01.webp",
+      "subjectId": "zmey-headling",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 79380,
+      "sha256": "aad2bc27111b7f9d38ce6e2deb271ce6aedc87298d6914aac3c80007b5e125e5",
+      "gitBlobSha": "6528f27e887170165181adc96fbc5709fd4b4739"
+    },
+    {
+      "path": "public/assets/creature-avatars/zmey-headling/04.webp",
+      "subjectId": "zmey-headling",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 73950,
+      "sha256": "19847c24e8cf814c4ebbe7ce10fcff3f82d7290f88d992923b5d78ec3c4b872c",
+      "gitBlobSha": "1e126c5d1005c0d67a3dba7a379aa2f7d528d88b"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/rangale/01.webp",
+      "subjectId": "rangale",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 82018,
+      "sha256": "9833a8f3f5d73835b2a61dc11316e6d8219e047963ec7b4fcf15b052143abb41",
+      "gitBlobSha": "cc00ed4a058b453b92940f0f9d815e457f462b44"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/doppelganger-agent/04.webp",
+      "subjectId": "doppelganger-agent",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 85728,
+      "sha256": "7a7ebc8cff22bbabd8c88420f2de23e914f584c3e17c0793bf6ea491b3e49a16",
+      "gitBlobSha": "d6d7f36bc1acd95f400ad8bb1d44239a6b323dc0"
+    },
+    {
+      "path": "public/assets/creature-avatars/zmey/03.webp",
+      "subjectId": "zmey",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 68506,
+      "sha256": "4352f7bfda6e8bd4153cc26836be669dd11d8fcfc4831fa81d17ac610e3c2bdf",
+      "gitBlobSha": "9457a8fbad291421be59ad4d849f36fe96e005c9"
+    },
+    {
+      "path": "public/assets/creature-avatars/zmey/01.webp",
+      "subjectId": "zmey",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 69668,
+      "sha256": "ea7d7478aaf66253c077e3f11a6f7eb73d237547e4575d6f8ad67589458f3a76",
+      "gitBlobSha": "b87c029647e13a8dbec2b2759cc6a7df089b3938"
+    },
+    {
+      "path": "public/assets/creature-avatars/zmey/02.webp",
+      "subjectId": "zmey",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 82482,
+      "sha256": "d5ff83cbe5a344bcb7f8d479bf67784d58c9d3b1c9ff3e8e72a7baf2958fabc0",
+      "gitBlobSha": "800909cf21d3ee5b5fcd5afeb3ae170773d4688c"
+    },
+    {
+      "path": "public/assets/creature-avatars/zmey/04.webp",
+      "subjectId": "zmey",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 71752,
+      "sha256": "c6b9d1b85dc3ae8730e361bcea247fd39c13898ad238f69c327c5d507e291f1a",
+      "gitBlobSha": "ba4a01f51684e7381c3e95df465114ffd48fec9a"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/rangale/03.webp",
+      "subjectId": "rangale",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 97802,
+      "sha256": "f1754562df8c4f16f3cd42d007a224d98e7a16263b56e3b9ebbb8314bb951bb6",
+      "gitBlobSha": "fdb658bc92097bfa5adab82cfae5b780d85adce0"
+    },
+    {
+      "path": "public/assets/creature-avatars/zombie-horde-a5e/04.webp",
+      "subjectId": "zombie-horde-a5e",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 56072,
+      "sha256": "b948ceaba72832feb58aed27bf6e57fcaeee043755ea8f46290e727e05a6c309",
+      "gitBlobSha": "67ffce634f2e5796b8f4c20916642f6abcf83a3c"
+    },
+    {
+      "path": "public/assets/creature-avatars/zombie-horde-a5e/01.webp",
+      "subjectId": "zombie-horde-a5e",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 70940,
+      "sha256": "7c6c826c507a13df54f6ff4ddd15f03e21af598ba6b989a7a0517d82e8e83bdb",
+      "gitBlobSha": "ecb4ccd2aa11dd7ac4f5fb3531ae96a466bcbe3a"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/rangale/02.webp",
+      "subjectId": "rangale",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 89058,
+      "sha256": "76817b84e8503b1a8de30c0f3a264604b053aa5e7b7ad78db9adf0c3006ad102",
+      "gitBlobSha": "479b972abffa54e4642e733ac41ea478f5127b19"
+    },
+    {
+      "path": "public/assets/creature-avatars/zombie-horde-a5e/02.webp",
+      "subjectId": "zombie-horde-a5e",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 63460,
+      "sha256": "8117919478d77500a347c6c24a1d95e0c078304697e94b186283e8515e9dbfd1",
+      "gitBlobSha": "c5ceaeff288e1f9000b4a3d023900c6a5dc237e4"
+    },
+    {
+      "path": "public/assets/creature-avatars/zombie-horde-a5e/03.webp",
+      "subjectId": "zombie-horde-a5e",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 62562,
+      "sha256": "e268056c4817b445a044c28ef99b89878cef2b4975616fe4238d856bf45a25a6",
+      "gitBlobSha": "05191f05fc1d3c964a2ba7d9716a584131a608ff"
+    },
+    {
+      "path": "public/assets/creature-avatars/zombie-knight-a5e/01.webp",
+      "subjectId": "zombie-knight-a5e",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 51066,
+      "sha256": "90bf45c3d8c42714694de3293bae8724a9c390147ab85f48cca2aab71e4873f6",
+      "gitBlobSha": "9aad33ed8333174baa0b6059c0c0bb6ca6a22be1"
+    },
+    {
+      "path": "public/assets/creature-avatars/zombie-knight-a5e/02.webp",
+      "subjectId": "zombie-knight-a5e",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 56012,
+      "sha256": "093c64470816c458201b257bc37106b270d740e9b2dff7964633df4e0fed2f88",
+      "gitBlobSha": "9b6dd74d0ad26ce013e67dc91c17501cdaeff8ef"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/swordsman-incarnation/02.webp",
+      "subjectId": "swordsman-incarnation",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 63994,
+      "sha256": "8d464b88878f3ece3aa0227e10963a59922edd49fc7f81263069cec626765292",
+      "gitBlobSha": "f55865014d0dbb059926b1a03271f2e2b66b4835"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/rangale/04.webp",
+      "subjectId": "rangale",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 118558,
+      "sha256": "f1d92086549aec71e16939cea1b062b52b785e4d99e3f07e13d522003bf8ec5b",
+      "gitBlobSha": "3d00e1cf0dcc8d4e94d85b98243d8efe9f9969fe"
+    },
+    {
+      "path": "public/assets/creature-avatars/zombie-knight-a5e/04.webp",
+      "subjectId": "zombie-knight-a5e",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 57350,
+      "sha256": "ec7ddf31961a7a64542e2f206b6ae7affdc69823feb70dcab988ed0b179363f8",
+      "gitBlobSha": "bb43dc7bc95b4bcceb3c2699401029d563b2de9b"
+    },
+    {
+      "path": "public/assets/creature-avatars/zombie-knight-a5e/03.webp",
+      "subjectId": "zombie-knight-a5e",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 72570,
+      "sha256": "d5a00d1a74167683175a090ca6b69c22bee61b79a6e8629bda443f52c99630cd",
+      "gitBlobSha": "a13b8916ff5ce9d9d51e77830866e8b8cc6c4f68"
+    },
+    {
+      "path": "public/assets/creature-avatars/zombie-smokeplume/01.webp",
+      "subjectId": "zombie-smokeplume",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 50848,
+      "sha256": "86f6c3d45ce05fb2f64d3c8bc2f2cfcf8e03f1bb93d60077bd6f8583fb2a6533",
+      "gitBlobSha": "f153d07d07169632e7ee0358584efc8b9db4f9d9"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/swordsman-incarnation/04.webp",
+      "subjectId": "swordsman-incarnation",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 84900,
+      "sha256": "dc74632fa5bdd495d032240d1f7e61d01d1d52cf6313214d7a623ef42c22ea08",
+      "gitBlobSha": "795a29a235abdfb9ac876afac872e6b6b2d9d426"
+    },
+    {
+      "path": "public/assets/creature-avatars/zombie-smokeplume/02.webp",
+      "subjectId": "zombie-smokeplume",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 50462,
+      "sha256": "8add8f0ccc2d12e1c67100098369dcb1e28163feddc3a6b45b53afa644fc3383",
+      "gitBlobSha": "6c1a8bf0f81654459435e6a9d4cbf7e301234238"
+    },
+    {
+      "path": "public/assets/creature-avatars/zombie-smokeplume/03.webp",
+      "subjectId": "zombie-smokeplume",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 68110,
+      "sha256": "5267b773ddc3afee273da222c8d7e92be8a2273d9db75e75fe2787fa982e8973",
+      "gitBlobSha": "2a85faed346f96a4c2a202b454e07cc57cc831b9"
+    },
+    {
+      "path": "public/assets/creature-avatars/zombie-smokeplume/04.webp",
+      "subjectId": "zombie-smokeplume",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 49772,
+      "sha256": "ae8a4469d906781ce023baddb501064eef7137d3fb564ace2f3cc493a0f0e6fe",
+      "gitBlobSha": "c69de867c64029482f2ea316ac44fa0e9095c791"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/swordsman-incarnation/03.webp",
+      "subjectId": "swordsman-incarnation",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 72624,
+      "sha256": "e91bef2f005a3e7901a01acf7c06c61df18408d3e8bd8ab6fbbf0b13310f4a93",
+      "gitBlobSha": "b971c8f69187e9c87ed62a483bb199cbe3cfad30"
+    },
+    {
+      "path": "public/assets/creature-avatars/zombie-voidclaw/01.webp",
+      "subjectId": "zombie-voidclaw",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 49578,
+      "sha256": "25f60109eb8a2cccfa6c8127b29a2dfc5337e6bf0afc1fcdead61ba7af522b98",
+      "gitBlobSha": "e1210eb48988f745992fedd8934472eb1532a06f"
+    },
+    {
+      "path": "public/assets/creature-avatars/zombie-voidclaw/04.webp",
+      "subjectId": "zombie-voidclaw",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 52454,
+      "sha256": "97ecad81d1f4c97cd7eff53e2157d3312205757019963ba81f7fad6b10331326",
+      "gitBlobSha": "20f9cc1cdedd0092e28d8434a10244feb34a3b0e"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/the-voice-of-rot-zg12/03.webp",
+      "subjectId": "the-voice-of-rot-zg12",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 68354,
+      "sha256": "9d4e05a5a41842e7edeb76bcafbc3da278e124b395eefd279dc882eeed021e96",
+      "gitBlobSha": "bc3a143a18a1b22f3e7b52ee8f28d5981329e5da"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/the-voice-of-rot-zg12/02.webp",
+      "subjectId": "the-voice-of-rot-zg12",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 76720,
+      "sha256": "6404cf7836928c85609a629898d63926cd4564e92cc6b3488a10e634502d9dd9",
+      "gitBlobSha": "c62fe3e498a1d3bfd044276ac4479e098cff6f13"
+    },
+    {
+      "path": "public/assets/creature-avatars/zombie-voidclaw/03.webp",
+      "subjectId": "zombie-voidclaw",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 60204,
+      "sha256": "1457a2ab9fb33002e2aed9e9760e70333ee003af606b6da34eb8601cfab7371e",
+      "gitBlobSha": "86672359aff794394fe2aae574e6a4231dee6178"
+    },
+    {
+      "path": "public/assets/creature-avatars/zombie-voidclaw/02.webp",
+      "subjectId": "zombie-voidclaw",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 51516,
+      "sha256": "7d3e5df1adb101bbb2c3c31bf55615b93f00f5713820dc5ccd059d161c6cfadd",
+      "gitBlobSha": "d8119c29db6d7decec3013914665c5798d600d61"
+    },
+    {
+      "path": "public/assets/creature-avatars/zombie/03.webp",
+      "subjectId": "zombie",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 46616,
+      "sha256": "4195ecbc622f8cf71e73fdf8736196cf4d94d2fa88be69cf0af66968a6636019",
+      "gitBlobSha": "b0978b4904638cd2f5a7cb34890e5965977593b1"
+    },
+    {
+      "path": "public/assets/creature-avatars/zombie/02.webp",
+      "subjectId": "zombie",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 57960,
+      "sha256": "d85bdfaf8e9581da71f33948c0e6106c1c26fedc0716e22168b262a02cf99cea",
+      "gitBlobSha": "35d326ca0d1e2af435f083966ebe457289909658"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/the-voice-of-rot-zg12/04.webp",
+      "subjectId": "the-voice-of-rot-zg12",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 109042,
+      "sha256": "c35c9f69d04b489a532152ae6b9b37e35729c1950f703a0751f9e4eb86e937d4",
+      "gitBlobSha": "aa2f7047f3ad7379c697aa1295e60fd45bf0addd"
+    },
+    {
+      "path": "public/assets/creature-avatars/zombie/04.webp",
+      "subjectId": "zombie",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 57584,
+      "sha256": "baab515717a0162235dfc17e659a24bf69663ecefe8146043cb6eee2eee45421",
+      "gitBlobSha": "c3e4e04a4f38c17f65c4c66940f5120a4afdb9b4"
+    },
+    {
+      "path": "public/assets/creature-avatars/zombie/01.webp",
+      "subjectId": "zombie",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 57904,
+      "sha256": "925ae72ed07bc6677f0fb60e0d7765688637142f0d90ce404942eaecc25b6e7c",
+      "gitBlobSha": "e5925620b607c4c72f7f52d46696681c0fab9fa4"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/sorcerer-incarnation/01.webp",
+      "subjectId": "sorcerer-incarnation",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 61314,
+      "sha256": "3f7ee2b58cdb87dc04e91d0dbf6e82e06df5316b3d47ab90b47dbb28d95c2743",
+      "gitBlobSha": "579edbe1623a897b70075ace5922b4acd53ac0c0"
+    },
+    {
+      "path": "public/assets/creature-avatars/zoog/02.webp",
+      "subjectId": "zoog",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 67504,
+      "sha256": "b61b627f73e555fb66b50937cbce46eaa93964faaa9dc1c679694e1b40ec3e3a",
+      "gitBlobSha": "2a36510f8217dec8d800a3c9d952af6041b74214"
+    },
+    {
+      "path": "public/assets/creature-avatars/zoog/03.webp",
+      "subjectId": "zoog",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 80424,
+      "sha256": "65da8e7aa3681d7540aec3e637fa788e923911598fcf126d716cac548cdff83b",
+      "gitBlobSha": "f8631f160234743fe23b17e45e8bc4467c3f9317"
+    },
+    {
+      "path": "public/assets/creature-avatars/zoog/04.webp",
+      "subjectId": "zoog",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 69084,
+      "sha256": "769cd00257f7b2404f693eb8683d807b6399600bbb9c2d0b8e7dbd96ae576c1d",
+      "gitBlobSha": "9e35ff4ec83a7ee0b8f57fb054dd02dd77b2b0d6"
+    },
+    {
+      "path": "public/assets/creature-avatars/zoog/01.webp",
+      "subjectId": "zoog",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 59492,
+      "sha256": "b70cded968502f259d2191475c4db29db35e8dc423286ce953f38ee88c2c2f6a",
+      "gitBlobSha": "650df54ca09849ca19a05e24be3118b69d74f0e0"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/conspirator-incarnation/02.webp",
+      "subjectId": "conspirator-incarnation",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 71904,
+      "sha256": "de8c6ba46a460275f3cb88f9dcedc1d1c607af40290952cc4d4f21fdb689dad1",
+      "gitBlobSha": "bc1e817876a757a5cd32cee50e7636e7250f7727"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/conspirator-incarnation/03.webp",
+      "subjectId": "conspirator-incarnation",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 50414,
+      "sha256": "13440d7ff38bec9b54c48a87c91388c46d86cc1208f1c80b6af09ef096bc49d8",
+      "gitBlobSha": "07fe9973dc3cf7428c43463593d2fd68eca28714"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/holy-warrior-incarnation/01.webp",
+      "subjectId": "holy-warrior-incarnation",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 77014,
+      "sha256": "e1f14a7af880bef64bd84bd022bcb73e1133af8a6d3f63a20ae4f83a00a1569b",
+      "gitBlobSha": "88a76f92440e0f1fcc51006c59bdcdafc1c92d51"
+    },
+    {
+      "path": "public/assets/creature-avatars/zoryas/01.webp",
+      "subjectId": "zoryas",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 85990,
+      "sha256": "eb433e2bc647cdf716e81ce03a0373074c9727b779a45157fdb063199d1c4659",
+      "gitBlobSha": "08f46a930f19fcfcfed9465a0df94e600b85e216"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/conspirator-incarnation/04.webp",
+      "subjectId": "conspirator-incarnation",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 83768,
+      "sha256": "1860797f9cd57240781509cc2605e186577541bc88419b6803fc02075205bfe9",
+      "gitBlobSha": "fa103d84014c31555faa6903a5b3d308f9cb9aa2"
+    },
+    {
+      "path": "public/assets/creature-avatars/zoryas/02.webp",
+      "subjectId": "zoryas",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 91230,
+      "sha256": "9adb91e0da82b6b131730f8a7a741d56ae4aa1db828baeae9bd1f2fa5367ab71",
+      "gitBlobSha": "cf392985b99f292c9e4ee8b3dab4380b0d41b8e5"
+    },
+    {
+      "path": "public/assets/creature-avatars/zoryas/03.webp",
+      "subjectId": "zoryas",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 97898,
+      "sha256": "f5bd1c1a831ce4ae781ddd75558917430a838ec3aa06b80d408e822880f5f6a8",
+      "gitBlobSha": "58ced9a9e9b314dff5d09455c7f3fb6bc93fd67c"
+    },
+    {
+      "path": "public/assets/creature-avatars/zoryas/04.webp",
+      "subjectId": "zoryas",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 79414,
+      "sha256": "67f0b0da14bd4a982e6922ecc960315b507090889235e7e2169a8375c47e52e2",
+      "gitBlobSha": "6166cf5878681415f876f04125995272ccb4612f"
+    },
+    {
+      "path": "public/assets/creature-avatars/zouyu/04.webp",
+      "subjectId": "zouyu",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 66634,
+      "sha256": "1d1a6634acea453c9c0fd276769b84ce207f9b7a9693fe6ddbf82579cdf053f2",
+      "gitBlobSha": "df220f1e74709897cf1e8d552a9fd930df27408d"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/loremaster-incarnation/01.webp",
+      "subjectId": "loremaster-incarnation",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 69090,
+      "sha256": "ce0c853aa42a996369353a498f26a23b3909754ad013eef143292ac6138103f7",
+      "gitBlobSha": "3d0264ffe0a6737395fd7c6c181873c1f7319b91"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/loremaster-incarnation/02.webp",
+      "subjectId": "loremaster-incarnation",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 65876,
+      "sha256": "ed67b2dadbccd64877fdb1659b597d056dc6d553ede3f57910d98fa9289d12af",
+      "gitBlobSha": "8e92a6cb755d6b3ab5ef1fff8a86a21804c538d2"
+    },
+    {
+      "path": "public/assets/creature-avatars/zouyu/03.webp",
+      "subjectId": "zouyu",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 83016,
+      "sha256": "d48aa268afd3bc83ea1fcbe17dab08ec38566d4586df551972c8af880fd2d7f1",
+      "gitBlobSha": "66577c4ca5d0be67c118c8dc3c3406313cedafbf"
+    },
+    {
+      "path": "public/assets/creature-avatars/zouyu/02.webp",
+      "subjectId": "zouyu",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 68076,
+      "sha256": "cf494af3d2ccc557e55cb61241d70ab5a38a2fd0e4dc693c57452d03c7e7077a",
+      "gitBlobSha": "69c724917df5f6bcc86015260dcb3f0ae1232844"
+    },
+    {
+      "path": "public/assets/creature-avatars/zouyu/01.webp",
+      "subjectId": "zouyu",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 105518,
+      "sha256": "60bb5d3bb392f54b243455d97a4451874115110bd752b3103ccb17077c0b7c02",
+      "gitBlobSha": "fcca9b27ae5caec95d5ab37bb06addc0490fa882"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/politician-incarnation/01.webp",
+      "subjectId": "politician-incarnation",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 51682,
+      "sha256": "74fdd97017143dbd0768daed666c19bdacafc5f84dea9f603deccd13094b09ea",
+      "gitBlobSha": "7241d8529d89d614be90886e63997f76448ea480"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/sorcerer-incarnation/02.webp",
+      "subjectId": "sorcerer-incarnation",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 58012,
+      "sha256": "360e4d12c293fd75c39668865e6350087682cfd9bb5edee78f653e41f8a05d97",
+      "gitBlobSha": "cb9f782a6fb2fc8bd55c4c503755fb71bb1cb4a0"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/loremaster-incarnation/03.webp",
+      "subjectId": "loremaster-incarnation",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 78938,
+      "sha256": "49e48d74b9fb1a24d63a5f5707d3b6592c383acf7a1b30ba7e7eb44f79cf4d01",
+      "gitBlobSha": "ff5c3cf0f255e3253570421b61d61333ed28ec49"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/sorcerer-incarnation/04.webp",
+      "subjectId": "sorcerer-incarnation",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 91300,
+      "sha256": "6aaf2f42805c36a9ad8ebdbe88b8cb53ff18f22ec3ab1adddc5bb7d10f8c1036",
+      "gitBlobSha": "d6d0a9156c02ff353564e4f1379918936aa8e638"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/sorcerer-incarnation/03.webp",
+      "subjectId": "sorcerer-incarnation",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 56966,
+      "sha256": "5255c41d0aaeef8ed00624828efbb336b7b4df9c0085d6b13cf44d8292f595a8",
+      "gitBlobSha": "82a330b87b10a7bc0e2d0251081fbea4178ed610"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/technologist-incarnation/01.webp",
+      "subjectId": "technologist-incarnation",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 68526,
+      "sha256": "48d63bef8d1b4e1221f94b6be015a7a8b211683fc6e193f981770942096a7af5",
+      "gitBlobSha": "3976c8b811b505b38660aa04299c581f92f19ba4"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/holy-warrior-incarnation/04.webp",
+      "subjectId": "holy-warrior-incarnation",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 103204,
+      "sha256": "48a5c30ae66419e7991688a84af0d0dbbc861adc27d53349742672fdedf3e6a5",
+      "gitBlobSha": "8cd2f54e25d84acfdd38eaeca286f93e789854cf"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/holy-warrior-incarnation/02.webp",
+      "subjectId": "holy-warrior-incarnation",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 70176,
+      "sha256": "49d2afdba043bc2cb4af02e5c075a33eafe4d18f3f3d483d764e074b9152b10d",
+      "gitBlobSha": "48709eb39c0a612246bedb4ef5379469be420769"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/holy-warrior-incarnation/03.webp",
+      "subjectId": "holy-warrior-incarnation",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 75888,
+      "sha256": "3a49867930fb35a54b365588e4db636d208adf0a0eaca562443a1635dcf8d320",
+      "gitBlobSha": "ae82ec49912471000bdbf1820f3687fdadfedf43"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/politician-incarnation/03.webp",
+      "subjectId": "politician-incarnation",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 63472,
+      "sha256": "43dd97238c26de7bbf6d17e9cc0083be413cd5c58fa2a9357681cbbb69044606",
+      "gitBlobSha": "794cde55161be49762b0556e8d60a9604c7fd324"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/politician-incarnation/02.webp",
+      "subjectId": "politician-incarnation",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 56950,
+      "sha256": "d6a50321d055002835b278c25039734a9fd12d581b21f5bbe8802dcf4ce325e4",
+      "gitBlobSha": "c92bc8699395607940be17d76e0659e73da2e098"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/politician-incarnation/04.webp",
+      "subjectId": "politician-incarnation",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 71164,
+      "sha256": "dfe366ce9fa7770f00c71685fa022ba5671683aacbf1c1e21134cfea8cffa976",
+      "gitBlobSha": "682f58051206abe4bdbfa5e767ab1216e7b99ca8"
+    }
+  ]
+}
