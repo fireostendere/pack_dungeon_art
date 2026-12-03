@@ -1,0 +1,404 @@
+{
+  "images": [
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/monarch-thisraldion/02.webp",
+      "subjectId": "monarch-thisraldion",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 98260,
+      "sha256": "696c260d95cdabdc2085a326d824275bbfa928c017534a1e357654b0ee50d29b",
+      "gitBlobSha": "b9f0a1694f566669b11f7ae0c6e431ed7961c150"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/loremaster-incarnation/04.webp",
+      "subjectId": "loremaster-incarnation",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 77138,
+      "sha256": "63fac63491148ae33c4ea1f06d49b97275ba5cacc14e5d2ce1fa999775d12469",
+      "gitBlobSha": "67bc9c1ac729620f4567b1978710264898537a15"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/atsla/01.webp",
+      "subjectId": "atsla",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 66848,
+      "sha256": "3b994e96b81fb571dd6e6cfdd3aa1fff7f9146ca9a0a29c0576ae0862e9d1310",
+      "gitBlobSha": "86caaeb19ceb66fe774291592f8994096bd0a421"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/monarch-thisraldion/01.webp",
+      "subjectId": "monarch-thisraldion",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 110690,
+      "sha256": "411751ef8c338ffcad93b699608eb2479e8108e70d9a4c2efdac22fe57ab762d",
+      "gitBlobSha": "c13f52075c708974aba9ecef5d25a8ed6900442b"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/furg-the-toadstool-sage/01.webp",
+      "subjectId": "furg-the-toadstool-sage",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 106118,
+      "sha256": "a2cfcb00cbd8dc0d0b2e44c2ee25d4a6fca7fe786485a2b821850ef091f14bca",
+      "gitBlobSha": "881aef3290ee72dd00ffe2b7e525f847cd44baec"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/karrest-the-fire/01.webp",
+      "subjectId": "karrest-the-fire",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 59720,
+      "sha256": "11899b124007e5a77c8e6ddccad985f5bfbb6769f9c481fbbda666d1444a67f3",
+      "gitBlobSha": "41f3bfe33172281e217a67ff37549d45f45e50bd"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/technologist-incarnation/02.webp",
+      "subjectId": "technologist-incarnation",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 70136,
+      "sha256": "91a3d3b29ebbfe131f86375ae4a0fc6b288bec75fb281215a03da0ca81475c7c",
+      "gitBlobSha": "5ff669f131cbf31a196fb37118b941c69a9c1e26"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/monarch-thisraldion/03.webp",
+      "subjectId": "monarch-thisraldion",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 95566,
+      "sha256": "4549a167e6905bd37528b53baded29653c518bc5c4f76c7a49a4e45f7342f45b",
+      "gitBlobSha": "8d2109bf5627defec82e3674554279efcee582c7"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/technologist-incarnation/03.webp",
+      "subjectId": "technologist-incarnation",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 82168,
+      "sha256": "4d20ed2bebdf8f5e4e392bd787c5c6c286a2d7a9aa72db23dcebb16427e98e48",
+      "gitBlobSha": "4d118ed5c54415e9dbc55e0a2070fabd75a90124"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/karrest-the-fire/02.webp",
+      "subjectId": "karrest-the-fire",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 76550,
+      "sha256": "e828411cba3ee6dc8265389a50aa93f49952039efa908c6e70d74ca41544e9d9",
+      "gitBlobSha": "db12045d65c99ae21a2cc332c396d14c5fb9d99a"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/technologist-incarnation/04.webp",
+      "subjectId": "technologist-incarnation",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 103012,
+      "sha256": "a0074f160a583a56abc50a54fb877ea3bda21d2942b1304cf38f6835e960bc6f",
+      "gitBlobSha": "96ed32ae08cc8d5678e7ffffc76ea8a77893aec8"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/atsla/02.webp",
+      "subjectId": "atsla",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 81486,
+      "sha256": "7d6c7a486a61058ff6702be3a4c7f9810c6508c6bea292e9dffc548ed1b4d156",
+      "gitBlobSha": "ccd3abfa182067800a2e6a5bd209a0693032ae9e"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/monarch-thisraldion/04.webp",
+      "subjectId": "monarch-thisraldion",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 113496,
+      "sha256": "f0d0ea92a5c8ba7773e3e57c6fbcad6b42b22cd3d326eb7a3fa60d211686d7f8",
+      "gitBlobSha": "b49ecc0ac7cfe2c3180e7a43a98e3f21e889f778"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/atsla/03.webp",
+      "subjectId": "atsla",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 75900,
+      "sha256": "c19a33728789751f5d2639dd80a91f0774eee43b4ba4377f3ae72b85b9648aaf",
+      "gitBlobSha": "2b37244e431e7ef4dd6d70857e2f759d0f594f06"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/karrest-the-fire/03.webp",
+      "subjectId": "karrest-the-fire",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 79888,
+      "sha256": "b1f319c359b557fa9f2902722ae752beb16bc75d04a719f76272f300fb41ebca",
+      "gitBlobSha": "7cb6f6ca69044067f2a76b818a436d5a4c2b94c3"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/atsla/04.webp",
+      "subjectId": "atsla",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 102154,
+      "sha256": "e8ccec649580f6c424b537a7ffadaf6b4e6d804b4d0ebc7bbc824b15bc4ca6b4",
+      "gitBlobSha": "e076708067c7300d4213de7a5df9d167dd32c1de"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/furg-the-toadstool-sage/02.webp",
+      "subjectId": "furg-the-toadstool-sage",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 104030,
+      "sha256": "ab26556724851756955c3ca0f65337430ec15dd4c2493081b407960d67d6fe8a",
+      "gitBlobSha": "5a83d84bf187b1fbe2e08c12f355e6de558d999f"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/karrest-the-fire/04.webp",
+      "subjectId": "karrest-the-fire",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 85520,
+      "sha256": "8cd2339841cfa1782582d6991f31eb68c7e5841b6cae4c42a01ce6e3ecb8055c",
+      "gitBlobSha": "91394de99a1ad2193199202026a12ef34791819e"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/sallin-the-dryad/01.webp",
+      "subjectId": "sallin-the-dryad",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 133054,
+      "sha256": "e211b471eb77824c3dc48bc42e53432df898efa3fb204b6f60480c730ec8f62f",
+      "gitBlobSha": "5d391ed58e09d47eb011ecf8af5df55c0bc36237"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/lerina-the-reseen-marauder/01.webp",
+      "subjectId": "lerina-the-reseen-marauder",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 91756,
+      "sha256": "e7340debcd512691eb382f35200731c86720b24ac0cc56c2f6bcf41954b1ace2",
+      "gitBlobSha": "90de958f14c601d6aebfde17888b3b327f9c09c4"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/furg-the-toadstool-sage/03.webp",
+      "subjectId": "furg-the-toadstool-sage",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 117724,
+      "sha256": "93f8a21362d74cfe5a403adb1c88f00cdfc7daf8dfe8730bdc146673bc50ba63",
+      "gitBlobSha": "9023d6b486306147c569f39d0abd03e74911582d"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/furg-the-toadstool-sage/04.webp",
+      "subjectId": "furg-the-toadstool-sage",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 116666,
+      "sha256": "db4ae5298bdcb047040ce2d3fd6451ea7a7badd4bee7ee323991c513fb78c276",
+      "gitBlobSha": "7ab37a7815481afb54e1659d0411f0913e5d9525"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/olazdor-archfey-of-winds/01.webp",
+      "subjectId": "olazdor-archfey-of-winds",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 86344,
+      "sha256": "9394f7fbd8e60715aac864319b07682fc02c93587d4454850d32c1d30312190c",
+      "gitBlobSha": "8f01948b0613d5b4c21b2d632ff62a4593f0ce05"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/lavac-the-gremlin-herald/01.webp",
+      "subjectId": "lavac-the-gremlin-herald",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 79160,
+      "sha256": "7e0de332ac6b8f596aa12a9c6cb44615135ae2013032829653b325b69ccd5318",
+      "gitBlobSha": "0e1e0cd58a56aa6b7d1ce9532e89311384beb103"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/sallin-the-dryad/04.webp",
+      "subjectId": "sallin-the-dryad",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 132062,
+      "sha256": "8927d13906c4bbd0a38abf58f6e2a0163ed82e9478f1b8a489cdc0475af08438",
+      "gitBlobSha": "fcea29991550ebe3064be34b27b2496173d200a6"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/sallin-the-dryad/02.webp",
+      "subjectId": "sallin-the-dryad",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 116278,
+      "sha256": "188b1574a9ad0927040b2905c4fdba975499fa0a9e757d5c43a55fd3297640ef",
+      "gitBlobSha": "04712937bffb18498144dc86e9d9445a8435ea31"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/darbony-the-gruff-goat/02.webp",
+      "subjectId": "darbony-the-gruff-goat",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 105964,
+      "sha256": "284498c9325ac0826bf91ddf8bc5182f0e989df3a4c7c5e8dad7335ce12689d4",
+      "gitBlobSha": "df4214de00749d89db959555e61fe8a649dae112"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/sallin-the-dryad/03.webp",
+      "subjectId": "sallin-the-dryad",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 117892,
+      "sha256": "c05eaa365a45c1a57d18d5833d7e8bd88c3fd34fcdb04d329f8f4c3d3002c423",
+      "gitBlobSha": "c5469758fcd2141037db6e41bbb6b1540d706946"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/olazdor-archfey-of-winds/02.webp",
+      "subjectId": "olazdor-archfey-of-winds",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 97000,
+      "sha256": "05d28ed4713f6945877d83fc20a571602ad9db3b8c9c1902076f4d4cfe0c482f",
+      "gitBlobSha": "de6a20d16264315449f5cb552f82eec581f19df4"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/darbony-the-gruff-goat/01.webp",
+      "subjectId": "darbony-the-gruff-goat",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 101750,
+      "sha256": "a7bca1540d9d384407c358d88276b97cea624405ae8380a64a095da07a3db8a3",
+      "gitBlobSha": "ddc67c356b0da424abe9d870a46fe325e61adc90"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/lavac-the-gremlin-herald/03.webp",
+      "subjectId": "lavac-the-gremlin-herald",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 77558,
+      "sha256": "329cc070ea10f45c38f4f090aac068ce466d55006e5063ed5a6f683b54de98d5",
+      "gitBlobSha": "876b512f56608823267505b18ed3594f911f4641"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/lavac-the-gremlin-herald/02.webp",
+      "subjectId": "lavac-the-gremlin-herald",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 78908,
+      "sha256": "681e74bd0b9b5776ce095c32690bef0729a6c63552613edcf7f527d20b4f6a4c",
+      "gitBlobSha": "c47a114907254d037a2da89f17de63d290d0c372"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/darbony-the-gruff-goat/03.webp",
+      "subjectId": "darbony-the-gruff-goat",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 99466,
+      "sha256": "c61aff66c45ab2b8405d89f66597e5044225ff5a26017d6bb67e67d0f1679696",
+      "gitBlobSha": "20ac2a5940d0b9ed24a758d9a1bfde6a51f4f5f7"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/lavac-the-gremlin-herald/04.webp",
+      "subjectId": "lavac-the-gremlin-herald",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 95386,
+      "sha256": "54ef29f323d0a608aa847eda374d91fd3b7e2e3c93565ed7bed188d94c281567",
+      "gitBlobSha": "a2ce3b8d0ea8316a29018da75029b29a4e93130d"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/lerina-the-reseen-marauder/02.webp",
+      "subjectId": "lerina-the-reseen-marauder",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 109770,
+      "sha256": "0baff1b5926bcbe3cbfbc452338bc50c5e23b624d0a3a23bfb0bc335479038ed",
+      "gitBlobSha": "2300101ac6c3f659d9c15620b8c77e0dae9f1948"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/lerina-the-reseen-marauder/03.webp",
+      "subjectId": "lerina-the-reseen-marauder",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 93594,
+      "sha256": "406d6c3af9baf41cd93f5951ff064715d93eac9b55324f4da1b4a2014a5f1e33",
+      "gitBlobSha": "196849b740be5367f2876072b283a34b2c39166c"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/olazdor-archfey-of-winds/03.webp",
+      "subjectId": "olazdor-archfey-of-winds",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "zeitgeist",
+      "bytes": 85250,
+      "sha256": "fb0121ffe6b9d8736d8941b8cd384f694cf96dc4dca5969d28b1dd85b2954cc4",
+      "gitBlobSha": "2fedfa279ec08d77eed06942bc72938b2363f4bc"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/darbony-the-gruff-goat/04.webp",
+      "subjectId": "darbony-the-gruff-goat",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 120152,
+      "sha256": "2ea354faf8d412b7ab61ffed09dec6b42ae0d3c4f4d7378c77ea8d4ef9cb2cb3",
+      "gitBlobSha": "cfdff8e4c36a5aac701f856ee411842fb6f7c13f"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/lerina-the-reseen-marauder/04.webp",
+      "subjectId": "lerina-the-reseen-marauder",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 90494,
+      "sha256": "81df71b3f3abdadc7784ad861d50cd86e291ea196f5eb96e02c7320a95b2ac40",
+      "gitBlobSha": "49b2317160a37835d587b467feb342bcf5d88ddd"
+    },
+    {
+      "path": "public/assets/zeitgeist/creature-avatars/olazdor-archfey-of-winds/04.webp",
+      "subjectId": "olazdor-archfey-of-winds",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "zeitgeist",
+      "bytes": 99498,
+      "sha256": "95378c04362ac1e15706325359c10287a494ad3fd74a4253c9e2faa0dcb5d380",
+      "gitBlobSha": "27208d92734f237d4f0ec70e478e0b083365602d"
+    }
+  ]
+}
