@@ -1,0 +1,319 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-lerina-the-reseen-marauder-04.png",
+      "sha256": "4cc62ddea53dee277bfef8143938cd4aeedd6fe6c246a333aefa2257fe4cbaa2",
+      "bytes": 2930644
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-lerina-the-reseen-marauder-03.png",
+      "sha256": "b5d4f82b64e32920d774287d25fd9145c8c465647600ec50fe15dccfb17e41c5",
+      "bytes": 2953247
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-darbony-the-gruff-goat-04.png",
+      "sha256": "eb3aac530b76723cb244da855390754b15814161349982cb409228057fbd4c21",
+      "bytes": 3171034
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-darbony-the-gruff-goat-02.png",
+      "sha256": "b77efe5735199658c5daa27b9e910394a55a6215ce6bf8140fc960e134392f7c",
+      "bytes": 3028432
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-darbony-the-gruff-goat-03.png",
+      "sha256": "3c74373c08317c63d8d5d7361623a2c4ca6621965a0ec8d515c57b962296223b",
+      "bytes": 2818257
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-lavac-the-gremlin-herald-04.png",
+      "sha256": "601efce37ab7676da92e4c7fd9144136b6ec61bdfbe50709a4b449b8b9c187a3",
+      "bytes": 2750627
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-lavac-the-gremlin-herald-02.png",
+      "sha256": "f25075863aada14c68fbd3f4c41338ef2a3ab1fdcb90a6d1bab0844e649b6e15",
+      "bytes": 2655828
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-olazdor-archfey-of-winds-04.png",
+      "sha256": "feb293c9a8da2f79c107be7dc85e8aa01e9d1e547a386460c4848f34442dbc0a",
+      "bytes": 2849785
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-lavac-the-gremlin-herald-03.png",
+      "sha256": "6b2d6008d87223e40e0cf6fc196a941eb7deab1b20d07afab6af3b58d13e7e2c",
+      "bytes": 2554287
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-lerina-the-reseen-marauder-02.png",
+      "sha256": "1f718d0d954642aa5337f1bf302e46317d920d39b990b726b942c00b0cc9da91",
+      "bytes": 2752889
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-darbony-the-gruff-goat-01.png",
+      "sha256": "21c2677c1630145d9b8b773453b8247ca2b2eb5d1119fe56e4ee6cf9fba7f94e",
+      "bytes": 2905737
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-sallin-the-dryad-03.png",
+      "sha256": "c271a3d46266cdc7b239ca0e4034fb0f438db4a58a761ba108bc5da53b42bf7d",
+      "bytes": 2967462
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-olazdor-archfey-of-winds-02.png",
+      "sha256": "164990c87ffa3d0677e40e5785324d4d6f08a4676f1b8f95f9d24b7e3699eaa8",
+      "bytes": 2779508
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-sallin-the-dryad-04.png",
+      "sha256": "fcad7932d22edbd865abd02e6a497a6bbb3272d9b8ded4b6697cf30c6491c2a1",
+      "bytes": 3287244
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-olazdor-archfey-of-winds-03.png",
+      "sha256": "1af37976b9b5306a4302da783026160d61f6d787b999efa4d143bbcd98dcb398",
+      "bytes": 2742423
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-lavac-the-gremlin-herald-01.png",
+      "sha256": "8043d7532ba60f3824204d856baf28a6843ddd406146a9295322c09783f5dafd",
+      "bytes": 2704413
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-sallin-the-dryad-02.png",
+      "sha256": "b5be7b63314b6be35e07ed5f3331e52af200c58402583d5d32c7f2377d3c07e4",
+      "bytes": 3017868
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-olazdor-archfey-of-winds-01.png",
+      "sha256": "3f8107bf1eaa2af8dd09df624d6d3b1d143d9b5ecaa65798c2f252b07eaba587",
+      "bytes": 2843850
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-furg-the-toadstool-sage-04.png",
+      "sha256": "0ac8b4783b45713ebe04fa686c1fc33eff1fbe946d8b867ae7de84c1ef8f2f54",
+      "bytes": 3007918
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-lerina-the-reseen-marauder-01.png",
+      "sha256": "e4dc48dcc1596f7087538b5c85a0a6488069b6a08c3513f712f09f8b4fe76c2f",
+      "bytes": 2769275
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-atsla-03.png",
+      "sha256": "b1d1b7b44fedf1b90b8b7c985191b5ce9a7f138ad0bc79b7492ab72c398824ce",
+      "bytes": 2515036
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-sallin-the-dryad-01.png",
+      "sha256": "e7479afe484a4f82e9d902dff3a2630b97a96ba45b7d798e62d4465d63a3c30a",
+      "bytes": 3374240
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-furg-the-toadstool-sage-03.png",
+      "sha256": "8868242964e5122c23b4c17cea2507a1a73a7087a447f1a9c01e60f71c8023c3",
+      "bytes": 3049436
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-atsla-04.png",
+      "sha256": "b9d628232d7b6d1130e80b24c2ab5822bbadf042fcdaa3fe545cf30db6d2c096",
+      "bytes": 3076067
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-furg-the-toadstool-sage-02.png",
+      "sha256": "619509f886ce8db16086a10fd21b0d7842bdb4c5b3039ba3990f79fe0be0d45a",
+      "bytes": 2962614
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-karrest-the-fire-03.png",
+      "sha256": "29f7991d94d4bb1d9f9830b28f1a7ad344dfa35d9cc8dd07631fcb2521ca977e",
+      "bytes": 2616594
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-atsla-02.png",
+      "sha256": "c70bc0ebd7059cc9f3907f809984682e1eb73370580593f19faa2fd9790eca0b",
+      "bytes": 2743596
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-karrest-the-fire-04.png",
+      "sha256": "a0a8e21c3a7cd95a239bf30f0bfeb517b81b6837ed1bb1ce500579b9b9070182",
+      "bytes": 2602485
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-monarch-thisraldion-04.png",
+      "sha256": "1f42f0e8e2f6f9638f9e78323c2d7e61c4e78b72b44f29513f2205d212c5e306",
+      "bytes": 2983855
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-karrest-the-fire-02.png",
+      "sha256": "edf49ff1a4f316b0b1419382dc2d28ad583d3aafe1cec6d9f2b4c80f7cdabc1e",
+      "bytes": 2533912
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-monarch-thisraldion-03.png",
+      "sha256": "036fe3aad72036054f8f97fb9034a5b4dff92c64adb2f12a1ea31aa94636c9e5",
+      "bytes": 2657270
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-technologist-incarnation-02.png",
+      "sha256": "a8891de5b6c7dc270809a62a46afd383cda5fbb72808d51536f3ca183bc8268c",
+      "bytes": 2509929
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-technologist-incarnation-03.png",
+      "sha256": "fd123a0a05221329adb0ba0967db9bfddc9cd74516cd3daac9dc73c2239312fe",
+      "bytes": 2662012
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-monarch-thisraldion-02.png",
+      "sha256": "1e2f5cb147dfc6e538025742374ae303b8881499a729a1ac30d0ddfad7a860f9",
+      "bytes": 2714045
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-loremaster-incarnation-04.png",
+      "sha256": "076370747263b0c4c9285bbb4c0ac69104d3e232e1e13d880e9458655f1a4139",
+      "bytes": 2662951
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-atsla-01.png",
+      "sha256": "4b0f3c8da9cc5c305e2ad3833d82ca4cb8b6d0f42ffc410bb0c965fb54d354d5",
+      "bytes": 2510702
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-karrest-the-fire-01.png",
+      "sha256": "fe1562a83d7676b09f1ba95a7a4aa6348ec31da0e34a6b26645b3e7b58237cdf",
+      "bytes": 2294227
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-furg-the-toadstool-sage-01.png",
+      "sha256": "d10dab8fb75f5c03718b1099363118a7e716f04d13f6c139cc78d0268cd12614",
+      "bytes": 3114144
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-monarch-thisraldion-01.png",
+      "sha256": "ecc4aca881fcced31cfff415ecf1c8e30b5706d7c1c78ac3ca92bb2cf9eabc8e",
+      "bytes": 2951414
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-politician-incarnation-04.png",
+      "sha256": "b56a62c6a97dbc888f4a05e10cf4ce58c248b807d21b601b456c689227472b68",
+      "bytes": 2518709
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-politician-incarnation-03.png",
+      "sha256": "94405f0b1f8d40cbf31b5a105f39e6dbbca264336167a5c06c7983e3818a9997",
+      "bytes": 2402942
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-holy-warrior-incarnation-03.png",
+      "sha256": "62c8859f89d65cd1eaf54caee004ac728cb393f5549d03704941aa8a9898746a",
+      "bytes": 2608601
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-holy-warrior-incarnation-02.png",
+      "sha256": "af24d09d25cf618c593602cf86fe132746e829c2a18b7b924292cfc6485147fb",
+      "bytes": 2496847
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-holy-warrior-incarnation-04.png",
+      "sha256": "6150bbdfdd96cd042a97b02dd88aa0b1121ffd15f5aa1d9567afe256505c3670",
+      "bytes": 3129491
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-sorcerer-incarnation-03.png",
+      "sha256": "8aaa89cddf54c7dcf46164d902c77d4ff548c900aef1a16e052da817a6b8f6ff",
+      "bytes": 2351421
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-politician-incarnation-02.png",
+      "sha256": "02351edc6891a0c4f420f2f8f7d123cb9fd8c4e2ddc60dfdd7905c928e37b837",
+      "bytes": 2310230
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-loremaster-incarnation-03.png",
+      "sha256": "7a67799db4f0daf3ea0977259ff68ba59edfe6a1892ac69c93265facc8a1bec3",
+      "bytes": 2694370
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-sorcerer-incarnation-04.png",
+      "sha256": "e046c4987886a54efb13205d569534aff1a05ce19ca9d4d0522daca68269952d",
+      "bytes": 2894904
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-technologist-incarnation-01.png",
+      "sha256": "d2fa41f8d4a4f4a2e66887d817aa6ac476daee7fd42ad04a0df18fbda9e1fb55",
+      "bytes": 2418073
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-conspirator-incarnation-02.png",
+      "sha256": "d15cad52c76d34a908c025a241c13ce04cd5450a6a04ed6eccfa5405c723adf4",
+      "bytes": 2562866
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-sorcerer-incarnation-02.png",
+      "sha256": "a92fb806f91678c2823444b7183a899215cdb51854d81e338280a094a9f4ce00",
+      "bytes": 2339732
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-loremaster-incarnation-02.png",
+      "sha256": "17bb0e5bd062312ed9c837150bf2dc6809f895d17d05da7f676f4e38fb071b9a",
+      "bytes": 2492447
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-conspirator-incarnation-04.png",
+      "sha256": "62b689b7d9d65f45f0ee6a8d0fcae6a814d112df653f77b8847fb59b0ef35d1f",
+      "bytes": 2738384
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-conspirator-incarnation-03.png",
+      "sha256": "be0228fee2d09a08121c83d02f27eca3c01d7fed8a9513f19dcd18f30579b03f",
+      "bytes": 2217208
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-politician-incarnation-01.png",
+      "sha256": "70f1f463b829b9122661e95085c0cb0aa260b3b38dc5ffd0db1fd5318798c70a",
+      "bytes": 2270102
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-sorcerer-incarnation-01.png",
+      "sha256": "d845c900fef5ba7c285a72a7f75dcb5f00be6b16539083e2e9a5d3667e630241",
+      "bytes": 2430328
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-holy-warrior-incarnation-01.png",
+      "sha256": "28541eba6ed848f0d9623c3ddb9ab594386e128039825abf66fec8d687a71701",
+      "bytes": 2600873
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-swordsman-incarnation-04.png",
+      "sha256": "fa88c62b5c94a9148154473579cad611d8ae13755bf99e16bcf53a0e5587a082",
+      "bytes": 2867510
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-loremaster-incarnation-01.png",
+      "sha256": "e5bf4c20b9d5ff7097b93625ab11d04bac31ee2c78d7c38ea35d82e970e3a9ba",
+      "bytes": 2523339
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-doppelganger-agent-03.png",
+      "sha256": "2f1d9f42b6f4ae538345a48f639eadc6ea85a1c5edd174088cc79e117a4f684e",
+      "bytes": 2530090
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-swordsman-incarnation-02.png",
+      "sha256": "6ec383caf382ded4b38bcc878cc4d111109e72209d983460c1d0dbbdf768ee9c",
+      "bytes": 2356028
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-swordsman-incarnation-03.png",
+      "sha256": "59eff626fecbf5f976fbe67f4717b65e4b8036385a6f05c39f798fa6334c1c9d",
+      "bytes": 2662859
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-doppelganger-agent-04.png",
+      "sha256": "3baa6edb3b0dd48a52cfc47d3466c0ae9e11a5bde5c53fa85c116ccc85fc0c20",
+      "bytes": 2818221
+    }
+  ]
+}
