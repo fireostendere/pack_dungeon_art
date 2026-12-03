@@ -1,0 +1,404 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-venomous-mummy-01-364d15e93469.png",
+      "sha256": "364d15e93469ce16bbc6df2fc69968e6f649ca2b2b0f6c14801ebe0aacd2cb55",
+      "bytes": 2387283
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-risuri-battle-druid-02.png",
+      "sha256": "00f3b286d1ff69c1247579c47339c59008063d04572b097e60ba9544c9b887f0",
+      "bytes": 2757604
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vapor-lynx-03-5be47b6e56df.png",
+      "sha256": "5be47b6e56df5df3fa0f04a033c32a8d4d4c5f8bff76cd33fa5aa838f0efd250",
+      "bytes": 2594085
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-risuri-battle-druid-01.png",
+      "sha256": "3c749a28422b5b499ce76f67789a18bc1c58a947fe8b6009366ffced95ad8e9f",
+      "bytes": 2750792
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vapor-lynx-04-213822544161.png",
+      "sha256": "21382254416165ede52052ccb48f8def01891700e76ed0cb8c937d5739bf2e0a",
+      "bytes": 2722523
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-fey-dire-fox-03.png",
+      "sha256": "756c30f6a27d704cdf28599dea9b4159795ebea33d147ddaf10a9b72e264fc63",
+      "bytes": 3010169
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-great-huntsman-01.png",
+      "sha256": "178b623afd0f5d1d94ce769f95779ac39bead3b2b6452f18f9f9393ec69c22d5",
+      "bytes": 2660093
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-fey-orca-02.png",
+      "sha256": "550ba9b1c89879666efa9b74e5c736d8e78bf51354567670fc503af5fb83bae3",
+      "bytes": 2328042
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vapor-lynx-02-1b21ac6c0416.png",
+      "sha256": "1b21ac6c0416c87c6aefeaf0a69f72430b51e17683c88200c65d478ae581658b",
+      "bytes": 2849051
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vampiric-vanguard-04-f73459452bbe.png",
+      "sha256": "f73459452bbe24e4c77c31d381ddff4378ae971f0677c56811a78cab39c50f96",
+      "bytes": 2119623
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-fey-dire-fox-01.png",
+      "sha256": "1381faac8038136700ba846c9e27ef32c99674040b2ec2d8247617c02ca95e7e",
+      "bytes": 3012809
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-porteur-de-mort-marine-04.png",
+      "sha256": "354b3cb1ced327544bd53a89e7a7f1a154de3bd570632760d7482ca06702e81e",
+      "bytes": 2848706
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-fey-orca-01.png",
+      "sha256": "e897f79a6b5edc63aefb7e2db52c2f4e6f6c6a051e0f41501e6edbf6d948e711",
+      "bytes": 2318089
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-fey-dire-fox-02.png",
+      "sha256": "548ca33fef36e4cf3b629b16bb8e8c184d46910217a9ff60f8ed08dd5bc8cdc9",
+      "bytes": 3089237
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-porteur-de-mort-sniper-04.png",
+      "sha256": "1cef9aac407ac8a4af3eef04d43e8eee601543012e759eeff68fd3fa7d92175b",
+      "bytes": 2687993
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vampiric-vanguard-01-34bc67b81221.png",
+      "sha256": "34bc67b812216b9f127d6ee2cd2a21c25606aa2be3c712b18b609cf30b8d90ac",
+      "bytes": 2182248
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-eladrin-rajput-03.png",
+      "sha256": "8048ff24c87f74335b7512f647affc8752d7c2fb5ca49bdc24288da420a59840",
+      "bytes": 2756321
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-porteur-de-mort-sniper-02.png",
+      "sha256": "61347ea15ef7353fe4a1f45f6400e748772bf1bb64da7d499a33fa9d722b4bbd",
+      "bytes": 2454225
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vampiric-vanguard-02-892ebaf2f2f3.png",
+      "sha256": "892ebaf2f2f365a7e6eebe8273a185bbc000ad0a179e7b432c0e66cd6ab15394",
+      "bytes": 2251402
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-porteur-de-mort-sniper-03.png",
+      "sha256": "c8f98657088b06130423789ac0d1316f2b5174412eb84ff7cd349a3eeee39d23",
+      "bytes": 2459578
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-eladrin-rajput-04.png",
+      "sha256": "d57d88a424ec45a195481aea0d57b24781b5d2e51338529712515530fd43d049",
+      "bytes": 3110501
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vapor-lynx-01-6e9949eb5667.png",
+      "sha256": "6e9949eb56678e1f69465234395277f1634742ff2b50edec6a85047f4efa891d",
+      "bytes": 2607432
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vampire_thrall_bf-03-833e9d6b2473.png",
+      "sha256": "833e9d6b24733dce7bedf601edb71d9d766e7d6df80cfb2789f8779131d5e714",
+      "bytes": 2388681
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vampire_thrall_bf-01-425a590c6a26.png",
+      "sha256": "425a590c6a26c90d31099d262e635d901bd1d6809f4c2a835a9c9ee926a6b3e1",
+      "bytes": 2168143
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vampire-01-19e18208bfd9.png",
+      "sha256": "19e18208bfd994356b05fa01c2e8ef4f65b66857e2b3ae46b3f37538f188e91c",
+      "bytes": 2051478
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vampire-02-738963f76223.png",
+      "sha256": "738963f76223d81eccabad288fe91e90206f44290ecc27405c06616470e73fd1",
+      "bytes": 2142991
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vampire-04-547a9f135021.png",
+      "sha256": "547a9f1350216ce4ab171b7df748d54421512486854be74f62d09800546d03b3",
+      "bytes": 2095446
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vampire_thrall_bf-04-b069842d7b9e.png",
+      "sha256": "b069842d7b9e4e858a3b4b53d4e13a7a9c89f352241c5115e65178131d56b6d2",
+      "bytes": 2159734
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-captain-dale-04.png",
+      "sha256": "88d398969ea761a5ddd7fb8c77d2889465bb01c240fac252250f3cc245199232",
+      "bytes": 3046595
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-porteur-de-mort-marine-03.png",
+      "sha256": "b6b349a9ccb70bffd1f75f9849d47e56922c35eb97dc4859db6fbc521c159007",
+      "bytes": 2386328
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-eladrin-rajput-02.png",
+      "sha256": "58547770a654773265eb980ee14851bd13b9234a713f2f9c8bc9ed998b1d0aed",
+      "bytes": 2576380
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vampire-03-705585b07b8f.png",
+      "sha256": "705585b07b8fd7394193f332574ff651d012212c8d85dc11586d8548fab2c861",
+      "bytes": 2112318
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vampire-spawn-02-5f5c820963af.png",
+      "sha256": "5f5c820963af1091f7e7c3c4c7e553f01994fb82b823fe933ecdb712b4b53dd0",
+      "bytes": 2198638
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vampire-spawn-01-70e054b37fdc.png",
+      "sha256": "70e054b37fdc2bc0d3d00c45c0aa2faf075b0d5b3af39e7ccc9fe8e7bf2bbda5",
+      "bytes": 2116906
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vampire-spawn-04-a48f82d54acf.png",
+      "sha256": "a48f82d54acf2a457dfe2ae3967fddb5cad1723c6d920b77eaa9a210596e2425",
+      "bytes": 2142589
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vampire-patrician-02-e908041c3f6d.png",
+      "sha256": "e908041c3f6d415f4ee29047c6ae3d0da00214834fe6a604a7d7de80255d0977",
+      "bytes": 2200511
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vampire-patrician-04-0fcc31d7fa71.png",
+      "sha256": "0fcc31d7fa716efee28df61e535ce827088923f38eb5006c73cc369a01997459",
+      "bytes": 2137814
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-captain-dale-02.png",
+      "sha256": "0abfb0c3fffd2520584c883ce584fadef621b2ead062ab9b8e03b7d410cb8506",
+      "bytes": 2642718
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-captain-dale-03.png",
+      "sha256": "fa6a7a2087287b24d3630b5121c2b26591177a03ad70127c6f0774f774a1b68f",
+      "bytes": 2670222
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-cauldron-hill-commando-04.png",
+      "sha256": "a49857b071bec5c2756b7519594bd42fdc3d0119f32761519d065572975cca33",
+      "bytes": 2827691
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vallowex-04-ba4677a08cb2.png",
+      "sha256": "ba4677a08cb2b272335a9782ca0bfb0791e4a3b8404dc0d64cf90442f938e20a",
+      "bytes": 3025841
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vampire-patrician-03-ad4aaf25a262.png",
+      "sha256": "ad4aaf25a262a747e7fb3f3ee055098ce94b7c9a0604f87597722deb4aabea18",
+      "bytes": 2182334
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-cauldron-hill-commando-02.png",
+      "sha256": "94d87a496eac476b70f41f2efd65179d66a89bcda866c2fb55b3e38c3ae89df4",
+      "bytes": 2607041
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vampire-patrician-01-b03bd8e80baf.png",
+      "sha256": "b03bd8e80baf1a75ee6d4541dc637c9b370b99f48c3cdb95bd71bbcfe73acb8d",
+      "bytes": 2116262
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-danoran-lone-wolf-scout-03.png",
+      "sha256": "1cd3c9f9d1b448b4e2dea214c3d45885b1bc81e1e689450de11dabf69e9e40fd",
+      "bytes": 2820855
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-porteur-de-mort-marine-02.png",
+      "sha256": "ead067deb17ada3fac6e47e6414dc8c21a2d17429858f5339265571c2d45c3da",
+      "bytes": 2194142
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-danoran-lone-wolf-scout-04.png",
+      "sha256": "36d6e7844dfe28a563182b134fd39e3251ed2e89ec1f79931d31aae82728915b",
+      "bytes": 2931907
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-cauldron-hill-commando-03.png",
+      "sha256": "7a1cf2ed165ec68e12aaa96088c3c7c2a5deadc17536c493b99e6608d3f05133",
+      "bytes": 3026696
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-danoran-lone-wolf-scout-02.png",
+      "sha256": "62d1bc00bf9e26c9700f1a3e3e6f027f370dffc95e5881f6e300825af58cb790",
+      "bytes": 2602429
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-porteur-de-mort-marine-01.png",
+      "sha256": "1ca456894ec5594da05a77b027defd3dadef35020956b4775e246a15d41beca9",
+      "bytes": 2259976
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vallowex-01-a436736c7ede.png",
+      "sha256": "a436736c7edea9fe565760dc96ac3b942d36c0808dc4eb7ac4233c6118f73f44",
+      "bytes": 2811342
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-valkruung-03-98901fe86848.png",
+      "sha256": "98901fe8684854b16601e1e30b172496cb6771aeeee049228d33709f0874d38a",
+      "bytes": 2362407
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vallowex-02-f83024973ad0.png",
+      "sha256": "f83024973ad008484dc5441c378984299d96135492a1730537568882803ef9fa",
+      "bytes": 2847430
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-danoran-lone-wolf-scout-01.png",
+      "sha256": "2edec1850a530cde559ccddf50cc166cf93ba7b0f06f316aa2b8c1a7aecb324a",
+      "bytes": 2828602
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-cauldron-hill-commando-01.png",
+      "sha256": "e047b0137dca111d3d8c144928fa595ec651ae343296682f63c1b5ea689b2f7e",
+      "bytes": 2572747
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-eladrin-rajput-01.png",
+      "sha256": "227e310b13753d6e5a6993f11fc826dd85e5093bac753f2b31db5708991ccf17",
+      "bytes": 2463608
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-urochar-tob1-2023-04-1b0fd4fc27ac.png",
+      "sha256": "1b0fd4fc27aca41b837bd378f072efc990f476befc9b311e61e517697653f952",
+      "bytes": 2238030
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-urochar-tob1-2023-01-036ec7cf0f4a.png",
+      "sha256": "036ec7cf0f4ae0bcc569092f64edad53853a867d7d8ed6cc948428f0fc43a1ab",
+      "bytes": 2743507
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-valkruung-01-5731b739dcc3.png",
+      "sha256": "5731b739dcc3190b3bd95bfdc13b5d18c73b3268ebbfdeb63979b7003ca7a627",
+      "bytes": 2531465
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-angus-perasmus-03.png",
+      "sha256": "45ba5d7ef1a5ea1438d8d89da04c2379e278a819ff317328dec58135cd25a915",
+      "bytes": 2694895
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-angus-perasmus-02.png",
+      "sha256": "26bc859c7437e51e6357b87ca97ab01e195d27c6e15929c9aa01488a3965ad8f",
+      "bytes": 2306799
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-angus-perasmus-04.png",
+      "sha256": "c56e441d123a29f71522dcd1b33f217856eeee77279c3a9d5fbb3e39881ed295",
+      "bytes": 2919397
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-captain-dale-01.png",
+      "sha256": "b164bc7df5f75d5010a5bcdd52f33b75d6d153cd57f3450a55746c23d5c324b4",
+      "bytes": 2619241
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vallowex-03-ef7a8865781d.png",
+      "sha256": "ef7a8865781d0b827b095a6e691d642a5a566e64726f6d76784da2e92cddcc62",
+      "bytes": 2930494
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-uridimmu-03-4e45b8e1b3e7.png",
+      "sha256": "4e45b8e1b3e76c85bdd45590db79df545abcf083b56b591d2e14444074374604",
+      "bytes": 2460555
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-porteur-de-mort-artillerist-04.png",
+      "sha256": "e2664b56d312f6eda2e555e8f988fbb7da37e01e3f5394981ccd2d2ae8474208",
+      "bytes": 3401878
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-danoran-sailor-03.png",
+      "sha256": "8e7f3667b8ad6defb67c94e27b08e025959cf16f81f2d080ce11adf9bd18d465",
+      "bytes": 2450787
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-danoran-sailor-04.png",
+      "sha256": "da245245ffdac7e6adb301d50afa53f801adf54f936a113b0e7eace7b017bb53",
+      "bytes": 3058575
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-uridimmu-04-1419a97da550.png",
+      "sha256": "1419a97da550215503a1d8ada8c130a553d6ed2b5889944885fc157bce665c06",
+      "bytes": 2514765
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-uridimmu-01-c51e117d6f1a.png",
+      "sha256": "c51e117d6f1a17acddc132972080dbc1672f28f8310c46829770f8b8cc07ccb0",
+      "bytes": 2704573
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-valkruung-02-5f66dbcb66af.png",
+      "sha256": "5f66dbcb66af391fefe45710e1ab9ba96efc895429731c747ad9a286dd578ab1",
+      "bytes": 2709601
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tzepharion-03-05a8b4a112b3.png",
+      "sha256": "05a8b4a112b360c3505af784e963a57c78cb588c1ce7761049e016d17e7a97d2",
+      "bytes": 2627172
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tulpa-02-6ea15626b666.png",
+      "sha256": "6ea15626b66624e4354188d6130a591ff049928206b57c50d0f55e7d707a33e0",
+      "bytes": 2294433
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-danoran-sailor-02.png",
+      "sha256": "bb986c5e9a17b3f8fd24c85c6206c3bc83f5eb91c357b733b93c2d4613589229",
+      "bytes": 2400703
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-danoran-fusilier-03.png",
+      "sha256": "2b37da08353cc3d9705c8a460dd90173a1054957645af6ae551cb741b370a284",
+      "bytes": 2882098
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-danoran-fusilier-04.png",
+      "sha256": "05b7b2771c339437eea2eae0bfb4f1f431f95a107cc4be6ab57732aac2b33e30",
+      "bytes": 2687913
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tulpa-03-477a21fe520e.png",
+      "sha256": "477a21fe520eb7d3981ca2b4049e2846b1b104bf8d7a01583a80cd072040cc27",
+      "bytes": 2081388
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tzepharion-02-c4924c8dd721.png",
+      "sha256": "c4924c8dd7215ec19fe5cbfe3cc7e3a17947bf6357c0340f674c9438408c8140",
+      "bytes": 2683920
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tulpa-01-5bec00aec89c.png",
+      "sha256": "5bec00aec89c45813de77dc8bbc6400ee2bc690cfe4709be6b4cf5675836c7a1",
+      "bytes": 2209109
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-talus-flow-04-aaa9e9d2f2c7.png",
+      "sha256": "aaa9e9d2f2c74ed273eb77444fec4fcab752ea43a1cc39e6fa5e6af649efe267",
+      "bytes": 2972757
+    }
+  ]
+}
