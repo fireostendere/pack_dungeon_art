@@ -1,0 +1,404 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-dreaming-ettercap-02.png",
+      "sha256": "6b413cd4e26b210a6f3ac35bfe658d34818ef941777368cc4d8d33012d88f5a3",
+      "bytes": 2855647
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-centaur-cavalry-unit-02.png",
+      "sha256": "0bc3dd6b6bbe6449a62998162840ec07329fcb77c93766903b6be82cfcfb7737",
+      "bytes": 3096736
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-pugwampi-fox-rider-02.png",
+      "sha256": "c75f232184e84d5e41c8b200058c20c9c966f128bb52c93248ef11273a8adb89",
+      "bytes": 2791538
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-satarre_bf-04-efdd67c4cfd8.png",
+      "sha256": "efdd67c4cfd8e5082b43c365c26447fa87383179d09a5946e9fea38d3ac49bd5",
+      "bytes": 2505723
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-satarre_bf-01-191b78424084.png",
+      "sha256": "191b7842408457e7d6da0361aff004ca377ada874fc469f2840336bb241e53b7",
+      "bytes": 2115648
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-centaur-cavalry-unit-01.png",
+      "sha256": "9ff88d38a9e989765384761bfaec728eaa1c6e35fb69820a58ea1509735c0bc6",
+      "bytes": 2933575
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-dreaming-ettercap-03.png",
+      "sha256": "b76b281c62922d87de2733050886835ee1fd91baec5e1961ff506db4551cdc53",
+      "bytes": 2738686
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scorpionfolk-a5e-01-14380b6bcd91.png",
+      "sha256": "14380b6bcd916df634c1d1151893372797b0197d1f12e63f6da1224faae55ee0",
+      "bytes": 2682183
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-pugwampi-fox-rider-01.png",
+      "sha256": "a07e94a8f1344f19f6b788a744a66a7d2bdcb70d41395be5e11ea527de4baa5e",
+      "bytes": 3296991
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-golmana_bf-03-980b9c9a010f.png",
+      "sha256": "980b9c9a010ffe9c8e9e0ce8287939292f34ec9d833064e2211112d823234735",
+      "bytes": 2186697
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-golmana_bf-02-0c40ecfc1165.png",
+      "sha256": "0c40ecfc11657f45bdb26790b37a065fb3f742800a631e91bda9f52c22cfc400",
+      "bytes": 2537502
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-ghost-council-detachment-01.png",
+      "sha256": "8c7b3f9a40a132d2edeb3ae50047481b4f6f10d28a8a8d5cb0ac92283b294c30",
+      "bytes": 2527121
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-satyr-springjack-04.png",
+      "sha256": "76f8250ecb1271cee8705943038ea968b7ef57c687921f098e34af07f69e6937",
+      "bytes": 3088449
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-dreaming-ettercap-01.png",
+      "sha256": "102bdd09f26bf77168e050584fd8915c61b41b54eaf2bccda8db73806aa2b12e",
+      "bytes": 3118725
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-golmana_bf-04-3c6521e8a883.png",
+      "sha256": "3c6521e8a8839516bf70a419e5d20c1da010ea96bec7ef2d74399f638f2d7955",
+      "bytes": 2375573
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-satyr-springjack-03.png",
+      "sha256": "65c08bb57cafb9fe3cbc87fa9e2936004cce62a6aff9c142b1b307345e3d20a2",
+      "bytes": 3231173
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-xeniam-boon-satyr-02.png",
+      "sha256": "f1c995bde924109d17461f8d5dbff2d10b27c8f822a766fe2008e6aec4f6a7cd",
+      "bytes": 2916471
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-shadow-elf-spellcaster-drider-a5e-03-480616ba4056.png",
+      "sha256": "480616ba4056b61490980a15318b9037b57dd9aeae81861977bb631637cc2541",
+      "bytes": 2713541
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-shadow-elf-spellcaster-drider-a5e-01-b0c5b24445a7.png",
+      "sha256": "b0c5b24445a78bf9cedc7ec34581d6d10d3fefbd829f4348b490c9c5a460e087",
+      "bytes": 2956021
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-satyr-springjack-02.png",
+      "sha256": "861a4d3ffe091e4d3c1b2ac746340fe70cb0e89d307f23399d39f6137a68e372",
+      "bytes": 2839802
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-xeniam-boon-satyr-04.png",
+      "sha256": "b66bb2d1b04166b9c376b81dc4115ef2b0702f1e40840869e1a45320fb23cea0",
+      "bytes": 2878154
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-xeniam-boon-satyr-03.png",
+      "sha256": "2a6379c2aea48b964b21025298009b68ee3859dc2ac03af15fe70a7922658d1e",
+      "bytes": 2950016
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-shadow-elf-spellcaster-drider-a5e-04-acb460371ba8.png",
+      "sha256": "acb460371ba8312cff791025396d4276fc7dc8728cc1649f3e68cefd95fb95be",
+      "bytes": 2594271
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-golmana_bf-01-d6459a8bfcc2.png",
+      "sha256": "d6459a8bfcc21a180148659c7865c1f5ab463a05309b08aa6f3aa87ae4e3cb14",
+      "bytes": 2303279
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scorpionfolk-imperator-a5e-04-b7bd3e8535af.png",
+      "sha256": "b7bd3e8535aff86ffd789d7929377a8b50abe3ed5cf517fb610697b258518600",
+      "bytes": 2586383
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-satyr-piper-04.png",
+      "sha256": "7d2222824be8d39e793a9c5e87bc7de8a182ba9b574ce55156872f88969f5573",
+      "bytes": 2969874
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-satyr-piper-03.png",
+      "sha256": "a4b391e4c417d7b079e62f60437fe7569078e8859169b4750d89aea3ea2101c4",
+      "bytes": 3098199
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scorpionfolk-a5e-03-4b55719b2677.png",
+      "sha256": "4b55719b2677ca19225b11c4b8f161e04e5c54e2eb2b250ae9f7f9096c3f973a",
+      "bytes": 3085684
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scorpionfolk-a5e-04-687553403874.png",
+      "sha256": "68755340387487140a55a0e3ae08a2e11aa65aab01536c1bea6791a0569fffdd",
+      "bytes": 2512164
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scorpionfolk-imperator-a5e-03-3df820cba422.png",
+      "sha256": "3df820cba422cc78003157a27354d6690eeec80982772c11065e1cc1417ecd7a",
+      "bytes": 3705208
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-trollkin-shaman-03-4d4e01ae9482.png",
+      "sha256": "4d4e01ae9482eb8a7e20c76bfc29320cd3cdfac3be70b07fcdad8611e9c356a5",
+      "bytes": 2973339
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-satyr-piper-02.png",
+      "sha256": "3384d525ea3ef2dca95f8c5b27c96d88a8c981ea3a50cc9a7b88e9a216979c21",
+      "bytes": 3146200
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tuberkith-04-725c39705d1f.png",
+      "sha256": "725c39705d1f6a89c815ed66ca9efc49d5da5938237f5c17e57cbed41988b93a",
+      "bytes": 2845075
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-wereowl-01-ea5d6137f5c6.png",
+      "sha256": "ea5d6137f5c6b6e7ab04cce84777c49bb8bb0bf73ab94c49f678093af137661e",
+      "bytes": 2883913
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-trollking-grunt-04-bf76a81d6328.png",
+      "sha256": "bf76a81d6328732057278fddfeafd9b7806567ed9bfbb15f716e43b2daa712e7",
+      "bytes": 2979550
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-satyr-piper-01.png",
+      "sha256": "17cd32ba4ff6c30716d5cbe2ed3052a747d94d22f539a6dee5a99f25aaabf1ff",
+      "bytes": 2783285
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-lightning-split-treant-04.png",
+      "sha256": "8ffbec0bf6bd838d7d6af540b7162551a1573c00c3789aea5b643e664f78f23c",
+      "bytes": 3571678
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tuberkith-03-03060fb96b2e.png",
+      "sha256": "03060fb96b2ea0f2e5514a47617545dfca5d3d33dec063247e0b01431e646593",
+      "bytes": 2739654
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-lightning-split-treant-03.png",
+      "sha256": "24ad2cffbe9a2a20099da58fd432747d1ed3cde2facf3d41b203095b3dda19de",
+      "bytes": 3525457
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-war_horse_skeleton_bf-02-aff72b2cab2d.png",
+      "sha256": "aff72b2cab2d803b9038b81ceffd3780ebe3667fb28668a8d99288d9a9d8ee6b",
+      "bytes": 2272682
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tuberkith-01-d2a9a2141779.png",
+      "sha256": "d2a9a214177954c4e31b70dfd4a292c7e58931b64fa206ec7d053f4b261bf0ca",
+      "bytes": 2605764
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-blackwood-treant-04.png",
+      "sha256": "033713b0057c045656ae1b346832152a5f302c3e3b477dc8362295858e6dd563",
+      "bytes": 3061082
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-blackwood-treant-02.png",
+      "sha256": "a9a63c5c0922ffa3d3ddea76bc9b1ca03455e0cf715dc44e6da44f675833e825",
+      "bytes": 2947033
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-lightning-split-treant-02.png",
+      "sha256": "96e867bbb6852acbe30e43cebe775c7f0e71e0b35a2861cbe246a96624301e06",
+      "bytes": 3411300
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-blackwood-treant-03.png",
+      "sha256": "4ae459fcfd3c562a4632504545c168afa396f8f241b52b613a459961eb8032a6",
+      "bytes": 2859061
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tuberkith-02-5d20a5f74135.png",
+      "sha256": "5d20a5f7413529236742f732770b8e993788e2970c1f992997642d27d1efc0da",
+      "bytes": 3000294
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-satyr-springjack-01.png",
+      "sha256": "9030b21eaab535f33dd9c680acb915b9484741a567ed15be0aca4bd44d3083e3",
+      "bytes": 3052064
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-trollking-grunt-03-cd90572be35d.png",
+      "sha256": "cd90572be35df9c3c6f5db3f1735b98b212df5dfdb2bce859087d6ee19a5ccd7",
+      "bytes": 3146465
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-blackwood-treant-01.png",
+      "sha256": "a1737c4f8f90d919b24646813d2ccabe52d0f1c01dcbacb6a8156af259d34ee3",
+      "bytes": 2702033
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-trollkin-shaman-04-416da0e78f6d.png",
+      "sha256": "416da0e78f6dafc078210f31a636ed3113fe4300f2fcc410654d09252936e7c9",
+      "bytes": 3057312
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-xeniam-boon-satyr-01.png",
+      "sha256": "8e786499c97c0c8b6f1c450fc0d6f9e48f438d791ed61769fdb29fa3c0e1f65c",
+      "bytes": 2925041
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-trollking-grunt-02-997d45a07e2a.png",
+      "sha256": "997d45a07e2a6f357d3787c145315593e21286cd07d76f9401aa89c530e1e070",
+      "bytes": 2847287
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-danoran-rifle-troops-02.png",
+      "sha256": "5ffb6877b7fc111022892796baa34b0c0502b46be4445647e588a29b38441919",
+      "bytes": 3123868
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-trollking-grunt-01-a10c4f861f04.png",
+      "sha256": "a10c4f861f0415a1b298e16f17dd3954ed97044df20fab12aff556b1067a3710",
+      "bytes": 2922366
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-danoran-rifle-troops-04.png",
+      "sha256": "b21aacc2466b1cc379900e48d4b968f4e235cd0aebefc55f86f7a2f66626c198",
+      "bytes": 3490679
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-danoran-rifle-troops-03.png",
+      "sha256": "dc513c29bee6a1b5054dde74a68ec9e897a6b5f7b6d1decb026e6b1350489a5b",
+      "bytes": 3313098
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-fey-orca-04.png",
+      "sha256": "db7a98584961e591405e245a2c76d75b2ebfce0dc33a8ceb491f10ac78666e1a",
+      "bytes": 2804444
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-risuri-battle-druid-04.png",
+      "sha256": "440f9fc4eef09fdcf639759a652cbcc5548b21b787aa2c85888dbfc35e75ceb7",
+      "bytes": 2957462
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-trollkin-raider-03-3f180866924f.png",
+      "sha256": "3f180866924fe9662f03e2dcc546ad263d9ea345d14f6dd7840868d0a889aff7",
+      "bytes": 2782138
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-great-huntsman-04.png",
+      "sha256": "bbf95132ebd1baeff5c5a4956076347f53450727ceb5213de439637d5924013e",
+      "bytes": 2702849
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-trollkin-shaman-01-b96a45978a44.png",
+      "sha256": "b96a45978a442ba103e4260412095d42faafe66c3ab9b3319c6421e139471808",
+      "bytes": 3276226
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-lightning-split-treant-01.png",
+      "sha256": "ff5f0b22889939a6df2d84a33afd4892cf2954a106d05d647624e79ebbbb5f0f",
+      "bytes": 3445403
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-trollkin-shaman-02-e1a4481f3428.png",
+      "sha256": "e1a4481f3428e3398a2824833d6f73bf5dc148afebd9de8f2595d5e21ee20793",
+      "bytes": 2751795
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-trollkin-raider-04-1227f1c1bf16.png",
+      "sha256": "1227f1c1bf1611fc9a4f1f4f9ce7fab4a8bf8f5286400c77fac7f0592b7da464",
+      "bytes": 2815011
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-veritigibbet-03-11304ff34b3a.png",
+      "sha256": "11304ff34b3a055910e323672b2ab5630fce9f4dcd9580b657018fc0554300b2",
+      "bytes": 2041678
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vila-01-41482e5b5b63.png",
+      "sha256": "41482e5b5b632349c12b387c72667246f3caf6f4b79ad229b2bb92a7d1a26699",
+      "bytes": 2777054
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-fey-dire-fox-04.png",
+      "sha256": "a2b1f2e51df7adafeed9a5e9b5718692aa5def760ea12b008d99a14b5351328f",
+      "bytes": 3101907
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-phoenixborn-02-b39a51dea765.png",
+      "sha256": "b39a51dea765b606866cf4338caf13d46dd48b7a6613b58c3995d5957dabf101",
+      "bytes": 2661845
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-great-huntsman-03.png",
+      "sha256": "8681768afea8676cae28bdcbb024f08838de4b1cc7ce54ea8ea692e1829bfa0c",
+      "bytes": 2884951
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-trollkin-raider-02-7e423d79bf7a.png",
+      "sha256": "7e423d79bf7af1ea13ecaaa17d2f8808ca97839ca8fb8d9926a5a9df6894e998",
+      "bytes": 2594455
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-trollkin-raider-01-3a2f0a90e166.png",
+      "sha256": "3a2f0a90e16626cd41e70a1647897dd01906fffcc37e8ea188628528a7fba526",
+      "bytes": 2734121
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-risuri-battle-druid-03.png",
+      "sha256": "1a08d14523354fddbe7b509c6bfe0f8ea56a894f078cce7af2b44092e69bd2a2",
+      "bytes": 3171136
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-spy-04-0d1c7dc6fecb.png",
+      "sha256": "0d1c7dc6fecb914d2ea4f6dfcbd186f85aaec810dae2d2a82e89e6b3e6c3ff66",
+      "bytes": 2422181
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-fey-orca-03.png",
+      "sha256": "1ec704ace3358e382ff058c5be08d674cbe6aae8b123782e4d3ba2e596091195",
+      "bytes": 2593763
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vampire_thrall_bf-02-53dcfb6c48c8.png",
+      "sha256": "53dcfb6c48c88729c0e8cee391a13115352412e487a9a64ae12d4aca5d7ad5fb",
+      "bytes": 2104949
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-veritigibbet-01-4974756bd1b8.png",
+      "sha256": "4974756bd1b8712d82d20eefb773f567c9ffee669ac86faa03400ccc5fa6f1a0",
+      "bytes": 2100358
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-great-huntsman-02.png",
+      "sha256": "1680f64c92bd8b66d844439bb017ce905d628bcc89e29b4478651d10c0f75fcd",
+      "bytes": 2747505
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-danoran-rifle-troops-01.png",
+      "sha256": "d499166a4950db86fc5548b11574392d088dcaa5727df3e2d8ab30acd4152d88",
+      "bytes": 3150915
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-shark_giant_bf-01-2030b20b27c9.png",
+      "sha256": "2030b20b27c90cb4fca657ace72e89d3c02d3f63f36203344b0963f0f44aa939",
+      "bytes": 2470216
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-venomous-mummy-03-ba824fc30bf9.png",
+      "sha256": "ba824fc30bf97275415d1b3ac101073df6f3bacc4b8d70cc503549af53a446cb",
+      "bytes": 2440984
+    }
+  ]
+}
