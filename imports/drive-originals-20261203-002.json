@@ -1,0 +1,404 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-conspirator-incarnation-01.png",
+      "sha256": "d97a07031faf7309244e720bfbaf1155f35b3bab900b24d1cab559721cfac576",
+      "bytes": 2427683
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-doppelganger-agent-02.png",
+      "sha256": "42937e110302ab17ba67d9eac7bedac1c3660b809a5f90a101ce29b6d24accc0",
+      "bytes": 2339529
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rakshasa-pustakam-04-f2560e49e31a.png",
+      "sha256": "f2560e49e31aef880b916e15c612503e2882d84620075425c7b4a1b11f30b224",
+      "bytes": 2112148
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-the-voice-of-rot-zg12-04.png",
+      "sha256": "8e595cc92e8faef888faff81d385e5bfa55b51ee18656669f595448ab5c13fc8",
+      "bytes": 2983633
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-rangale-03.png",
+      "sha256": "f86eeb457bc9efff77f961ab7cd3ece117964633ff6913719d344701cd4c2fb6",
+      "bytes": 2724441
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-rangale-04.png",
+      "sha256": "3a2a4f704d1ac2aba75ce1c9a34e45c1663c28f856a272735471e3fd3cf95ccc",
+      "bytes": 3239974
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ulnorya-03-78a1a74201ce.png",
+      "sha256": "78a1a74201ce0d2e0885185a5f507d00d00f756d4101e1a3255bd3b1ded1d4eb",
+      "bytes": 2871443
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ramag-02-543c0a1b0cd1.png",
+      "sha256": "543c0a1b0cd1cf8f6e9d06e3a6d521254e46472f2319434936ca9cdfec87ace9",
+      "bytes": 2207345
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-rangale-01.png",
+      "sha256": "74ee7b8502608fff67f335f3d542c98fab8ad378681feba777e4ed9c87c246b3",
+      "bytes": 2517015
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-the-voice-of-rot-zg12-03.png",
+      "sha256": "af50884a3581a3db35413c8324ef04fe1fc4fbff73f72e978f540463d33024b1",
+      "bytes": 2681110
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-the-voice-of-rot-zg12-02.png",
+      "sha256": "9e2f11eb42c2c6f3a8854b2fba2550210d4eb8fcfdb087f5192b79dca0cee966",
+      "bytes": 2792219
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-rangale-02.png",
+      "sha256": "762aa575412a5a683649dc76b00707382e74b9c57f5def932ea55673f7d1214c",
+      "bytes": 2782233
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swarm-biting-gnat-04-f9c28a12b0f8.png",
+      "sha256": "f9c28a12b0f8b139e3c9539c30fef6b609b44ce5f56d7d88f0bd8324db2595dd",
+      "bytes": 2204773
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-the-voice-of-rot-zg09-04.png",
+      "sha256": "11578ed1f1451d6e8ac12dafd929264c32e4196b27c636227c521b0c102c3450",
+      "bytes": 3330242
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ramag-04-b4788471e3f6.png",
+      "sha256": "b4788471e3f633f670c7cb91c2309a0fd56a735235e30def11a8a7370fed0bea",
+      "bytes": 2173558
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sand-spider-03-cbb46db310bf.png",
+      "sha256": "cbb46db310bfc78e428e925bc3180775ec7f1535475e44626a550d47617e9a32",
+      "bytes": 2800910
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swarmofmanabanescarabs-tob1-2023-03-00e0a59ff9c7.png",
+      "sha256": "00e0a59ff9c7064e6ae675055ad715fce78f385e161b28feb97f6534631ee163",
+      "bytes": 2646779
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-doppelganger-agent-01.png",
+      "sha256": "4cf97304397948f32bb58f5ed65a2a0dc14fbba2a58a9312ba5558b34cf3f004",
+      "bytes": 2243406
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ramag-03-a69e419feafc.png",
+      "sha256": "a69e419feafcfba6e49f1ecf75bd9304f67a65517ae3ee7008dfe83d18531daa",
+      "bytes": 2577227
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-the-voice-of-rot-zg09-03.png",
+      "sha256": "59881e878ca2b87d3c2bbe5951893327c1eb2b5670ebb93450bdd815701ea773",
+      "bytes": 2932262
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ramag-01-7e275622842b.png",
+      "sha256": "7e275622842ba56821b7e0e4d3924c2a6640aa53cf23ec526fdac40f34e28a7c",
+      "bytes": 2306270
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-the-voice-of-rot-zg09-02.png",
+      "sha256": "06e9034d1bddd4e2c4831caa826dd7341e706731eab3ec9ac90d91fc99b0e8b6",
+      "bytes": 2811822
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sand-spider-04-30c13da8247b.png",
+      "sha256": "30c13da8247ba875bccf14738c9212403b66555106a5f94d86ec1ec4d1f7403a",
+      "bytes": 2423766
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-swordsman-incarnation-01.png",
+      "sha256": "eb13ec7fda481eb7149e1897a7ac116fb0b24042460ea132855206588f2371bb",
+      "bytes": 2356350
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-spider-drake-04-e3246950def1.png",
+      "sha256": "e3246950def17f9ee66fa42f9683e2e8f8fe3cea5e0a84e025730ff3556ea8c4",
+      "bytes": 2100936
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ulnorya-04-4ef4ab0e3a86.png",
+      "sha256": "4ef4ab0e3a8628fb7416a4b0565398e8f1084470559f453d5bf9647db122e4ab",
+      "bytes": 2685207
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-the-voice-of-rot-zg12-01.png",
+      "sha256": "4f7b1303cc9d723a20b5ea962528c10e0b07e236c1b4454058bc3c5f565dcf63",
+      "bytes": 2848554
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swarmofprismaticbeetles-tob1-2023-04-2b51d4fcedcc.png",
+      "sha256": "2b51d4fcedcca1ef4ac1d2414cbdf9fa140a83770360a7e54171a6c86b85cebe",
+      "bytes": 2800514
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-peluda-drake-01-bc99e9ba6249.png",
+      "sha256": "bc99e9ba6249bbd99449c790d8bbd80837ebe91306c39213201ad8cbae2c3b52",
+      "bytes": 3196117
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-flayed-dire-jaguar-04.png",
+      "sha256": "40d8d2f5bd3dfa2db402071ed4068308bbd734eb372c4d127d418e82d004002e",
+      "bytes": 2625642
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-the-dread-borenbog-04.png",
+      "sha256": "7cb2e95a05dac6ca6ecd4a43cb0ddcb1cf37b02f54dd7830b558dee23dcdf5e7",
+      "bytes": 3382119
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-peluda-drake-03-7bd22951854c.png",
+      "sha256": "7bd22951854c4f8de4d384fa1752e7faf891accc9eb00693628eecbcf450bcfb",
+      "bytes": 2736993
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rakshasa-pustakam-03-36001a4ed408.png",
+      "sha256": "36001a4ed4081eba85b67c0c11c2adede71f4af80b26647886f37e872c024c81",
+      "bytes": 1921573
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-flayed-dire-jaguar-03.png",
+      "sha256": "505be8ca6786e8d38d4875eaa260a1e6761e1ac1bc5102b730edd7d453b33e1f",
+      "bytes": 2532273
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-the-dread-borenbog-03.png",
+      "sha256": "3a62cc60b32b2b7353db66afb96b885789250bf886625d075ea9b7d854342a40",
+      "bytes": 2874063
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-murgrik-03-91ddc57bcf16.png",
+      "sha256": "91ddc57bcf16916d232b1229dad72ba85bc3e31c257e0e88d426842ace4057e8",
+      "bytes": 2586552
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scarab-suncatcher-03-d1a5435ed3ff.png",
+      "sha256": "d1a5435ed3ffbaa72c3b6feaf1fb903c9468479fb5b25ae7bcaa48493cc3bf88",
+      "bytes": 2994077
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swarm-of-compsognathus-04-f70c6cee0d82.png",
+      "sha256": "f70c6cee0d82a1540304470f1888e1814b99f0f7ddda66f2a2a76957866170d8",
+      "bytes": 3282626
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-the-dread-borenbog-02.png",
+      "sha256": "894ec186ca768a6ceef92f0af490fd7f38168ae25f6c8771674c0fca9e9db02e",
+      "bytes": 2929236
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-murgrik-01-1cfe2d2aa3d1.png",
+      "sha256": "1cfe2d2aa3d1492e201657f95adccf48989e453048328e666b0608f3d0804fcf",
+      "bytes": 2995669
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-flayed-dire-jaguar-01.png",
+      "sha256": "b857c1777d446c4290d39a625bc8783d63adef297f06d50e589a85839e28ea95",
+      "bytes": 2570892
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-staircase-mimic-03.png",
+      "sha256": "75806b5a1b572c2ea9771fe206ae91f6cdb1d3db6cf969b66134f8d54ea98b02",
+      "bytes": 2463981
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-flayed-dire-jaguar-02.png",
+      "sha256": "88b1594fda47488f5d3bce8534081de94eb25a06e8a34057082a81212c4f9902",
+      "bytes": 2530478
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pustulent-shambler-02-989da6f7ab36.png",
+      "sha256": "989da6f7ab367c9d44ba940778475f67321fc77a11180046391e2cba0836cfd1",
+      "bytes": 2270408
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-staircase-mimic-04.png",
+      "sha256": "96d370653e7fd806d3603cf2563015ba92857604c200a1a899725e46279c47fd",
+      "bytes": 2578711
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-shetani-04-ed99f44a649d.png",
+      "sha256": "ed99f44a649d7991213889a5057f5b6343c6088b9ded0c49e22f3b29f74efb20",
+      "bytes": 2335055
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-skeletal-dragon-tyrant-04.png",
+      "sha256": "3be2760a90f510fc8f088af1a8b65e4dbe4a37d5e71bcda0b3dd9212fecdeb89",
+      "bytes": 2922443
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pustulent-shambler-04-96afb7726a02.png",
+      "sha256": "96afb7726a0268d7cf9a740172cadbc8eba15a68ca3a5e2035588556f9dcde19",
+      "bytes": 2605626
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-skeletal-dragon-tyrant-03.png",
+      "sha256": "e58b98c1dbe3e1ae6a6fce086c98c2d2dacae5784eaee52ca808f1116f561320",
+      "bytes": 2696162
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vine-drake-04-6ecbf9148668.png",
+      "sha256": "6ecbf91486687910d540662c28d2c49253306c740e855198afc25d27f262b550",
+      "bytes": 3487845
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-skeletal-dragon-tyrant-02.png",
+      "sha256": "ef38667aa5f5c710b32edf83f52685c859fbb7feb3e756eeaddd1c7c2f0a2979",
+      "bytes": 2408928
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tendrilpuppet-tob1-2023-04-bdc60d33b4ee.png",
+      "sha256": "bdc60d33b4ee0af4aeea6acf5d3dd8abf716395020c5cf7d7b5ab8e30448c0f4",
+      "bytes": 2970661
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-draconic-witchoil-golem-04.png",
+      "sha256": "7a3451c61b3e9ade70a98b008d259ca906140f3e4eb608e40e53b1b556e0972d",
+      "bytes": 3051075
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-staircase-mimic-02.png",
+      "sha256": "5c9180ef1099cb6217fdbe1e484326b5ef01cc35b8bd4b85100f555fb98518b9",
+      "bytes": 2754658
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-the-voice-of-rot-zg09-01.png",
+      "sha256": "531906f515ca2c674be1a95cd4dfc2e2e4668fe71bb0750b9a2430f8d9ab30f2",
+      "bytes": 3044116
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-the-flesh-04-08231df36a83.png",
+      "sha256": "08231df36a8355d290f61fbd37eb5d1ea1823480895ecdf8e62ddb3f0af640c8",
+      "bytes": 2584745
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-staircase-mimic-01.png",
+      "sha256": "b1905a898945cf5877f87d12313d8111211c2bd308170bea5d7b7cd7791d94bc",
+      "bytes": 2623822
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-the-barbed-04-dafe99b9fac4.png",
+      "sha256": "dafe99b9fac4a9fb3c387d820471b7351135a26d34921bbe0ae503e98de319e8",
+      "bytes": 2484642
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-goreling-01-bc9b9c59521f.png",
+      "sha256": "bc9b9c59521f9423c643773bba64b1000e00266e472dc48b56c06abe1c9e962e",
+      "bytes": 2136597
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-goreling-04-9f55a1cb9531.png",
+      "sha256": "9f55a1cb9531a42158cfba9f56b90251f829b5968985c117d752bf8452c06774",
+      "bytes": 2063135
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-the-dread-borenbog-01.png",
+      "sha256": "d8629efbf3a23366c1caf4f5a5ed3d75f2ae12be3954b4805b4d2d482494cc23",
+      "bytes": 2874157
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-goreling-02-b3eb78d5342c.png",
+      "sha256": "b3eb78d5342c60e39d53a84e294f82a17b89f33d1e2340a3201e5a974f518ae0",
+      "bytes": 2054886
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-draconic-witchoil-golem-03.png",
+      "sha256": "502ad6d8cf1683706fb3ef2689d76c0c933de727753cdd2faf25f94df56fff3e",
+      "bytes": 2951624
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-skeletal-dragon-tyrant-01.png",
+      "sha256": "9746771d94dd9d4afd5543b70eba69f4f4fcb15aba5986a083f010ad8b852f0b",
+      "bytes": 2652975
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pustulent-shambler-01-3c632c010c87.png",
+      "sha256": "3c632c010c87090d42c3af16fc8b6c2420c1431959e59ea5acd0388b6baf9310",
+      "bytes": 2240939
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-goreling-03-a22676521b5b.png",
+      "sha256": "a22676521b5b6a3a4dbf006c7f4dda456ce8060cf643b6164941c734657d8ea8",
+      "bytes": 2150406
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-talus-flow-03-84b22babd410.png",
+      "sha256": "84b22babd410ef5b50bdbe720082abcda6093eeef6aaa6941b349c00dd5eca0d",
+      "bytes": 3623574
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pustulent-shambler-03-96790877934b.png",
+      "sha256": "96790877934b568938b2d180183074b6835b3d267dc3788a161069a1e96bf8e2",
+      "bytes": 2392177
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-draconic-witchoil-golem-02.png",
+      "sha256": "8f4893005382c31a17f41233c39a0fe6ec08d25ae4a800babbc4bbed90155781",
+      "bytes": 3009630
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-steam-walker-04.png",
+      "sha256": "3ec5a50ec98b216efb3a74f535352f736e566d90e2d4c912a0b9a405649e489d",
+      "bytes": 3304223
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-steam-walker-03.png",
+      "sha256": "dade5cdd4e22f510cd45a5a65acc60a3687d94927784958d1667aaa20112b3f9",
+      "bytes": 3203870
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-spider_giant_wolf_bf-01-c1e66ccbe50d.png",
+      "sha256": "c1e66ccbe50dc96f311fe2a622ace69600a17407b01cf02a4a84b118d41a4803",
+      "bytes": 3323624
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-stygian-fat-tailed-scorpion-01-f6bc8ec84f97.png",
+      "sha256": "f6bc8ec84f97d116adee4e7e81bc5cfe24820303c79b66d12085e1a8da3b842b",
+      "bytes": 3031416
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vampiric-vanguard-03-6fc694edf147.png",
+      "sha256": "6fc694edf14709899c434affa86a1bcb1ec20fcdc5a5d43336b07335a21381b9",
+      "bytes": 2061518
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swamp-lily-04-88037c1cc76c.png",
+      "sha256": "88037c1cc76c6f84482e2d1696a92bc8325e35fa523a0959f2728ea6090a641d",
+      "bytes": 2882626
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-danoran-lookout-04.png",
+      "sha256": "79d2bf886156089be7397ce729f04944ed450d06c815b1f9c73ac44bdbf84d36",
+      "bytes": 2534107
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-spider_giant_bf-03-dfdf20726c22.png",
+      "sha256": "dfdf20726c222a7842ffd910a98f714c67656be0dad9237f7379b4f31e09152b",
+      "bytes": 3428522
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-steam-walker-02.png",
+      "sha256": "6a05f66588e5a8cc26fc47cb3925b2009c74800812b4f1e3079867d28e00c4f1",
+      "bytes": 2988770
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-stygian-fat-tailed-scorpion-03-85950b80eea6.png",
+      "sha256": "85950b80eea624ec381520e47aa0b3c416a7cdaa399d5780b666d040c7550052",
+      "bytes": 3310577
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-bleak-lantern-golem-04.png",
+      "sha256": "67ab708ef7b2aca11945ecc8a06826a71210a23b94012f2a24dfbb802cb3cd3e",
+      "bytes": 3364469
+    }
+  ]
+}
