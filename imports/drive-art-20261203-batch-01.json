@@ -1,0 +1,364 @@
+{
+  "images": [
+    {
+      "path": "public/assets/creature-avatars/hobgoblin_commander_bf/01.webp",
+      "subjectId": "hobgoblin_commander_bf",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 78108,
+      "sha256": "52abe4234c68368a64f8255a2a6eeb876d49aa9cb7eea9b19abbfe37fe1a2e9a",
+      "gitBlobSha": "86008307a1fc1ec2b696488b1f5b0377cff9d1ed"
+    },
+    {
+      "path": "public/assets/creature-avatars/hobgoblin_commander_bf/02.webp",
+      "subjectId": "hobgoblin_commander_bf",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 60522,
+      "sha256": "bad1d6c4a0fd934a2c78976d48ac638340a18b0f2eb0e1a0c899669f2b9d6690",
+      "gitBlobSha": "080f607b68f39df5818f190480fdfa27ccedfe79"
+    },
+    {
+      "path": "public/assets/creature-avatars/hobgoblin_commander_bf/03.webp",
+      "subjectId": "hobgoblin_commander_bf",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 88506,
+      "sha256": "9336ea652cc8d829136a93ca4fe5bbf331f55ed200600637d26ca132dc0549e4",
+      "gitBlobSha": "683518c1e932fcca88e2a8947f059f1edc1be3b4"
+    },
+    {
+      "path": "public/assets/creature-avatars/hobgoblin_commander_bf/04.webp",
+      "subjectId": "hobgoblin_commander_bf",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 73944,
+      "sha256": "a96251745ba5eda34f7bc92b4de9f186aa2846a7370d87b221e6838c54f3fa18",
+      "gitBlobSha": "dcc5f6c0cde64c0cb1b48531bf6a29a1ec57ff6c"
+    },
+    {
+      "path": "public/assets/creature-avatars/husk_demon_bf/01.webp",
+      "subjectId": "husk_demon_bf",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 84346,
+      "sha256": "c45863b1b5579dd73cd036fa107b13c81fd0e94a20c06ffdc4c22b0557be73c1",
+      "gitBlobSha": "682ea2e0e91e30be3448723ee976ed4af6dd8eb5"
+    },
+    {
+      "path": "public/assets/creature-avatars/husk_demon_bf/02.webp",
+      "subjectId": "husk_demon_bf",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 80490,
+      "sha256": "73de0c5847f2b3ee857ce94d329773a66ee7b7fbe977e329eb77d2679c824566",
+      "gitBlobSha": "29c2808f7050f1319c446e0904e44cc6e37d7516"
+    },
+    {
+      "path": "public/assets/creature-avatars/husk_demon_bf/03.webp",
+      "subjectId": "husk_demon_bf",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 64176,
+      "sha256": "5d0b0932ed24e0afca782335c6ddd997bc8c120515577503dbc846e1021d2d4f",
+      "gitBlobSha": "257a78f2f7e0e5f1fbfa14d2dedf645baf647460"
+    },
+    {
+      "path": "public/assets/creature-avatars/husk_demon_bf/04.webp",
+      "subjectId": "husk_demon_bf",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 75144,
+      "sha256": "2c7b58f59f675d6f6c314fab9fe5be91c177acc59bb120051b10f1ff05f1539d",
+      "gitBlobSha": "ab7dba036e2a9ea824961180c7c36e8b2b2e5238"
+    },
+    {
+      "path": "public/assets/creature-avatars/phoenixborn/02.webp",
+      "subjectId": "phoenixborn",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 87954,
+      "sha256": "ed20ce716f5296e90ec0acf57b8a407137286fea2e26a04b0558bf4ae929a350",
+      "gitBlobSha": "80440738f53f7853a3fe1e25d06c991342c98514"
+    },
+    {
+      "path": "public/assets/creature-avatars/pixies-umbrella/04.webp",
+      "subjectId": "pixies-umbrella",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 54778,
+      "sha256": "2be5eda0aff9f3e2bfde1f2c011d7eb2311f24f2dc59e40ac962f1d4885cb64b",
+      "gitBlobSha": "a83a0cb7616d262384a2af0f1e92c40884013f6d"
+    },
+    {
+      "path": "public/assets/creature-avatars/qorgeth-tob1-2023/01.webp",
+      "subjectId": "qorgeth-tob1-2023",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 86818,
+      "sha256": "00122c8ec940c1640aad6b8fcddb0f37be568faed507a6631fd1000e4bd34a08",
+      "gitBlobSha": "c660097b25f8c86b716b227c075cb15fc70b423c"
+    },
+    {
+      "path": "public/assets/creature-avatars/qorgeth-tob1-2023/02.webp",
+      "subjectId": "qorgeth-tob1-2023",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 72452,
+      "sha256": "c81d9ba35ee62e6b8a6b6537e74305a87058cdfbea293415eca648e47144d712",
+      "gitBlobSha": "d4521881de741ee99aa9bb96e051e262c856808e"
+    },
+    {
+      "path": "public/assets/creature-avatars/qorgeth-tob1-2023/04.webp",
+      "subjectId": "qorgeth-tob1-2023",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 77580,
+      "sha256": "3e3484e1af7c80de16ebb8d16d90939aee286a6912c4f570bd9f6c2f2946eed1",
+      "gitBlobSha": "1a2a09a4dce7f9f31cfdafe1ed2d689c76367422"
+    },
+    {
+      "path": "public/assets/creature-avatars/rakshasa-pustakam/01.webp",
+      "subjectId": "rakshasa-pustakam",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 56064,
+      "sha256": "f74e60ff528da1e67739e73755729206cc6bda950865edb06557db484a6a0929",
+      "gitBlobSha": "cf0000664969857d7461ee98ca45de8e5af18060"
+    },
+    {
+      "path": "public/assets/creature-avatars/rakshasa-pustakam/02.webp",
+      "subjectId": "rakshasa-pustakam",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 61542,
+      "sha256": "6fb64e27d953a8bc9a2e9e8a91ce440618397cfc5f4e3cd92d765bd24c6e11ec",
+      "gitBlobSha": "596e81b1f0293036a11bfd4f5208e5fd5d8ff616"
+    },
+    {
+      "path": "public/assets/creature-avatars/ravenfolk-doom-croaker/01.webp",
+      "subjectId": "ravenfolk-doom-croaker",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 77058,
+      "sha256": "58ff6bf7f58ee6bba3fbabbd43813eaedfba094b49347b6c094e1820477b34f7",
+      "gitBlobSha": "4784d25e49ab45147e72173bdd7ee57f19c6fd62"
+    },
+    {
+      "path": "public/assets/creature-avatars/ravenfolk-doom-croaker/03.webp",
+      "subjectId": "ravenfolk-doom-croaker",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 80230,
+      "sha256": "ed2f5decff22fd3571f645135c66e94518d64053538657d5f3fbf941cbab159b",
+      "gitBlobSha": "be5e48e25e9709cf032dd8f635914e39aef959f1"
+    },
+    {
+      "path": "public/assets/creature-avatars/ravenfolk-doom-croaker/04.webp",
+      "subjectId": "ravenfolk-doom-croaker",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 83084,
+      "sha256": "29f0876b23a1a80d112389059fe0354cbeaea3a925da1bdbb68cd7118b6b297e",
+      "gitBlobSha": "05292ce13391a3cfd64849937284fd98c605c912"
+    },
+    {
+      "path": "public/assets/creature-avatars/ravenfolk-warrior/01.webp",
+      "subjectId": "ravenfolk-warrior",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 78502,
+      "sha256": "cd76b06f2848b1616aef520437bc9d0b319f4550afe36a04d82e912d82e61b09",
+      "gitBlobSha": "395f2226c77ae4b8f3d7639f7b82f394e70b4821"
+    },
+    {
+      "path": "public/assets/creature-avatars/ravenfolk-warrior/02.webp",
+      "subjectId": "ravenfolk-warrior",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 65942,
+      "sha256": "ca8b658456ec344c5d6ca3d6bfc5c6c3bb28b140b57b4a09de39cea24da71a26",
+      "gitBlobSha": "765214d11eaef00e02b7f94d2767f0a1fc1d2370"
+    },
+    {
+      "path": "public/assets/creature-avatars/ravenfolk-warrior/03.webp",
+      "subjectId": "ravenfolk-warrior",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 80160,
+      "sha256": "5ab337d5ca962270b6a1120e05fe931c0e1dc6d00db8ed631b2955eef4e4849b",
+      "gitBlobSha": "92547f7601594dc3501487a7c76574d339531421"
+    },
+    {
+      "path": "public/assets/creature-avatars/ravenfolk-warrior/04.webp",
+      "subjectId": "ravenfolk-warrior",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 78212,
+      "sha256": "6783ce9f568d7ba48aa2bcaa4cf3a3edeb90e52ebb979a259a3200c570cd9453",
+      "gitBlobSha": "6254a9283f1a2e38f92fe46dc6bb9ac5a5caffa7"
+    },
+    {
+      "path": "public/assets/creature-avatars/rochade/01.webp",
+      "subjectId": "rochade",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 73072,
+      "sha256": "8c3a180e40c137acf89e18a0259caa6a026524c9252d556655586f1ce89a5bbe",
+      "gitBlobSha": "9d6ecebe5bef26a3daa638851d7ffabf21822271"
+    },
+    {
+      "path": "public/assets/creature-avatars/rochade/03.webp",
+      "subjectId": "rochade",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 82646,
+      "sha256": "be64af3e403ed6e93ee0a45629351e2a432e385646cb9f695597c98724407cd8",
+      "gitBlobSha": "219697a08330db0312406a7b4865c27214257752"
+    },
+    {
+      "path": "public/assets/creature-avatars/rochade/04.webp",
+      "subjectId": "rochade",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 90558,
+      "sha256": "66995afd5c0759ef58f0fe99c5858283c3008025630647a4c9dbc1685da6a53b",
+      "gitBlobSha": "dcf8e81f24bd905ec455c58874cd5ba4bd076ca8"
+    },
+    {
+      "path": "public/assets/creature-avatars/sand-spider/02.webp",
+      "subjectId": "sand-spider",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 133604,
+      "sha256": "0a988761aebb8bb881e8de39f37387afa4ec1e18ef81538f5538732a2c690ebf",
+      "gitBlobSha": "357a9d22ed5265f458aa83379a032ce4addbd935"
+    },
+    {
+      "path": "public/assets/creature-avatars/scarab-ruin/02.webp",
+      "subjectId": "scarab-ruin",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 86526,
+      "sha256": "5c4828ab06928c9053b905a8557ec699fec1277d2f285cd09358c82497bc8c0d",
+      "gitBlobSha": "d78baefd7574ff76598d02f78635b1d5e138a284"
+    },
+    {
+      "path": "public/assets/creature-avatars/scarab-ruin/03.webp",
+      "subjectId": "scarab-ruin",
+      "variantId": "03",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 126008,
+      "sha256": "9be17454ac610930944cb54b943e9d6502740a4ec34799db2d34b499ff4ad986",
+      "gitBlobSha": "3aabd2898fb56c1ec782d3fd9b906b64a937e12e"
+    },
+    {
+      "path": "public/assets/creature-avatars/scarab-ruin/04.webp",
+      "subjectId": "scarab-ruin",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 110026,
+      "sha256": "c34e26d56459fb46b64daafe4581cad32fcbe30f09604a009e8840dc38dafc66",
+      "gitBlobSha": "45637ab8b9581cb11adc329e901c1a0c78088010"
+    },
+    {
+      "path": "public/assets/creature-avatars/scarab-suncatcher/01.webp",
+      "subjectId": "scarab-suncatcher",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 145362,
+      "sha256": "1e771792f99ef4a5c7508d6f3f91a62edb983d4d627364f5bd1f979aeb9b1b7e",
+      "gitBlobSha": "77918bfa8fa627a6c6dd9b058639a4b71e6021cf"
+    },
+    {
+      "path": "public/assets/creature-avatars/scarab-suncatcher/02.webp",
+      "subjectId": "scarab-suncatcher",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 123930,
+      "sha256": "1ff823d880e401c2d0fd61acef3bc7e9265129a4b1456c673882f6f5fc683a5f",
+      "gitBlobSha": "db48dcbe61152cd342b062c938abeebf47ffd9e8"
+    },
+    {
+      "path": "public/assets/creature-avatars/scarab-suncatcher/04.webp",
+      "subjectId": "scarab-suncatcher",
+      "variantId": "04",
+      "style": "yolo",
+      "collection": "bestiary",
+      "bytes": 142110,
+      "sha256": "d167733b4f001e514c344722dac26b24dafca38ce94530c4281bfc74a9eda83f",
+      "gitBlobSha": "883bb14278c3ded94194415a8ccd5c43280bbe59"
+    },
+    {
+      "path": "public/assets/creature-avatars/scorpionfolk-a5e/02.webp",
+      "subjectId": "scorpionfolk-a5e",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 86774,
+      "sha256": "90912bf327c14e5b67fdee57e88afb08eefd4441cacb8125e2883bac103185b1",
+      "gitBlobSha": "7f6ba3d3a922a7c5577f3e3554543a08a32d9943"
+    },
+    {
+      "path": "public/assets/creature-avatars/scorpionfolk-imperator-a5e/01.webp",
+      "subjectId": "scorpionfolk-imperator-a5e",
+      "variantId": "01",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 139154,
+      "sha256": "a8df52bc350b6732bba654c9b9c827f570b5a74ff3f99e477f1ad957f35b822e",
+      "gitBlobSha": "592bc51f0adf4455bea677e203ce2f8d6b5db76d"
+    },
+    {
+      "path": "public/assets/creature-avatars/scorpionfolk-imperator-a5e/02.webp",
+      "subjectId": "scorpionfolk-imperator-a5e",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 87934,
+      "sha256": "46aa522e854cad4c4f1d99020d96998492cf30c53d1aa48de75169ca7e94bb97",
+      "gitBlobSha": "b64b6f5f46685e10691078bff208e1421ece7630"
+    },
+    {
+      "path": "public/assets/creature-avatars/sea-hag/02.webp",
+      "subjectId": "sea-hag",
+      "variantId": "02",
+      "style": "normal",
+      "collection": "bestiary",
+      "bytes": 95402,
+      "sha256": "8f26c52f30e1fb17a821cf5573a04f8f1940f08943992d00f467a6d661d63842",
+      "gitBlobSha": "cac234ed932b2ad6ac81aaf838a4b0bf7f720a90"
+    }
+  ]
+}
