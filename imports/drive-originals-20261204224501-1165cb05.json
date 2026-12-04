@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/salamander-monarch-03.png",
+      "sha256": "0b1d08d39badaa06bf4148cdc92c75415a3d1177f9ed93cbaec18a422a995a6a",
+      "bytes": 2711699
+    },
+    {
+      "path": "originals/drive/dungeon-art/salamander-monarch-01.png",
+      "sha256": "65bffb1a77a7ea5438e6afc1fc4b8599513577c1422db99a190490630b18423a",
+      "bytes": 2542961
+    },
+    {
+      "path": "originals/drive/dungeon-art/rock-roach-03.png",
+      "sha256": "b6d25a05dba3a8d9ed57b49f2fd6f2a6dfc8bacea4fcf735231b715d8fd75d37",
+      "bytes": 2935880
+    },
+    {
+      "path": "originals/drive/dungeon-art/rock-roach-01.png",
+      "sha256": "f1d10d65c9627c3b75c56a7ce614a1cc1beb48e88f05ded9825f4cf73bb75adc",
+      "bytes": 2777135
+    },
+    {
+      "path": "originals/drive/dungeon-art/salamander-monarch-02.png",
+      "sha256": "1e2cbb1f21af9384050d6eeae436c1b66cabf9a301cb91bffe3b6c14ad18e460",
+      "bytes": 2904985
+    },
+    {
+      "path": "originals/drive/dungeon-art/rock-roach-02.png",
+      "sha256": "642fbdd4afa806b2cac1122fbfb412ad704f9dff73eaa5d53333be327091cf9e",
+      "bytes": 2548381
+    },
+    {
+      "path": "originals/drive/dungeon-art/rock-roach-04.png",
+      "sha256": "a911efc62f2a27fc4faa1066387e7ecbc2ae07eceb4a4a4ec37fa3b9c8265ceb",
+      "bytes": 2471814
+    },
+    {
+      "path": "originals/drive/dungeon-art/quoreq-01.png",
+      "sha256": "d031ca6428aa52ff4cee23e8a83036b09d34dc20ebb38b051a1e2959e012b47d",
+      "bytes": 2495961
+    },
+    {
+      "path": "originals/drive/dungeon-art/quoreq-03.png",
+      "sha256": "c6bc536be6aa3d7fafb5f079415678ad757a66550c91446ea295d3e43d4cd4a7",
+      "bytes": 2543606
+    },
+    {
+      "path": "originals/drive/dungeon-art/quoreq-04.png",
+      "sha256": "77a690e25442fec708b3a15fbbd37a59673aa74543fd1603973ff6d05fe9ebb0",
+      "bytes": 2436392
+    },
+    {
+      "path": "originals/drive/dungeon-art/ophidiotaur-03.png",
+      "sha256": "29a7a2c1a5c220c2cd58bbfb5f778db61b5e22ed3dafde19b9803b21947d58d1",
+      "bytes": 2582478
+    },
+    {
+      "path": "originals/drive/dungeon-art/quoreq-02.png",
+      "sha256": "cef7a17b67204ac59e7ff0cd07847ae930828b9b5b373d28dd601d2427e38f93",
+      "bytes": 2301439
+    }
+  ]
+}
