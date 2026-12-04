@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/roster-6e70633a2d696e66696c747261746f72-04.png",
+      "sha256": "9fffb590075778ca4e11c3e522dac65463a6dff6cee011751dd02872655b68fa",
+      "bytes": 2393128
+    },
+    {
+      "path": "originals/drive/dungeon-art/roster-6e70633a2d696e66696c747261746f72-02.png",
+      "sha256": "0a663dcfb12f24c326d64f507ef23722f2f69cb5e9c7f53c14174ea656e6be07",
+      "bytes": 2377272
+    },
+    {
+      "path": "originals/drive/dungeon-art/roster-6e70633a2d696e66696c747261746f72-01.png",
+      "sha256": "dd371978a4d495a318b91b03e0e0c7a306f1e1f0bbb3e50ec60c199eaa6fda74",
+      "bytes": 2270501
+    },
+    {
+      "path": "originals/drive/dungeon-art/roster-6e70633a2d696e6665737465642d6475656c697374-03.png",
+      "sha256": "807cd372f2a1291ef952bf7c5ac1cb330b32c4e9e0aa5fddee2ca3fe4269364f",
+      "bytes": 2426311
+    },
+    {
+      "path": "originals/drive/dungeon-art/roster-6e70633a2d696e6665737465642d6475656c697374-04.png",
+      "sha256": "006b721817a1d1d70f05bf928daf572eefcb117c9820ae21d22f4cf5f97630d8",
+      "bytes": 2753592
+    },
+    {
+      "path": "originals/drive/dungeon-art/roster-6e70633a2d696e6665737465642d6475656c697374-01.png",
+      "sha256": "c70bf9a69e4ee3f92a517f64379e8fdb28bb20cfee797cf7a36066b33f5526f0",
+      "bytes": 2832848
+    },
+    {
+      "path": "originals/drive/dungeon-art/roster-6e70633a2d696e6665737465642d6475656c697374-02.png",
+      "sha256": "47257f8cc9d7fa20df3ad9c75b5f4b88f17ef867942227f6fe81d936e3bca52e",
+      "bytes": 2504676
+    },
+    {
+      "path": "originals/drive/dungeon-art/roster-6e70633a2d66726f73742d6166666c6963746564-04.png",
+      "sha256": "5300a13cdaca1a33589592743b874e3d79570279993b00815292e087f57aa4fc",
+      "bytes": 3108187
+    },
+    {
+      "path": "originals/drive/dungeon-art/roster-6e70633a2d66726f73742d6166666c6963746564-03.png",
+      "sha256": "099de72e3c047e0338b4c1fd69f3f72b3fddc3fc0181dbd8ef54d1a4411cdfd7",
+      "bytes": 2894105
+    },
+    {
+      "path": "originals/drive/dungeon-art/roster-6e70633a2d66726f73742d6166666c6963746564-02.png",
+      "sha256": "c96ad8f8ae7976465ffc432026fda47ae2ca23c050bfebaae32285ff2cbb62ea",
+      "bytes": 2947026
+    },
+    {
+      "path": "originals/drive/dungeon-art/roster-6e70633a2d66726f73742d6166666c6963746564-01.png",
+      "sha256": "d21758afc3ab91d8af591b455076f205bd081d83919cd787a712c70cd66c5431",
+      "bytes": 2826995
+    },
+    {
+      "path": "originals/drive/dungeon-art/roster-6e70633a2d6669786572-04.png",
+      "sha256": "aebb76e20082380e4f2993d4450f1ace365299e292594daf308f084de8d9116c",
+      "bytes": 2603698
+    }
+  ]
+}
