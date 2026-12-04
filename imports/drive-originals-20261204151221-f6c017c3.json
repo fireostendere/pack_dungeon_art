@@ -1,0 +1,124 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/bathhouse--normal-02.png",
+      "sha256": "a9cfed9fe7c0b2f920829abdbc3c39d90155a5735426d934a684b0600febb32c",
+      "bytes": 2844304
+    },
+    {
+      "path": "originals/drive/dungeon-art/bank-vault--normal-02.png",
+      "sha256": "65e66f92d984854a19b7bfac710cc4316230b0b0ef8ca98f796c068abec300f1",
+      "bytes": 2633088
+    },
+    {
+      "path": "originals/drive/dungeon-art/bakery--normal-02.png",
+      "sha256": "c8c45c9c4dd083f8ddf1964042095bf5f27f5fcd55e356261ed8a0996696bad3",
+      "bytes": 2456113
+    },
+    {
+      "path": "originals/drive/dungeon-art/archive--normal-02.png",
+      "sha256": "040076066426ad0a105fc42610c18b02abb2359a97c83e75d6c4802bf4eeffe6",
+      "bytes": 2246257
+    },
+    {
+      "path": "originals/drive/dungeon-art/ballroom--normal-02.png",
+      "sha256": "7d7229b5636f8ed10ff52ce8ca5c9e025d6b102db6081dfb0304476ee7cd836a",
+      "bytes": 2940452
+    },
+    {
+      "path": "originals/drive/dungeon-art/astral-sea--normal-02.png",
+      "sha256": "5d370bf6e8b8c04eb7d9a9c1588435c108453f25e204668cf9c65aa0f07f5d1e",
+      "bytes": 2754638
+    },
+    {
+      "path": "originals/drive/dungeon-art/attic--normal-02.png",
+      "sha256": "837b2cef86c31226208d2e46823898867ed2954ed81d23d89aadee1e092847ee",
+      "bytes": 2756150
+    },
+    {
+      "path": "originals/drive/dungeon-art/wizard-tower--normal-03.png",
+      "sha256": "10f1156c09033cefab8085cea20cadbf9dacb4bbee8c9a7527acfed9a3339b09",
+      "bytes": 2617113
+    },
+    {
+      "path": "originals/drive/dungeon-art/academy--normal-02.png",
+      "sha256": "36b4a7fe340cba8e44e7bcad21c98d9e2691d410315612417588f6ff63992dfb",
+      "bytes": 2255591
+    },
+    {
+      "path": "originals/drive/dungeon-art/ancient-pyramid--normal-02.png",
+      "sha256": "7be106ad06841b22d409ab7039a6b304e16a599c962d78133dc75a2cd9db1000",
+      "bytes": 2369656
+    },
+    {
+      "path": "originals/drive/dungeon-art/wizard-tower--normal-04.png",
+      "sha256": "161afab004a4ca74fb898f6ff56eb9de3373f0c45c1336b77082f969cc3ea5fa",
+      "bytes": 2782146
+    },
+    {
+      "path": "originals/drive/dungeon-art/ancient-library--normal-02.png",
+      "sha256": "cb38bd8e5cbbe4989d04b51e98f5f61ae98acb7a2c0e57d7f6402721cf61e69d",
+      "bytes": 2529600
+    },
+    {
+      "path": "originals/drive/dungeon-art/wizard-laboratory--normal-04.png",
+      "sha256": "c7686e81c3c29d7c2571e4090ce59a2a7ff7f048bb578374ab4811078578a6d7",
+      "bytes": 2258992
+    },
+    {
+      "path": "originals/drive/dungeon-art/wizard-tower--normal-02.png",
+      "sha256": "98313a5e6a24489b58cf0b86425bc6990154ccfb637a44b0e1bfea4d0fc0f1d4",
+      "bytes": 3038560
+    },
+    {
+      "path": "originals/drive/dungeon-art/wizard-laboratory--normal-02.png",
+      "sha256": "3bde1c5d63bb1a43e34f2e00849721a2bd59141cb227bc7cacd4236ebebe5e89",
+      "bytes": 2412927
+    },
+    {
+      "path": "originals/drive/dungeon-art/wizard-laboratory--normal-03.png",
+      "sha256": "a5ff16ce513eeec825b859b49563d0e80f253ff5d701a54dc8cf7c0ec606aed5",
+      "bytes": 2645796
+    },
+    {
+      "path": "originals/drive/dungeon-art/witch-hut--normal-04.png",
+      "sha256": "b91f98a295eb4658356020a3d16edd2f242a148fd053f5ee518dbf48f9deadb8",
+      "bytes": 3010382
+    },
+    {
+      "path": "originals/drive/dungeon-art/witch-hut--normal-02.png",
+      "sha256": "e3d316efb876de82745760c4e142b5362f3958aea402963598c2d2be2b73b69f",
+      "bytes": 3458514
+    },
+    {
+      "path": "originals/drive/dungeon-art/witch-hut--normal-03.png",
+      "sha256": "98353b30bc78c97fbcdac6c2639784e9745d4496a2b4e24a39e402d374ef652c",
+      "bytes": 3505701
+    },
+    {
+      "path": "originals/drive/dungeon-art/wealthy-district--normal-04.png",
+      "sha256": "26cdc5104b4c3b603c79dd9d8af9611b3fa841dc4ef92064d094bd55c82f8e01",
+      "bytes": 3041672
+    },
+    {
+      "path": "originals/drive/dungeon-art/wealthy-district--normal-03.png",
+      "sha256": "0a4f64a529e82dfd18ab9781518479828dcb62cb5a5d41537d554fb25046a903",
+      "bytes": 3171544
+    },
+    {
+      "path": "originals/drive/dungeon-art/wealthy-district--normal-02.png",
+      "sha256": "4f15c3709506955aab0b2026c3082aff4c8db6b5bfb58d573f0d7a6a6b6fd375",
+      "bytes": 3244921
+    },
+    {
+      "path": "originals/drive/dungeon-art/wayside-shrine--normal-03.png",
+      "sha256": "7b28e6d79e872d698c4e4a5ba13e2fdd9a19d5cf9fce8f21a20fa6712e8f0542",
+      "bytes": 3387909
+    },
+    {
+      "path": "originals/drive/dungeon-art/wayside-shrine--normal-04.png",
+      "sha256": "a1e2695d77b01bcc6b18acaea0dd25de09e61c2023cfe98b4bed72aaab6fe1a9",
+      "bytes": 3249644
+    }
+  ]
+}
