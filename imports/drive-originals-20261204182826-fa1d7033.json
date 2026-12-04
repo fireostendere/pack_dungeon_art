@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/dwarven-mine--normal-04.png",
+      "sha256": "ab694aabd08df36ab129de6d48a39d5a4d4ca1dc0ff3cc54d7e0cc4bfac38343",
+      "bytes": 2930087
+    },
+    {
+      "path": "originals/drive/dungeon-art/dwarven-mine--normal-02.png",
+      "sha256": "bc5c076ef7ba76326544a52b5602fed0b2972f13be92d91d5a2799daa29bca29",
+      "bytes": 2929910
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-entrance--normal-06.png",
+      "sha256": "3f3b661c6428ad548a7628748288c727702f65de4d4af2d44913e31506cffb5d",
+      "bytes": 3146084
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-entrance--normal-05.png",
+      "sha256": "089d0211fb59905abb4825267997c1c70c2e98eebc2a24e2e95e7fa5cf54093a",
+      "bytes": 2844278
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-entrance--normal-03.png",
+      "sha256": "b3c2edd20b0d00a3e0fb56d76fa82252486a67051e794b276641a69675c6b66e",
+      "bytes": 3077479
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-entrance--normal-02.png",
+      "sha256": "1138f1962cb40dfbadd8d5cbdf34f808ccb0ee1863f6789f8409d16b14b09f86",
+      "bytes": 3016237
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-entrance--normal-04.png",
+      "sha256": "e750e9d2ef76d403034fc95be5db1c0167f33c875e23d2e29d88d3a4f462e81a",
+      "bytes": 2966283
+    },
+    {
+      "path": "originals/drive/dungeon-art/dense-forest--normal-06.png",
+      "sha256": "6d777930a0469317a68b953cf78fe63081423cb1f04f3786b06a48ce3b0a024c",
+      "bytes": 3315304
+    },
+    {
+      "path": "originals/drive/dungeon-art/dense-forest--normal-04.png",
+      "sha256": "b0c350769b00e38d30895aecd0d12d78fa9cf27a129c6c1a891a2faa453f2f14",
+      "bytes": 3274594
+    },
+    {
+      "path": "originals/drive/dungeon-art/dense-forest--normal-05.png",
+      "sha256": "549876ee6ef3c6bede6b14ddd1875c2d915d4a16a5235f19a54f79c2c24edd5f",
+      "bytes": 3641943
+    },
+    {
+      "path": "originals/drive/dungeon-art/crypt--normal-06.png",
+      "sha256": "09a530b6c3a105c7a87cadea5b0ed0085a7cafa2d38fec7cddb5dde3542dee2e",
+      "bytes": 2618665
+    },
+    {
+      "path": "originals/drive/dungeon-art/dense-forest--normal-03.png",
+      "sha256": "5e373d0b4ca9b8fccf49ea23a99be8b0729368390d27a8c5eb5acb54b500aa87",
+      "bytes": 3422055
+    }
+  ]
+}
