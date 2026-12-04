@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-cytillipede-04.png",
+      "sha256": "3cb20dda782559b35c5d2cc2e6bf72bc84dbe669b6c24f59115c5ede6c4cc535",
+      "bytes": 2744469
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tulpa-04-c8b17ffa55a8.png",
+      "sha256": "c8b17ffa55a8330b4ca3b0984a9e686874d51e4ab788e9005f86ce1fa37452e8",
+      "bytes": 2086542
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-cytillipede-01.png",
+      "sha256": "b92b0567961f3d2d219f489bb5c8507f1d784e250bc7bdbd94ed3fd9bc80591c",
+      "bytes": 2598791
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-soul-eater-01-8eb16818cfb9.png",
+      "sha256": "8eb16818cfb9bf785b0b1750497f4b4fbcf4faa01a4970672268a50a1b13a6bb",
+      "bytes": 2083621
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-void-knight-01-f923e2e6cdfb.png",
+      "sha256": "f923e2e6cdfbb51241d1a4f3a90e2d973bde42f1c337cd7edd7a76033345f075",
+      "bytes": 2439958
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-cytillipede-03.png",
+      "sha256": "ea3707486a877764b33170d6314246b66686429b22b9ab5d2d5ae7eb1ec16be3",
+      "bytes": 2970663
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-void-knight-02-0de272837aa6.png",
+      "sha256": "0de272837aa62e2c6ac5fa1f582f1aa5882caf5ee5ece03d4280a7eb9185c5b5",
+      "bytes": 2446410
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-weaving-spider-03-9903abc3be97.png",
+      "sha256": "9903abc3be97a31c2e67e68f9937432f65ece62e5067bea8f493dc21fe6318f5",
+      "bytes": 1990619
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vulture_giant_bf-03-1d93a0e5670b.png",
+      "sha256": "1d93a0e5670b61b2570323f850e9378be295fe9651653772bff2ac6008f65871",
+      "bytes": 2309898
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-fiery-ankheg-04.png",
+      "sha256": "e2f6eb9217b194295eeaf0466e090dcf77e1594dc336361e85da7e82fea2624d",
+      "bytes": 2865158
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-cytillipede-02.png",
+      "sha256": "a07584547b841132287b7ccbb502e2b909eda99d645c897fde65c5b562dad3fb",
+      "bytes": 3094083
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vulture_giant_bf-04-e0f431eb8beb.png",
+      "sha256": "e0f431eb8beb457528cc02892c0da162df21d94662be851479e89de8aba99773",
+      "bytes": 2478994
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-fiery-ankheg-03.png",
+      "sha256": "eb53a44a6f9157b0bc272259dbb1498f4bb8cfb42af5b7e65a1b9bff038e1a73",
+      "bytes": 2902349
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-fiery-ankheg-01.png",
+      "sha256": "cb9a25b85dc91eb7d79fc6283ef7a93111f93c395b2e431af1c9719a3f61c4bb",
+      "bytes": 3124241
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-fiery-ankheg-02.png",
+      "sha256": "14c4f867b39a2da68d1915820312273bcfcc3ad7546312e5222f0793b835996a",
+      "bytes": 3657832
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-underworld-sentinel-04-39b4e6b658fc.png",
+      "sha256": "39b4e6b658fc1990496a06cf5225cdd69707edd0cce048a3599fe5466ac88e1e",
+      "bytes": 2403456
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vulture_giant_bf-01-31d28f3da860.png",
+      "sha256": "31d28f3da860fda765c2459423266d3967165e88c05953008dcabd9357c33b09",
+      "bytes": 2416451
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vulture_giant_bf-02-ff8c06b8f6c4.png",
+      "sha256": "ff8c06b8f6c40d81695e73e6211068316ebd5df12d80fc1b179608e0f9b8cb0d",
+      "bytes": 2543474
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-gnoll-cultist-archer-03.png",
+      "sha256": "19a5016ada9005c2d859e83b4bc19f1ba2752e52e183121d54b29fe911db85a4",
+      "bytes": 2828012
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-gnoll-cultist-archer-04.png",
+      "sha256": "7741f42c4e94ad2a3337f91656cc0fcea64fd2ee0f2e091cb6da553b4354ff5b",
+      "bytes": 2818906
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-gnoll-cultist-archer-02.png",
+      "sha256": "ec465821290551267d1bc737eda4d56da8f18d460347dd8fccda23ba459136b6",
+      "bytes": 2827374
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-underworld-sentinel-03-a77aab83fd52.png",
+      "sha256": "a77aab83fd52ed2493b80eda2c70df469234d840cd50835129a5592895798cb8",
+      "bytes": 2294020
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-thuellai-02-3d4de032588f.png",
+      "sha256": "3d4de032588ffde017e86ff900cf449a3a9d2cd51b8fd7cdbd4796ed502e0298",
+      "bytes": 2228227
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-underworld-sentinel-01-a5ff6c963851.png",
+      "sha256": "a5ff6c963851cefd94f9f60037acf6561785eaf82038ba1199851e1c818508a9",
+      "bytes": 2290665
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-gnoll-cultist-archer-01.png",
+      "sha256": "a0bd92a45d9a7a80482f735e5b5cfbb32de661fdc7ab97f4e566a2f4f7a5c0bc",
+      "bytes": 2678762
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-duplicant-cult-priest-04.png",
+      "sha256": "d4cc1093ceda95fbe1a4bc5aa9987b60e81d33b70f26cee6bfbe0ad47d02a168",
+      "bytes": 3153609
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-duplicant-cult-priest-02.png",
+      "sha256": "d48c3077bb2cfb0112289f2fcc675abdbd77ee46be697de087b878b3d24f311c",
+      "bytes": 2984253
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-warrior-band-a5e-02-858077a43a2b.png",
+      "sha256": "858077a43a2ba6460a092f2d7b0b75106fbc73714c19f94ade2e20068408f0d8",
+      "bytes": 2715205
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-duplicant-cult-priest-03.png",
+      "sha256": "aec8c254fe112ebaf5c9cde40353dd3897348177e435cec203917cba4eeea510",
+      "bytes": 2745088
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-underworld-sentinel-02-b055c4363562.png",
+      "sha256": "b055c4363562bb303e1f11a26323b22f3095331daf3b102366646c19af974b0c",
+      "bytes": 2212988
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-warrior-band-a5e-03-04f8e9dcce46.png",
+      "sha256": "04f8e9dcce467a650b9973327bccce437b1c2b5d86804c6b67db07c311388845",
+      "bytes": 2920984
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-duplicant-cult-priest-01.png",
+      "sha256": "75a10a7cb3ae1a808ef1e79a170594ec6cad13d0899838989d7592c26219fc52",
+      "bytes": 2852190
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-veteran-gnoll-captain-03.png",
+      "sha256": "d97cb41e92c071431885675caf7ec69e46c83dbccf472a25bbb6c278125c4950",
+      "bytes": 2712353
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-warrior-band-a5e-01-da0b31159c10.png",
+      "sha256": "da0b31159c10e7521d776a0f35f8c897d42481ce7e44ef4f2ce46fb15936bfef",
+      "bytes": 2824215
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-veteran-gnoll-captain-04.png",
+      "sha256": "6ba403b6993342619e912e6967438e90e4d4ed232100d90d11c250c2c9e6b165",
+      "bytes": 2739800
+    }
+  ]
+}
