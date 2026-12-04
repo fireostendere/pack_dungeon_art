@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/campsite--normal-06.png",
+      "sha256": "10d33bb7c16149c54feac8d7213ca091f0a68951d92c8fb7c7639874959cad17",
+      "bytes": 2802431
+    },
+    {
+      "path": "originals/drive/dungeon-art/campsite--normal-04.png",
+      "sha256": "99945f6dd939de983a4773a87987c575e275fd7175e9a3a159d639c615513ca0",
+      "bytes": 2734495
+    },
+    {
+      "path": "originals/drive/dungeon-art/campsite--normal-05.png",
+      "sha256": "a3d402465b9632dfdb453c81cfb957e45a4f3faf47e23a210f01d8b0e98ac346",
+      "bytes": 2797228
+    },
+    {
+      "path": "originals/drive/dungeon-art/campsite--normal-03.png",
+      "sha256": "97790c2fa474679ac7733d8410b487478606478705dd79820122ca42014c7e54",
+      "bytes": 2816136
+    },
+    {
+      "path": "originals/drive/dungeon-art/world-tree--normal-01.png",
+      "sha256": "e56dbc24542813f8ab57b58b16474a03746fbb268e0913796f572289169c0d63",
+      "bytes": 3159357
+    },
+    {
+      "path": "originals/drive/dungeon-art/campsite--normal-02.png",
+      "sha256": "8dea50bea1bf6d5d4c9a4b1e6ec7e5a8f2ed411c0132e0a2ff5626835e55c9ac",
+      "bytes": 3011943
+    },
+    {
+      "path": "originals/drive/dungeon-art/wild-magic-zone--normal-01.png",
+      "sha256": "257ed6c5640ea6539f4ed3fa14279d029f5770c261c2a61432b08f613d1b8ed6",
+      "bytes": 3292704
+    },
+    {
+      "path": "originals/drive/dungeon-art/time-fracture--normal-01.png",
+      "sha256": "11dd3b71d75be7a21423d4916138990dcaa950d8f1bfd6d6d7fa4c756b5125f7",
+      "bytes": 3490021
+    },
+    {
+      "path": "originals/drive/dungeon-art/tannery--normal-01.png",
+      "sha256": "03c8af91f671fa32b8be657903fb48e36868dee906a629eab45c0dc5d19fb444",
+      "bytes": 3266848
+    },
+    {
+      "path": "originals/drive/dungeon-art/sulfur-springs--normal-01.png",
+      "sha256": "5a782845e38da0f713c8a40c5687b9dc52a24cc5f91815e35fa4895e6bc7fc47",
+      "bytes": 2976515
+    },
+    {
+      "path": "originals/drive/dungeon-art/tailor--normal-01.png",
+      "sha256": "eae4ed8f744d94609f9ef115f0583df89f9073f215f4950e0b0be7733800e442",
+      "bytes": 2844320
+    },
+    {
+      "path": "originals/drive/dungeon-art/subterranean-farm--normal-01.png",
+      "sha256": "30955f5eb27453b4e01689baa2e551a7b700cdd029d51f93e32758f92a6d0716",
+      "bytes": 2806800
+    }
+  ]
+}
