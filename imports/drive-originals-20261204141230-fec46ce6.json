@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/inn-common-room--yolo-02.png",
+      "sha256": "29e652286b57eed403d401d7c217f27de448c58a026d8acf459bceada1283a1c",
+      "bytes": 2418636
+    },
+    {
+      "path": "originals/drive/dungeon-art/inn-common-room--yolo-03.png",
+      "sha256": "7380fe23eb55d0675e19c93db6c7b114270fcdde4faea58f704268437c379f1a",
+      "bytes": 2574340
+    },
+    {
+      "path": "originals/drive/dungeon-art/harbor--yolo-03.png",
+      "sha256": "c2092655ca93d3e221f266f81ef189999f8f8035cca0b6876b7077116e81ea07",
+      "bytes": 2854567
+    },
+    {
+      "path": "originals/drive/dungeon-art/inn-common-room--yolo-01.png",
+      "sha256": "c9aba202fa6533f871deb5518122310e0deb70208aa139719900ddde7b3930fb",
+      "bytes": 2630560
+    },
+    {
+      "path": "originals/drive/dungeon-art/general-store--yolo-01.png",
+      "sha256": "39aac75475c3be48151cebc43210b7039a7ac565b9600204f61997ddd96472d1",
+      "bytes": 2399807
+    },
+    {
+      "path": "originals/drive/dungeon-art/harbor--yolo-02.png",
+      "sha256": "a6c67b6f252b2abab1fe2580c78bd01f10a35d5e946a494f15f0e297c4e6f801",
+      "bytes": 3220704
+    },
+    {
+      "path": "originals/drive/dungeon-art/general-store--yolo-03.png",
+      "sha256": "b7c066d32646c942a994a8209f14ca895d183fefe715d15591455f7abf41e577",
+      "bytes": 2408687
+    },
+    {
+      "path": "originals/drive/dungeon-art/general-store--yolo-02.png",
+      "sha256": "d00572b8cd2fe553350e3c078fd1172acf0d90eea0a891e996df53f34061cfb1",
+      "bytes": 2775226
+    },
+    {
+      "path": "originals/drive/dungeon-art/forest-clearing--yolo-01.png",
+      "sha256": "35fd447a48b55d3eebc2af303eb5c362a3e0055043f05c61341a65c98e5c8e13",
+      "bytes": 2933077
+    },
+    {
+      "path": "originals/drive/dungeon-art/forest-clearing--yolo-02.png",
+      "sha256": "8f3c025328f5cc5e4d945eedcb8bc3119e314bc957cae5cdb2891b36b484b729",
+      "bytes": 3193666
+    },
+    {
+      "path": "originals/drive/dungeon-art/forest-clearing--yolo-03.png",
+      "sha256": "6b3e1b552a32fadf60022c802f91938ff8cc60a3db65bab2ff175c424128d805",
+      "bytes": 3379625
+    },
+    {
+      "path": "originals/drive/dungeon-art/farming-village--yolo-01.png",
+      "sha256": "abdbd025ae82c807fd8c18c5dafbe7ae82309b2dbce5ff7ffe98d805d7db22b4",
+      "bytes": 3086143
+    }
+  ]
+}
