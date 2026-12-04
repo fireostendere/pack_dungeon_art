@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/festival-ground--normal-03.png",
+      "sha256": "53169fa0c0ff6611cfb4241c5441fa81ab1ea545c4bc059f16483a4a280fe356",
+      "bytes": 3182241
+    },
+    {
+      "path": "originals/drive/dungeon-art/farmyard--normal-03.png",
+      "sha256": "911fc8ec6fd8c32d69d64cd82a5730a677babe3c7a9f926805a4d5cf6aa6c398",
+      "bytes": 3357901
+    },
+    {
+      "path": "originals/drive/dungeon-art/farmyard--normal-02.png",
+      "sha256": "ed3efb742f9f55bf265290e02f6a062e2791bf9f717525f4478515ccb4395ff0",
+      "bytes": 3408809
+    },
+    {
+      "path": "originals/drive/dungeon-art/excavated-ruins--normal-04.png",
+      "sha256": "31b547d65e2bfb62bb160fe841579e2a83260d3a2045298b8756d4d8abb93b00",
+      "bytes": 3071164
+    },
+    {
+      "path": "originals/drive/dungeon-art/excavated-ruins--normal-02.png",
+      "sha256": "3abea1dcb235fbfe8cb25090dcd84cab8d38d32ca2fcf195bfd60cfafc37460c",
+      "bytes": 3462434
+    },
+    {
+      "path": "originals/drive/dungeon-art/excavated-ruins--normal-03.png",
+      "sha256": "fcb431b3dcad887250feada34cc34d8515d8f2e999fac7fedab56e871640cd47",
+      "bytes": 3185909
+    },
+    {
+      "path": "originals/drive/dungeon-art/druid-circle--normal-04.png",
+      "sha256": "4a872922f013940272df0045aa4fbe55b232e8aa650dbb40e8cb8c8a91aace46",
+      "bytes": 3290098
+    },
+    {
+      "path": "originals/drive/dungeon-art/druid-circle--normal-03.png",
+      "sha256": "746db40c68b6a2c687ccb27dab8fbf73b8d607af5f78d88f24769d4548cc1c59",
+      "bytes": 3466886
+    },
+    {
+      "path": "originals/drive/dungeon-art/druid-circle--normal-02.png",
+      "sha256": "48bb7bc44353d84a7e53c2058deb73f61452390052a0d205b0f8cffc1713147a",
+      "bytes": 3302791
+    },
+    {
+      "path": "originals/drive/dungeon-art/drow-city--normal-04.png",
+      "sha256": "215978ce5b8acf301512395fd4e8683dc8f24e942385a432436daba1c3e314a3",
+      "bytes": 2341833
+    },
+    {
+      "path": "originals/drive/dungeon-art/drow-city--normal-03.png",
+      "sha256": "048f019591f98fbde93c77d564e3d7088d4d3e3e266d55c2a5383ceea17ef5b7",
+      "bytes": 2598936
+    },
+    {
+      "path": "originals/drive/dungeon-art/drow-city--normal-02.png",
+      "sha256": "f669963e7d812718d0ff4c587bbc5b71ed4d65e8a9f395bc4fff19192395c798",
+      "bytes": 2471609
+    }
+  ]
+}
