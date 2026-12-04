@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/wardu-04.png",
+      "sha256": "9db025a71c5d52d6458a9d5ae723950f93f43c0e994a7572653ebabd6adba081",
+      "bytes": 2680614
+    },
+    {
+      "path": "originals/drive/dungeon-art/wardu-02.png",
+      "sha256": "577766d5e3d8969e4ce0e45613b7e0bcb8996e1a0c79c609f6cfef1d8729cc0a",
+      "bytes": 2604382
+    },
+    {
+      "path": "originals/drive/dungeon-art/wardu-01.png",
+      "sha256": "aaca55152750250e97ec7cbfc564eb6810e526e5fc1df6b257caaf80dfa8cd0c",
+      "bytes": 2681665
+    },
+    {
+      "path": "originals/drive/dungeon-art/yaojing-01.png",
+      "sha256": "4215e0571d5f50f0af77dc1094058f2aa330ba098ec4f2ef3553f5898c11ab26",
+      "bytes": 3031920
+    },
+    {
+      "path": "originals/drive/dungeon-art/yaojing-03.png",
+      "sha256": "28bb05a19a2aa2a35af40305e7b6754aa1cd936f85e6793b427970c6d88b7c0d",
+      "bytes": 2696277
+    },
+    {
+      "path": "originals/drive/dungeon-art/yaojing-02.png",
+      "sha256": "fb64893729b85f17fd2f01cedfa1a3399871c8009f3d912fc4400cb5a19fcb98",
+      "bytes": 2649182
+    },
+    {
+      "path": "originals/drive/dungeon-art/yaojing-04.png",
+      "sha256": "3d3b7fe696dca8eb6c16d2860a6f53913896cd3a53894848993597233fc14546",
+      "bytes": 2610816
+    },
+    {
+      "path": "originals/drive/dungeon-art/wood-ward-04.png",
+      "sha256": "d2aed7a8a7789cccbfb2624248c2e6d738c4ffe13e106ea002153d03523a3ffa",
+      "bytes": 2931550
+    },
+    {
+      "path": "originals/drive/dungeon-art/wood-ward-03.png",
+      "sha256": "9c8bf381c97600fc45b493d76fce1c96ccb712aafcab9fdbf4321a9225d2ea60",
+      "bytes": 3008709
+    },
+    {
+      "path": "originals/drive/dungeon-art/wood-ward-02.png",
+      "sha256": "8ae1c1555438080a5e6d2c79b0cb74b156ece4864342948c9d41437ed3b9e3bc",
+      "bytes": 2750170
+    },
+    {
+      "path": "originals/drive/dungeon-art/wintergrim-04.png",
+      "sha256": "e57a86363bb5ae9992a13d2c235115b883281c9fa7f6596ac4c82c2bd92bc024",
+      "bytes": 2755328
+    },
+    {
+      "path": "originals/drive/dungeon-art/wintergrim-03.png",
+      "sha256": "0337a1826b8ab42fcdb137824d99f07c5959484daa51a3c236083b5778a25ff3",
+      "bytes": 2983567
+    }
+  ]
+}
