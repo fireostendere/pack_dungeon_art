@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/natural-cavern--normal-04.png",
+      "sha256": "1b466ffc55c01db1166c9ff7a114152ee1b428f8284d11756b678510f15bd288",
+      "bytes": 2824409
+    },
+    {
+      "path": "originals/drive/dungeon-art/natural-cavern--normal-03.png",
+      "sha256": "304107cf8a255933bbdff52ad6b31ebeb94c414b61d418fd80d609d2c2449f84",
+      "bytes": 2965955
+    },
+    {
+      "path": "originals/drive/dungeon-art/natural-cavern--normal-02.png",
+      "sha256": "0c0855fb1b40695bf81f7990586f6b3bbc376308fcda637c799ef5eeef7e5bcd",
+      "bytes": 3201091
+    },
+    {
+      "path": "originals/drive/dungeon-art/mountain-pass--normal-05.png",
+      "sha256": "f25fed3b2437147eda06e836f75eb070a66cc505f30eebf7f189b80dc7d14c99",
+      "bytes": 3441913
+    },
+    {
+      "path": "originals/drive/dungeon-art/mountain-pass--normal-04.png",
+      "sha256": "67712834729056f84048b858984e0630f2278eea2d9e4c06a40791382e866e35",
+      "bytes": 3184561
+    },
+    {
+      "path": "originals/drive/dungeon-art/mountain-pass--normal-06.png",
+      "sha256": "2ff838377da54bef0d9c3ead2eae4f7d496c206b3ed76aa29dda1fbd0a4d38ef",
+      "bytes": 3214423
+    },
+    {
+      "path": "originals/drive/dungeon-art/mountain-pass--normal-03.png",
+      "sha256": "219c3b19bb3c19e3c3e95cb84d33c541865f626e443a36e7f2453cc55ef68e2e",
+      "bytes": 3290208
+    },
+    {
+      "path": "originals/drive/dungeon-art/mountain-pass--normal-02.png",
+      "sha256": "107b6288afe92fbc2c786bd0e38eda6509ad3d0d41c8c49dbbe9129cdb6592ae",
+      "bytes": 3552267
+    },
+    {
+      "path": "originals/drive/dungeon-art/inn-common-room--normal-06.png",
+      "sha256": "212c83ed6ae892c433ab3f1642ed23ec621e27240b1de557f5b4be9fcbca2e96",
+      "bytes": 2764376
+    },
+    {
+      "path": "originals/drive/dungeon-art/inn-common-room--normal-05.png",
+      "sha256": "4ff64f094d0740a72ad703c06d5fb63dffc6b5cd35950830be3d91d8fbcbf77c",
+      "bytes": 2615942
+    },
+    {
+      "path": "originals/drive/dungeon-art/inn-common-room--normal-02.png",
+      "sha256": "3bc5c0c91b75aafac0523a03d20f999785a5b88eb8686f60974e6358a4661f42",
+      "bytes": 2710953
+    },
+    {
+      "path": "originals/drive/dungeon-art/inn-common-room--normal-04.png",
+      "sha256": "c15a55deb74438a34bf6cfa6cc43c8ed8e0a9cc73823b33ceb2ec8eb4df6c661",
+      "bytes": 2529325
+    }
+  ]
+}
