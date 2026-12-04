@@ -1,0 +1,79 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-ice-mephit-02.png",
+      "sha256": "fa928b60c372a68d762832bc53ca2c9204675af56da28b1a760ac635593709f8",
+      "bytes": 2879331
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ice-devil-03.png",
+      "sha256": "2ad67d288b406ba9735e0662a1e59a1352fc1161aeaeaad60a8fe3f6b06fc5de",
+      "bytes": 2483994
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ice-devil-04.png",
+      "sha256": "e5cd5bcb25b6b239e0ab4e1abf84e821d58800c1539d4be55aaad60474456d89",
+      "bytes": 2780159
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ice-devil-02.png",
+      "sha256": "8e6233cec66f004601dbaf57494885d1d4f9e43642b8f0049091d3b0f12c14f8",
+      "bytes": 2953882
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ice-devil-01.png",
+      "sha256": "b8fae23fa29c5358602687a9f71b93c638eeab55a91e9753114d6eba68e50644",
+      "bytes": 2621507
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-iaaffrat-04.png",
+      "sha256": "1d62d12f978f3f3fa611a82ddce7b96c6c7497947b0273d4db1ebacf6ed44246",
+      "bytes": 2637206
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-iaaffrat-03.png",
+      "sha256": "15817233b511fc46283844199ae91019ed2cdabeda20e1c707cc57efe33297ba",
+      "bytes": 2762992
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-iaaffrat-01-correction1.png",
+      "sha256": "78c919caa598d1035c12b8a134846b98db471fb4e69b54c3f386d540e2749838",
+      "bytes": 2371665
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-iaaffrat-02.png",
+      "sha256": "52ba11a4d54893f26fa8b6df5e9fd55a13640211f33a1df1d08ab97fea20738c",
+      "bytes": 3016012
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-husk_demon_bf-03.png",
+      "sha256": "c7fa7f5b40383c128210e8ad45d6549d9fb1e9a41faa29b908dbfe23e0d2ea61",
+      "bytes": 2536277
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-husk_demon_bf-04.png",
+      "sha256": "7a0437416d4f12b9f13b734aca2723330593487735d37c5652f62f359fe4eb69",
+      "bytes": 2772580
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-husk_demon_bf-02.png",
+      "sha256": "5dd690466d9189bf741fb908bfd18bafcff2c80c184a1861739fbcf36bd78e9e",
+      "bytes": 2850801
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-husk_demon_bf-01.png",
+      "sha256": "563a467528fd65518e600c646d3b97cbe7ff9b621e86a512d3b851e7fe262946",
+      "bytes": 2874296
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-huli-jing-04-correction1.png",
+      "sha256": "9809be3e47731b423f9043937a76272ab996c388e6fc7657e53ac849e05780f0",
+      "bytes": 2541597
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-huli-jing-03-correction1.png",
+      "sha256": "e7a71c191ea512bd2f873a64b57f817255df75053e4e1546f4e53d0bf951e417",
+      "bytes": 2722833
+    }
+  ]
+}
