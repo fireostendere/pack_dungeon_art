@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/village-square--normal-05.png",
+      "sha256": "49c5a18d17ac62354be9a6be9e73f93fe27dd2157e80543d7fbc717c69896803",
+      "bytes": 2977396
+    },
+    {
+      "path": "originals/drive/dungeon-art/abandoned-campsite--normal-02.png",
+      "sha256": "1b5765d95311b1c58cfbba428f08778555557ec4f3c393b470927e3d0eb2d268",
+      "bytes": 3262414
+    },
+    {
+      "path": "originals/drive/dungeon-art/village-square--normal-04.png",
+      "sha256": "c655e278f9ce591b872136ec0908d67ff70f205dc9200165fecc66567e7ecae1",
+      "bytes": 2794474
+    },
+    {
+      "path": "originals/drive/dungeon-art/abandoned-campsite--normal-04.png",
+      "sha256": "9661283ef3cb96a37b895be998538805692b9f76a841d7d8bd9b160885dc4794",
+      "bytes": 2982664
+    },
+    {
+      "path": "originals/drive/dungeon-art/abandoned-campsite--normal-03.png",
+      "sha256": "a106bf9d0a0e7fff2a7487e5e4e73673c57d8b7e19c2a020f2f569ad28585c1a",
+      "bytes": 3129342
+    },
+    {
+      "path": "originals/drive/dungeon-art/ancient-forest--normal-02.png",
+      "sha256": "c33754f3b7af3a971ff133b3d0d4bacdd0bb89dff654d519960ad3aca8a274c6",
+      "bytes": 3719266
+    },
+    {
+      "path": "originals/drive/dungeon-art/village-square--normal-06.png",
+      "sha256": "99b167bdf086702637e677b2e3f5dd165e764d43397ea109066196eab057c436",
+      "bytes": 2989768
+    },
+    {
+      "path": "originals/drive/dungeon-art/village-square--normal-03.png",
+      "sha256": "c9d8a1df7b7d8c7b79d3da5328ca8e5ccf19052a23a45091ee9e36868ffceedf",
+      "bytes": 3362634
+    },
+    {
+      "path": "originals/drive/dungeon-art/underground-bridge--normal-04.png",
+      "sha256": "4d3a19417e0b093ac1caf5cdd75ed3f4b5c18a020ef211a4d5cbe28280cd4fd7",
+      "bytes": 2258831
+    },
+    {
+      "path": "originals/drive/dungeon-art/underground-bridge--normal-06.png",
+      "sha256": "6627f08dd8ba7c0be6159150b57ec54e237ed6790064812e75c3c5c18b006133",
+      "bytes": 2447945
+    },
+    {
+      "path": "originals/drive/dungeon-art/underground-bridge--normal-03.png",
+      "sha256": "0d3e70e1f212db81983bf4e2b7998392b29fbc2860cff68af059e15388ee5439",
+      "bytes": 2464712
+    },
+    {
+      "path": "originals/drive/dungeon-art/village-square--normal-02.png",
+      "sha256": "bc869a7bcbb597a98cd142c0803078e3fa5850454d98ccb67374c6f7514cc9dd",
+      "bytes": 2959064
+    }
+  ]
+}
