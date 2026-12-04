@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/yolo-02(20261020-072623).png",
+      "sha256": "b310de1115ce7164a2848ca3203983891f01cb55513552f1bcc6342ae778b418",
+      "bytes": 2811052
+    },
+    {
+      "path": "originals/drive/dungeon-art/yolo-01(20261020-072356).png",
+      "sha256": "d77f794161c6ce280f369a92108531f09b240fb879f06040549c6e2c048c9243",
+      "bytes": 2942352
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-076-ice-cave-yolo-01.png",
+      "sha256": "0265f8ccf7366159ca615300a749a0362b737a45ad4e60227e760bdd440043d6",
+      "bytes": 3088020
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-077-wild-magic-zone-yolo-01.png",
+      "sha256": "a6659604645013e519e7089222561764f0a5641f81916abfdd4ce92b692b0ba8",
+      "bytes": 3370639
+    },
+    {
+      "path": "originals/drive/dungeon-art/yolo-01(20261020-073003).png",
+      "sha256": "ca9912723285894bfebd14333816ea8bc3219f441fa85e38e12fd06488309c5f",
+      "bytes": 3542812
+    },
+    {
+      "path": "originals/drive/dungeon-art/yolo-02(20261020-073200).png",
+      "sha256": "e54ed7778e4f2cf62c044bb6ee292651c4f5bf4413fdb3780a47ccb29d7aec88",
+      "bytes": 3608696
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-075-circus-ground-yolo-01-correction.png",
+      "sha256": "536a758d2dab3d53a3b928af851c4f14e9385e10b03221dcb3a1c151b3a1ccdc",
+      "bytes": 2936580
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-040-underdark-fungal-forest-yolo-01.png",
+      "sha256": "a177b6dcb00ba0c9fc917e4ca698cf51564acaa9f69b9e81e777901735a9507f",
+      "bytes": 2827064
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-041-underdark-fungal-forest-yolo-02.png",
+      "sha256": "932bda2256998b367030faa0f309f79aaf577339709c49f28f72c1d51b0a1e72",
+      "bytes": 2860623
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-042-underground-lake-yolo-01.png",
+      "sha256": "1ebd14d481dbe57bdbabe8fe867563e3726543c139c7a7f7f9d42c5936125896",
+      "bytes": 2833018
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-044-warehouse-district-yolo-01.png",
+      "sha256": "17d485880d70a35157d987ed98674a00dd8a8fe6a32147d85983014ff7f3ac9e",
+      "bytes": 2811399
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-074-wayside-shrine-yolo-01.png",
+      "sha256": "fc272506682dd053fa3efad136b41cfdfa6e6c955d255f2c434dd05eca8dd3b2",
+      "bytes": 3107683
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-043-underground-lake-yolo-02.png",
+      "sha256": "9d8c05ad17a12902f3e21830d5c0b32c87650e90987dd78afb6973be7c766909",
+      "bytes": 2854116
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-034-throne-room-yolo-01-correction.png",
+      "sha256": "3badb49c065b0b070100c0aa964117f83b596ad5821dffe7aa13377ff1c1fbff",
+      "bytes": 2337686
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-037-trap-corridor-yolo-02-correction.png",
+      "sha256": "45adc764312e94e020f4a5be37272be1bd2222188427d4d89e5e8e404afcb6bb",
+      "bytes": 2411668
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-038-treasure-vault-yolo-01.png",
+      "sha256": "700cbfcf75daccc36281dc4ddc9ba3a8f9f63aa0c93a17bbe33becf531528829",
+      "bytes": 2798933
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-036-trap-corridor-yolo-01.png",
+      "sha256": "b4a0b46aa676f7239f4144146f40ff34e110908bfe701ca1a1e861cf6b8cc48c",
+      "bytes": 2593686
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-035-throne-room-yolo-02.png",
+      "sha256": "30602ca6d3dfc3f765e10cf165ccfc1764a2b18cb83e25fc8c873ad12f4ac426",
+      "bytes": 2543060
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-033-thieves-guild-yolo-02.png",
+      "sha256": "3f69a647b95d0679a95ff84e47066f5c16e1041e679f0281f3705751017acccd",
+      "bytes": 2433182
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-032-thieves-guild-yolo-01.png",
+      "sha256": "e3a2b25b0965ecbf67ace13bd044c13432cdf19123071b8683803945aa9403c9",
+      "bytes": 2199874
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-030-temple-exterior-yolo-01.png",
+      "sha256": "deb6804c1e6ddfd22920306b90f1b409da9b978b06b06d72ff6d0400e0ecd851",
+      "bytes": 2995127
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-031-temple-exterior-yolo-02.png",
+      "sha256": "3b61c2c6116c5c68d78c6c9920cee230e1a879d762816383545827fe33625298",
+      "bytes": 3087497
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-028-swamp-yolo-01-correction.png",
+      "sha256": "ce58adcfabfd8bfc3080c1abca93a6ea9d137dcb63b1501b2bea8eaddc425329",
+      "bytes": 2681991
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-027-stream-yolo-02.png",
+      "sha256": "b74fa086bc405cd66a775a33feeaf4452de6b673510593899196fcd6569594d6",
+      "bytes": 3402309
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-029-swamp-yolo-02.png",
+      "sha256": "622a15128520972788a956db9483252df993f7ea267f657a285c6ad035bcfa35",
+      "bytes": 3358687
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-026-stream-yolo-01-correction.png",
+      "sha256": "1c6e7c7b2d2db012fd952c6de5cf904132526045a68068726068fb914e86de77",
+      "bytes": 3295677
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-023-stable-yolo-02-correction.png",
+      "sha256": "039d1f0a672c8314e91463e357ababfd6b3d9e319b70eee73a1c6412bb17af44",
+      "bytes": 2630655
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-024-standing-stones-yolo-01-correction.png",
+      "sha256": "b39a414438b80be7da7ceb824646f0dc143d1dbcb48cb7dcd7323664d11e9665",
+      "bytes": 2665297
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-020-spider-cave-yolo-01.png",
+      "sha256": "2c4da7b02af3348dcb1e52276055703c289d5298a107752e0d5564bd7732fc06",
+      "bytes": 3061382
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-025-standing-stones-yolo-02.png",
+      "sha256": "3e2fa9a2a43d9a2e856901203065b3d331189f51af1c4fc31723f63f03178be1",
+      "bytes": 2965826
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-022-stable-yolo-01.png",
+      "sha256": "96892ad9780c88d1500684b312249713bf96dd47067a669087d52f53c4662889",
+      "bytes": 3030529
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-019-snowy-forest-yolo-02.png",
+      "sha256": "bf2b6f317ba9f869bb6a2c682fd4fde8fc09abf1391212c4ac2ecd39f29dd14c",
+      "bytes": 3425600
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-021-spider-cave-yolo-02.png",
+      "sha256": "460e22f2b406e83f0e5d8abee841515b5b37596851ddb913c21704f64af0f665",
+      "bytes": 3075654
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-016-slum-district-yolo-01-correction.png",
+      "sha256": "9490d31ee1b3f3446ca5945fdbdcb36bf0518cac774ad817ddee36b7baa6916c",
+      "bytes": 2656606
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-015-ship-deck-yolo-02.png",
+      "sha256": "66aa1489374250c267ccd7a06f70e5b1445a7690657ff9cea448cc5a7d029cf3",
+      "bytes": 2882138
+    }
+  ]
+}
