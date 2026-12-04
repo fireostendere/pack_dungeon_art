@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/myconid-grove--normal-01.png",
+      "sha256": "0423f05a7b8ad2e309298563e89fa817e3960e7fcf1ace5bf0192691f1bdc582",
+      "bytes": 2981506
+    },
+    {
+      "path": "originals/drive/dungeon-art/jeweler--normal-01.png",
+      "sha256": "d53de45014df87d24186f1e5efa42d5d145715b0bcdef75a26e00412d7c9a74d",
+      "bytes": 2767390
+    },
+    {
+      "path": "originals/drive/dungeon-art/jungle-temple--normal-01.png",
+      "sha256": "d19ef8a4ef6d5705c1fea88181cfa127df116f3c1eb99b1819fbfe26521b82e4",
+      "bytes": 3336184
+    },
+    {
+      "path": "originals/drive/dungeon-art/kitchen--normal-01.png",
+      "sha256": "81ea418e09a26d748eb9de1abc241d3a48fb9d5583ac207d8a267ae84d6f9d63",
+      "bytes": 2723745
+    },
+    {
+      "path": "originals/drive/dungeon-art/lighthouse--normal-01.png",
+      "sha256": "e9cfda27b9fb97e3cf673428aa858699c2a9fd7e1eee4ce607e968b875e795c7",
+      "bytes": 2865312
+    },
+    {
+      "path": "originals/drive/dungeon-art/jungle-canopy--normal-01.png",
+      "sha256": "084783186da67349e9752f117c41ff01d3497868463850c24c73640a63ae3daa",
+      "bytes": 3369879
+    },
+    {
+      "path": "originals/drive/dungeon-art/infirmary--normal-01.png",
+      "sha256": "120f27b2d980d64be86f42813f6f6b34d9e6d184b2da4f7fafe1add844248305",
+      "bytes": 2639072
+    },
+    {
+      "path": "originals/drive/dungeon-art/living-tree-dwelling--normal-01.png",
+      "sha256": "b994a11b6cbaf10f61e54f6cf0bb6359cbdefd6a6551b6d7d2d37e549c21e516",
+      "bytes": 3080056
+    },
+    {
+      "path": "originals/drive/dungeon-art/slum-district--normal-01.png",
+      "sha256": "0c81b713871903c3025f9aec9e815f0fba565ce95942f48c8c0e8664e408a1e0",
+      "bytes": 3346933
+    },
+    {
+      "path": "originals/drive/dungeon-art/ice-cave--normal-01.png",
+      "sha256": "1ce48bdc8e730f616aae0c8442ef4ada9038f4b3daa6d40a561aecf4f5652d3d",
+      "bytes": 2959584
+    },
+    {
+      "path": "originals/drive/dungeon-art/halfling-village--normal-01.png",
+      "sha256": "8a21a7d6ab13487ceec44daa1944c328ce952e38961bfe4c34ea3a0413d0aef1",
+      "bytes": 3400332
+    },
+    {
+      "path": "originals/drive/dungeon-art/ship-deck--normal-01.png",
+      "sha256": "6a22d529e09bba70e12f6f746ca2b3ef979e547ea07c3a583c59519a17463ac4",
+      "bytes": 2918046
+    }
+  ]
+}
