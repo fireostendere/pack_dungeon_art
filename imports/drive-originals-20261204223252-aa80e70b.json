@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/ophinix-03.png",
+      "sha256": "7079813bf21ca715bb653128d1ba8e422972215aaf44edca43a5f2ea6563e430",
+      "bytes": 2552018
+    },
+    {
+      "path": "originals/drive/dungeon-art/ophinix-02.png",
+      "sha256": "5a55782f20f07550ad2bacd4ffc7f7359747af932e68a9ce359a00340994ef73",
+      "bytes": 3079775
+    },
+    {
+      "path": "originals/drive/dungeon-art/viiret-03.png",
+      "sha256": "9e832fa32621550f91f57eef0a7a73eebc1c50cc59f494a2a856b91b279995cc",
+      "bytes": 2714287
+    },
+    {
+      "path": "originals/drive/dungeon-art/ophinix-01.png",
+      "sha256": "fc923c66341cbe0221bd2ad004ef81955e7754312e13736b16f4cf9000d0fe7f",
+      "bytes": 2743171
+    },
+    {
+      "path": "originals/drive/dungeon-art/viiret-04.png",
+      "sha256": "3bea76bae8ecefddee11ad7b24a18992b91494e6280f917dd878f21555420e5d",
+      "bytes": 3039407
+    },
+    {
+      "path": "originals/drive/dungeon-art/viiret-02.png",
+      "sha256": "2a9409567072735bb8151aedb99562ae0667bd9465b517796c85339cfdf1ccea",
+      "bytes": 2373490
+    },
+    {
+      "path": "originals/drive/dungeon-art/viiret-01.png",
+      "sha256": "ec680dd57f9c33f4bb5d7d49a8315335d32f898f127db3bc00fcc0e7610fdcf6",
+      "bytes": 2790484
+    },
+    {
+      "path": "originals/drive/dungeon-art/vallowex-04.png",
+      "sha256": "ba4677a08cb2b272335a9782ca0bfb0791e4a3b8404dc0d64cf90442f938e20a",
+      "bytes": 3025841
+    },
+    {
+      "path": "originals/drive/dungeon-art/vallowex-02.png",
+      "sha256": "f83024973ad008484dc5441c378984299d96135492a1730537568882803ef9fa",
+      "bytes": 2847430
+    },
+    {
+      "path": "originals/drive/dungeon-art/vallowex-01.png",
+      "sha256": "a436736c7edea9fe565760dc96ac3b942d36c0808dc4eb7ac4233c6118f73f44",
+      "bytes": 2811342
+    },
+    {
+      "path": "originals/drive/dungeon-art/vallowex-03.png",
+      "sha256": "ef7a8865781d0b827b095a6e691d642a5a566e64726f6d76784da2e92cddcc62",
+      "bytes": 2930494
+    },
+    {
+      "path": "originals/drive/dungeon-art/vexxeh-03.png",
+      "sha256": "2266262213d0ef6b3749dbece9a853e0cb372cbe24cdf9c14fc74afbdefcaea3",
+      "bytes": 2747404
+    }
+  ]
+}
