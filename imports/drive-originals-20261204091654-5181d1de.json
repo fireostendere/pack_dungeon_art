@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-karakura-04.png",
+      "sha256": "64df05d3766f89a712a4fe396809f9a79e94bbe1a3aa3973efb44805f056ceef",
+      "bytes": 2458652
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-karakura-03.png",
+      "sha256": "09f5b232eb3915e3e048148ce8f743b93578b8ecf9e05f1882f5ce248e68a82f",
+      "bytes": 2320606
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-karakura-02.png",
+      "sha256": "f742c48c75600263a6292a85a982c416944426a0e4ce798ea1fa12aa77c5bc5b",
+      "bytes": 2154561
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-karakura-01.png",
+      "sha256": "8c19745a17ea636fc195458f11971e5e4f79ae9233f603882706e68a4deb7b4a",
+      "bytes": 2567185
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-juniper-sheriff-04.png",
+      "sha256": "b7a5ca7e4132a536abfbaf71db2f6a1ff54a7aef910170fe84412e339778b6e2",
+      "bytes": 2708107
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-juniper-sheriff-03.png",
+      "sha256": "299b6ca11ef5878f4e6562fa9815e1dcec66e0648da3d2b0b2e6bb12f0c928ae",
+      "bytes": 2778966
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-juniper-sheriff-02-correction1.png",
+      "sha256": "45c1baf3c19fb54c90805d5c7a7d3b5aaa411dd8210f1eaf9103e627b8e9f5ba",
+      "bytes": 2490479
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-juniper-sheriff-01.png",
+      "sha256": "1a9841fcef5a2fa5b325ff9827dd2dbab93c545bd43a1f83ee4e31bd785968d1",
+      "bytes": 3209904
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-invisible-stalker-04.png",
+      "sha256": "6651dbd9475b20982375f9b0e8fe02c9da374239ec087557a3bcfb2701d9da92",
+      "bytes": 2844975
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-invisible-stalker-03.png",
+      "sha256": "79b5596219029014dfe1c06c0bc98325e6e55e3fc9bc969b751f573c041114dc",
+      "bytes": 2906891
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-invisible-stalker-02.png",
+      "sha256": "37c5af6c3d08d611f309a909621fe9495468df23ec69454d8b162f31a5d63c89",
+      "bytes": 2108086
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-invisible-stalker-01.png",
+      "sha256": "f91a9cb68381d9be06ecd8914b9dc96e24189be64e92d4489999b19994a88a39",
+      "bytes": 2785890
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-intellect-devourer-a5e-03.png",
+      "sha256": "61cde2a0d15435a98e73cfe7793cfce5cac5b78e47695344291e4c824fbb8113",
+      "bytes": 2219635
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-intellect-devourer-a5e-04.png",
+      "sha256": "cab5deba57c10e44a6135261a1c4027defa529d55e0ded9602c4419637a7292b",
+      "bytes": 2452995
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-intellect-devourer-a5e-02.png",
+      "sha256": "e9c9ab915e091b8718c039ff3d953ed6e6565258c91fc58c4c2061dbf74cea9f",
+      "bytes": 2514489
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-intellect-devourer-a5e-01.png",
+      "sha256": "eadb9c0d0b7f1ad914a09282fc2c30b8bd858fada912008a61c056bd728d3a13",
+      "bytes": 2278937
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-incandescent-one-04.png",
+      "sha256": "fe345ff9add309a7443f5ccba52e552c5c255a18e67872b5d21961ea6215f7ea",
+      "bytes": 2738993
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-incandescent-one-03.png",
+      "sha256": "8e380c7efa564fa0425959274adac2d7896d57b7ff2863dc9d500a8bf158e371",
+      "bytes": 3014031
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-incandescent-one-01.png",
+      "sha256": "38b898123c28f91377464d192fec62e06460cb57f4c9491f18d87ee35750a0a0",
+      "bytes": 2798726
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-incandescent-one-02.png",
+      "sha256": "8019fe7365745dae1e2bea532564d271660ba84305b7b1632a73b248868b47c1",
+      "bytes": 2890169
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-imp-03.png",
+      "sha256": "cc320b044e265f33e97d9171c17d458d4ca944df72f8a5d6d13fa5921ad242ec",
+      "bytes": 2339530
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-imp-04.png",
+      "sha256": "4dc9f7bfe2fdf00ddbdf1716420d7120b8e3b2c1adf737a8179cf646c0eb3a4a",
+      "bytes": 2385811
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-imp-01.png",
+      "sha256": "4e509c90402174f8cf6bcf66c49ba548c7d91acb600686b25da2153250a490c4",
+      "bytes": 2683501
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-imp-02.png",
+      "sha256": "c1b55fb229432b382ce0c0c5290cd0bed1b1d36c30a420d68b0c33bf9b67021f",
+      "bytes": 2369213
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-imp-familiar-a5e-03.png",
+      "sha256": "5eefeea5f28aa7ba94b012062bf5ed12844fb7d1e460646fccea307b3d2879b5",
+      "bytes": 2270702
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-imp-familiar-a5e-04.png",
+      "sha256": "3a29e3fadc5e0a17d0c06868b2863b065b6e48d93f2c8c0aaa6f8d0c592f56aa",
+      "bytes": 1997170
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-imp-familiar-a5e-02.png",
+      "sha256": "d8b92b9dbd7fe74aafcb7070bdfe7ba33f5629d5b311da546a89e9f00e6656b8",
+      "bytes": 2324458
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-imp-familiar-a5e-01.png",
+      "sha256": "613084066455bda9f6444b7f709cfcba281ee08ddcc714398fed20c7587aea9c",
+      "bytes": 2104636
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-idolic-deity-03.png",
+      "sha256": "e32eaaab77f320abe871cf5fd1fbe25b93987121ab7ca5c71023e6fbf0b8a685",
+      "bytes": 2155160
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-idolic-deity-04.png",
+      "sha256": "0b0c8098d1745d3142c2a8c4e5f9fa8be72583e7fdb6dcceb69e785df83f87ff",
+      "bytes": 2274751
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-idolic-deity-02.png",
+      "sha256": "3d0cb0a20edf23dbc837b1d586de3a1a3399dbf30ac7f155136946ddfb810f3b",
+      "bytes": 2896734
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-idolic-deity-01.png",
+      "sha256": "c488d08a142c7eb8a0de7bdae775c1ba6a2258328366fb82eca388545041ea78",
+      "bytes": 2272264
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ice-mephit-04-correction1.png",
+      "sha256": "16abfdad38481ac9570887b38a3d654b6cd5aff01041474fee62bfdde477fee2",
+      "bytes": 2413472
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ice-mephit-03.png",
+      "sha256": "7bf13438acb7fb9bba0046506f23c0cb236dd3aa2e759e0117c0dee81624d11e",
+      "bytes": 2573937
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ice-mephit-01.png",
+      "sha256": "720bb35591a95f19fa31064329f552efd350a8af322a314b4247c1ae7cc2a132",
+      "bytes": 2927860
+    }
+  ]
+}
