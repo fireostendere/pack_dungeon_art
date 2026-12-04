@@ -1,0 +1,79 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-ratfolk-rogue-03.png",
+      "sha256": "27283fe617b9f9df02d8b6bce13b0b0b44c180253187c5e1dc545ff0fb0fa478",
+      "bytes": 2505348
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-razorleaf-01-correction.png",
+      "sha256": "c36f88ba5f8c8fde6795edeabd5bffe6eeebf5bbaa6f2be6704586af85059fcc",
+      "bytes": 2694835
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ratfolk-rogue-02.png",
+      "sha256": "f98217eff5928e674c1a978855962ae89560bcb02e06f1fdefe8df283e673163",
+      "bytes": 2666958
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-raptor-a5e-01.png",
+      "sha256": "b48d95b25d05ae7c5d7c999a8cbc500cf4abc4215533a0010a957cd67fafb3ac",
+      "bytes": 2882391
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rakshasa-02.png",
+      "sha256": "e18c0925b1ff455b627124eab0f86e32d93274c522f9344581409869b2fc2f99",
+      "bytes": 2721973
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ravenfolk-warrior-04.png",
+      "sha256": "df3addcf5d23971c211996249320ed910a7dd61fdf0a8e410071ba1087c593b7",
+      "bytes": 2481090
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ramag-portal-master-04-correction.png",
+      "sha256": "6687bcea59e3b7d8f18f41fead9971ac05cccd5ed065da5dda0eddc31dfe07c3",
+      "bytes": 2431622
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ratfolk-rogue-01.png",
+      "sha256": "f20c4a6a9203e8b4d8cdf46682697c236793d3039cda547ecab4f2e9457fe396",
+      "bytes": 2276910
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rakshasa-01-correction.png",
+      "sha256": "0c0e62b520e8dbc462f0f7e7dabbe2831791833ef286a229bbd882a94057316f",
+      "bytes": 2095392
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rageipede-03-correction.png",
+      "sha256": "e8db7b7582042e966243a13220314a40c14984f435e11ef93bebbb0fb9b3696d",
+      "bytes": 3269916
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ramag-portal-master-03.png",
+      "sha256": "272f211180c9cedb48b08c0fc77b6699c36bae8a836226242c66006d49c26dbc",
+      "bytes": 2407627
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ravenfolk-warrior-03.png",
+      "sha256": "22b5e46e1e431a5b89ea4f8429e52cea100035d36c5822b7a55abd53de5cb629",
+      "bytes": 2622017
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ratfolk-mercenary-04.png",
+      "sha256": "4cca9ccc497f4956a761cf5ac4c65dbbb93bd2aaa3087795bac196ce6ac6d72e",
+      "bytes": 2450002
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rageipede-02.png",
+      "sha256": "23f6b77d1ac06feebb8afe8ef59583dbd0a6459253a85b368b181a8e9368d205",
+      "bytes": 2562704
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ravenfolk-warrior-02.png",
+      "sha256": "525ae027be7008588b654997a8169b010c821541f3bfb418f680bd51d521b708",
+      "bytes": 2656966
+    }
+  ]
+}
