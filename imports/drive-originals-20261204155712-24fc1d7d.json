@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/mushroom-grove--normal-02.png",
+      "sha256": "1f40b52e358a8ff3cfa5e87ef56831ca6c7dc2e43cfb13d5d4e60df8a83ef3ef",
+      "bytes": 3590173
+    },
+    {
+      "path": "originals/drive/dungeon-art/mountain-trail--normal-03.png",
+      "sha256": "8cfc530d805a13cc5f78a8c140c9c272d08132aab1534983c1e44fe6f082c15f",
+      "bytes": 3291767
+    },
+    {
+      "path": "originals/drive/dungeon-art/mountain-trail--normal-04.png",
+      "sha256": "cb0089eb0c377e1ebc9e4038b3110f4a3241634a1c9d93dfeb3a67aaa3d0aeae",
+      "bytes": 3100203
+    },
+    {
+      "path": "originals/drive/dungeon-art/mountain-trail--normal-02.png",
+      "sha256": "3315e18603ee5159d5e72e04ffb3f904b521c0dc76ef5290faca8285a881761f",
+      "bytes": 3464296
+    },
+    {
+      "path": "originals/drive/dungeon-art/mine-shaft--normal-04.png",
+      "sha256": "89960d7eac5f7b8866b94b8407df31f063baa525021c7570da6a2835f9501880",
+      "bytes": 2527213
+    },
+    {
+      "path": "originals/drive/dungeon-art/mine-shaft--normal-03.png",
+      "sha256": "126b6213f49bff026e80f8e759d029512e3eaf427412e53af2cb98e097a37bb3",
+      "bytes": 2864902
+    },
+    {
+      "path": "originals/drive/dungeon-art/mine-entrance--normal-04.png",
+      "sha256": "61a9e6d37ede42fa313b39af8ee77eb746b095d7384f08b2eacf987372ebdbd4",
+      "bytes": 3057354
+    },
+    {
+      "path": "originals/drive/dungeon-art/mine-shaft--normal-02.png",
+      "sha256": "4ec7d517707ce1cf74c9733c4a8205c78419adf74034db75ee3616bc4ddd319f",
+      "bytes": 2748910
+    },
+    {
+      "path": "originals/drive/dungeon-art/mine-entrance--normal-02.png",
+      "sha256": "6aef54fbfed2cee62ef923c5d21776e11150286f1c2dd7f4d434ec11816402d0",
+      "bytes": 3239205
+    },
+    {
+      "path": "originals/drive/dungeon-art/meadow--normal-04.png",
+      "sha256": "2239f5330d2d91e830f437c4ec2624f1f4b475d02c7bc45feeab7f3e7bf971bb",
+      "bytes": 3145584
+    },
+    {
+      "path": "originals/drive/dungeon-art/meadow--normal-02.png",
+      "sha256": "200a9a6d4072a4b6f572cc7446d47edfd53844592da135288decf323fecad39b",
+      "bytes": 2919184
+    },
+    {
+      "path": "originals/drive/dungeon-art/meadow--normal-03.png",
+      "sha256": "6467e01c24b7e28e4b7c7a5ede1111d3f67857e0acb2fb93f1a93e889ee079dc",
+      "bytes": 3104326
+    }
+  ]
+}
