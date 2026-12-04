@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/swamp-naga-03.png",
+      "sha256": "2ccb4b594799df5ce6f60103bdda2d7862a6f6ceb15e8195bc44a9552d588fd2",
+      "bytes": 2581850
+    },
+    {
+      "path": "originals/drive/dungeon-art/swamp-naga-02.png",
+      "sha256": "57981ffc9fc2c761fda0bbbb61804a9f191c09538e19b8f8f80022187895a4cb",
+      "bytes": 2588483
+    },
+    {
+      "path": "originals/drive/dungeon-art/spawn-of-alquam-03.png",
+      "sha256": "d2bfaf62effa1232c1cc89406ac66591a008ba675a2eef89fc79bf0ef97cb319",
+      "bytes": 2254453
+    },
+    {
+      "path": "originals/drive/dungeon-art/spawn-of-alquam-04.png",
+      "sha256": "7b58024cf4c792bf270842a992e037baae7abdc931ad3ef601cf3c52e2421bf1",
+      "bytes": 2310500
+    },
+    {
+      "path": "originals/drive/dungeon-art/swamp-naga-01.png",
+      "sha256": "baebe2090e0f20bb4b51b92d471d6a8ad94296a228f01280cb31f3a19ac0b4c3",
+      "bytes": 2825067
+    },
+    {
+      "path": "originals/drive/dungeon-art/spawn-of-alquam-02.png",
+      "sha256": "4b0af0dd56552d6d4aed692bb46666be43972e52d72eaa3d56338321ef5635bf",
+      "bytes": 2730465
+    },
+    {
+      "path": "originals/drive/dungeon-art/spawn-of-alquam-01.png",
+      "sha256": "077383a62c43ecf795373a304a94304042df5bea60c9027da2ce5a78158960fd",
+      "bytes": 2494540
+    },
+    {
+      "path": "originals/drive/dungeon-art/somberweave-04.png",
+      "sha256": "4c4cc2485e8432f370edecb20f9c3cc60f8c410aeeb9bbd81011400678e6285a",
+      "bytes": 2603028
+    },
+    {
+      "path": "originals/drive/dungeon-art/somberweave-01.png",
+      "sha256": "e8193c24676590cfac677364c947df8a54f78ad8594d12e19bf8059d870a8a38",
+      "bytes": 2444406
+    },
+    {
+      "path": "originals/drive/dungeon-art/somberweave-02.png",
+      "sha256": "d9808d3b2ec625e205d5152bb7a5c5b557032fd7f68cda67617d1e1fedea2297",
+      "bytes": 2678616
+    },
+    {
+      "path": "originals/drive/dungeon-art/somberweave-03.png",
+      "sha256": "48adaeee4433a0ef13f57cd51ab799a1deb178c683c58a4d052c412421f9acca",
+      "bytes": 2593000
+    },
+    {
+      "path": "originals/drive/dungeon-art/ophinix-04.png",
+      "sha256": "3d4d8f457c3396f1d86a07f87c0208ba9b2f1777cc68950ae6a8423cf7af9d62",
+      "bytes": 2696182
+    }
+  ]
+}
