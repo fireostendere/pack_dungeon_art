@@ -1,0 +1,79 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/ancient-forest--yolo-02.png",
+      "sha256": "e4febf9fe8ee24a351ca7461fc1826627805ee70ccda9a85b72450803bd0dc69",
+      "bytes": 3353419
+    },
+    {
+      "path": "originals/drive/dungeon-art/abandoned-campsite--yolo-02.png",
+      "sha256": "7f0c3f73fa1a75bd37ed36ccd4a7f55b5b6755cc428a3388c01793f3f15b8911",
+      "bytes": 3250730
+    },
+    {
+      "path": "originals/drive/dungeon-art/village-square--yolo-03.png",
+      "sha256": "7e6298c0c5a97d81d05f02188420803cfbedff927c1633ab6ebe6c294b1e7617",
+      "bytes": 2950608
+    },
+    {
+      "path": "originals/drive/dungeon-art/abandoned-campsite--yolo-01.png",
+      "sha256": "cb54c0a609482f8f394d9501e0c3b5b20f21b44f16422ef6bc9dd974ea1f05c1",
+      "bytes": 3042072
+    },
+    {
+      "path": "originals/drive/dungeon-art/village-square--yolo-01.png",
+      "sha256": "46c1d7d04296278b15a6fcccd1524317a53fa4baf8190a4fa384b709b3492027",
+      "bytes": 2837841
+    },
+    {
+      "path": "originals/drive/dungeon-art/underground-bridge--yolo-03.png",
+      "sha256": "c1d271b7f27205e2a31999ab109b100212160e1560d4fed36cab2738f255cadd",
+      "bytes": 2616822
+    },
+    {
+      "path": "originals/drive/dungeon-art/village-square--yolo-02.png",
+      "sha256": "230267617b68c13e0a86e74465288c15676ee6939120467e1bed7e942c90b26c",
+      "bytes": 3114987
+    },
+    {
+      "path": "originals/drive/dungeon-art/underground-bridge--yolo-02.png",
+      "sha256": "1ed80add4c79aedf319ae83d05600bc36549ef9c60ea59b87e783bd84a365816",
+      "bytes": 2382763
+    },
+    {
+      "path": "originals/drive/dungeon-art/temple-sanctum--yolo-03.png",
+      "sha256": "096a1bd05159e71ff71fa98dc4b1d33bb9c30b1f0fab2a70c8209395a6f63b9f",
+      "bytes": 2460428
+    },
+    {
+      "path": "originals/drive/dungeon-art/underground-bridge--yolo-01.png",
+      "sha256": "1cc6eca9e94568df35e20f0dc515adce28fb4a7dec4413881dcc3dcb2221cc2e",
+      "bytes": 2531520
+    },
+    {
+      "path": "originals/drive/dungeon-art/stone-bridge--yolo-02.png",
+      "sha256": "912c9052b32501a5e1699e330900f21761395f613dfb9b4d17abfa0012f9dc60",
+      "bytes": 3187066
+    },
+    {
+      "path": "originals/drive/dungeon-art/temple-sanctum--yolo-01.png",
+      "sha256": "a47a041373ce4c30cdc69a64a1429f5dd22f585132ac5aa513247b19faf484ed",
+      "bytes": 2649665
+    },
+    {
+      "path": "originals/drive/dungeon-art/temple-sanctum--yolo-02.png",
+      "sha256": "ae82f5704aeb334cd3cdab15dbdfdd5dbc7afb1528e23fbefe3b81d1f18bb014",
+      "bytes": 2631483
+    },
+    {
+      "path": "originals/drive/dungeon-art/stone-bridge--yolo-03.png",
+      "sha256": "5f69d8f80637cd1bb8c6a0394a72cd7be20d936683da5933b5168a722b06f8ef",
+      "bytes": 3282676
+    },
+    {
+      "path": "originals/drive/dungeon-art/stone-bridge--yolo-01.png",
+      "sha256": "b83795ff9292ec7b04d81b796f3160672c9c208f377ad0bfa765506d667f5014",
+      "bytes": 3204159
+    }
+  ]
+}
