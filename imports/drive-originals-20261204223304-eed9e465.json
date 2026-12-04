@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/primal-oozer-04.png",
+      "sha256": "6bbb7e7f22ff45aa256ba1e5b01c3f98058b3b6ceb8485e9d8e7f06f2be78351",
+      "bytes": 2474023
+    },
+    {
+      "path": "originals/drive/dungeon-art/primal-oozer-02.png",
+      "sha256": "aaa17d3c2f064d3730f2f642be41408e44f4cdde7bb1620807305629e30323a6",
+      "bytes": 2029991
+    },
+    {
+      "path": "originals/drive/dungeon-art/primal-oozer-01.png",
+      "sha256": "19743c8d21e40ca08c6acbba10ce8d7eeef2b5f25b47f202dc83b70f102c8e75",
+      "bytes": 2430198
+    },
+    {
+      "path": "originals/drive/dungeon-art/vine-drake-03.png",
+      "sha256": "9b938d71b9bd0d866b2689ab821545f187841ee136ef1c5965c50561999e8f06",
+      "bytes": 3238586
+    },
+    {
+      "path": "originals/drive/dungeon-art/vine-drake-04.png",
+      "sha256": "977a2b0a75a7f14091e55393f7dc987e0058ed1b51f0f68abf1e1685eade3b24",
+      "bytes": 2906939
+    },
+    {
+      "path": "originals/drive/dungeon-art/vine-drake-01.png",
+      "sha256": "c964c4fb7507f0a350cb95d7eef3826b429a92336f9ca019dcc743824efa09b9",
+      "bytes": 3188266
+    },
+    {
+      "path": "originals/drive/dungeon-art/vine-drake-02.png",
+      "sha256": "9ce65bff30384a61d1f2b2a4d0d4ad414ee71fa93b2beea4a598c5ef8e7a3010",
+      "bytes": 2912049
+    },
+    {
+      "path": "originals/drive/dungeon-art/valkruung-04.png",
+      "sha256": "f864feecc53d362b988313b4e61236313466807b9ec6495e1e8595845732573b",
+      "bytes": 2701989
+    },
+    {
+      "path": "originals/drive/dungeon-art/valkruung-03.png",
+      "sha256": "98901fe8684854b16601e1e30b172496cb6771aeeee049228d33709f0874d38a",
+      "bytes": 2362407
+    },
+    {
+      "path": "originals/drive/dungeon-art/valkruung-02.png",
+      "sha256": "5f66dbcb66af391fefe45710e1ab9ba96efc895429731c747ad9a286dd578ab1",
+      "bytes": 2709601
+    },
+    {
+      "path": "originals/drive/dungeon-art/valkruung-01.png",
+      "sha256": "5731b739dcc3190b3bd95bfdc13b5d18c73b3268ebbfdeb63979b7003ca7a627",
+      "bytes": 2531465
+    },
+    {
+      "path": "originals/drive/dungeon-art/thornheart-guardian-04.png",
+      "sha256": "2bc494750888028362dd1db9605f70847a5830cbc3a1cbe52cbd480b4fa9bed5",
+      "bytes": 2720703
+    }
+  ]
+}
