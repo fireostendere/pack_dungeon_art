@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/ruined-amphitheater-yolo-01.original.png",
+      "sha256": "28cb5546a6a063fad6d29c8e4bd1b36f67b00837f6fa1e82ab326424dfc241fd",
+      "bytes": 3454885
+    },
+    {
+      "path": "originals/drive/dungeon-art/remote-hamlet-yolo-01.original.png",
+      "sha256": "c25d8b9cd75528258dd2eff6d34260d61fed94dda059c23423026d49972ff710",
+      "bytes": 3295423
+    },
+    {
+      "path": "originals/drive/dungeon-art/pilgrimage-site-yolo-01.original.png",
+      "sha256": "204cc22533ee718e2885346c85c90cc6ee00d0095136ff063311e9cecc2e3d04",
+      "bytes": 3349172
+    },
+    {
+      "path": "originals/drive/dungeon-art/ranger-outpost-yolo-01.original.png",
+      "sha256": "c4b02fff58b1d7db479c56447c67fe7b873c884a4c1b8e6869883cffe2de4566",
+      "bytes": 3504776
+    },
+    {
+      "path": "originals/drive/dungeon-art/orc-settlement-yolo-01.original.png",
+      "sha256": "a0f04891278813bc674b6b42f63cb427479138617e1ffbfcdc26d4a7fa47240c",
+      "bytes": 3476957
+    },
+    {
+      "path": "originals/drive/dungeon-art/observatory-yolo-01.original.png",
+      "sha256": "0793e8fdf20c8ce396e288cfe2b9240c6a24f59f124032cf4284d5bf2019068a",
+      "bytes": 2755474
+    },
+    {
+      "path": "originals/drive/dungeon-art/nomad-camp-yolo-01.original.png",
+      "sha256": "df149663d5b9ef114775c37a336ee1b73d122e59d708a73d1d1c8f57e6c1a110",
+      "bytes": 3082557
+    },
+    {
+      "path": "originals/drive/dungeon-art/noble-bedroom-yolo-01.original.png",
+      "sha256": "3a424ab306647783acff6d55870cffc4540ac15b5fecf5c0b7579297f1a46730",
+      "bytes": 2744607
+    },
+    {
+      "path": "originals/drive/dungeon-art/myconid-grove-yolo-01.original.png",
+      "sha256": "6f51e9d75c5ed37d334781720a8a1c5fe03957f0224a2394f17a32a707f59153",
+      "bytes": 3169764
+    },
+    {
+      "path": "originals/drive/dungeon-art/mountain-peak-yolo-01.original.png",
+      "sha256": "1486197ef7d9426da90eb8071e186071bd0be41c7491a895dc28f99ad407ab46",
+      "bytes": 2979189
+    },
+    {
+      "path": "originals/drive/dungeon-art/moor-yolo-01.original.png",
+      "sha256": "6f17531f169d79072852efbbf21821c03b0e76cb5ceb712d12cc0e70a45193b2",
+      "bytes": 2870775
+    },
+    {
+      "path": "originals/drive/dungeon-art/monastery-yolo-01.original.png",
+      "sha256": "4d6e106e8ca35ba39198d6670c5c01ef720102184442225d4d9d503e2803f7d4",
+      "bytes": 3105311
+    },
+    {
+      "path": "originals/drive/dungeon-art/lighthouse-yolo-01.original.png",
+      "sha256": "71c64ec9ae6b353c138d528c01cdbf95d195d4d4974329b1d0933d98c415852c",
+      "bytes": 2927539
+    },
+    {
+      "path": "originals/drive/dungeon-art/living-tree-dwelling-yolo-01.original.png",
+      "sha256": "13829b7f76e520157e48ad6137f32d20dc6e35b8fdf2b29f77af44533e98532d",
+      "bytes": 3385935
+    },
+    {
+      "path": "originals/drive/dungeon-art/lost-civilization-ruins-yolo-01.correction.png",
+      "sha256": "c51c3af771d478549d22a95ceabd5147cd441781822e39a400d7ac14d2f5b04b",
+      "bytes": 2858027
+    },
+    {
+      "path": "originals/drive/dungeon-art/kitchen-yolo-01.original.png",
+      "sha256": "7e4f44b901bb2e54df6dfb172057763c47d0b35a3b127730325dcbdbfd363aac",
+      "bytes": 2747439
+    },
+    {
+      "path": "originals/drive/dungeon-art/jungle-temple-yolo-01.original.png",
+      "sha256": "b7dab6b04b8a5aa1d67d7a551d0a165260e330bc921c10e975baf62439c60c39",
+      "bytes": 3513135
+    },
+    {
+      "path": "originals/drive/dungeon-art/jungle-canopy-yolo-01.original.png",
+      "sha256": "fc3bfc66f6fb4135a3c5978e12d52a817b8a11a174e36b649f7b09535ffae150",
+      "bytes": 3098356
+    },
+    {
+      "path": "originals/drive/dungeon-art/jeweler-yolo-01.original.png",
+      "sha256": "cc6bcb51cd59358d22c24f4ddfb5615ed38d4cce489c11ad1ecaec4904196653",
+      "bytes": 2749970
+    },
+    {
+      "path": "originals/drive/dungeon-art/infernal-city-yolo-01.original.png",
+      "sha256": "f5f7713220a5b96a258696f8f718385039915ef7774818a39a69909e63237e44",
+      "bytes": 2675977
+    },
+    {
+      "path": "originals/drive/dungeon-art/infirmary-yolo-01.original.png",
+      "sha256": "b9095d21903ceea68bcbd51ba2e927c3758da812863b80ebf5b47da0c0f69af0",
+      "bytes": 2824926
+    },
+    {
+      "path": "originals/drive/dungeon-art/halfling-village-yolo-01.original.png",
+      "sha256": "24756148584fdf8c5ddc0162e42895bbbd9265d5c061461edd8d23cfb2c29235",
+      "bytes": 3479438
+    },
+    {
+      "path": "originals/drive/dungeon-art/greenhouse-yolo-01.original.png",
+      "sha256": "35430e7e04baf2f218d4317e943822dcbc61688456f5f26831a6d78baa931d06",
+      "bytes": 3301216
+    },
+    {
+      "path": "originals/drive/dungeon-art/goblin-village-yolo-01.original.png",
+      "sha256": "38ba6ececfb47a100dc2dda4e1284cb39d944323016cb88db6067668ef6e0c02",
+      "bytes": 3200142
+    },
+    {
+      "path": "originals/drive/dungeon-art/gladiator-arena-yolo-01.original.png",
+      "sha256": "2bc2b238dc2de11d7d2143245418acae427d28c7a163a873ff0334da7d6dbaf2",
+      "bytes": 2678913
+    },
+    {
+      "path": "originals/drive/dungeon-art/giant-dwelling-yolo-01.original.png",
+      "sha256": "8bdc06c5907762088d5d7c1691dd260c7201b3b968f28910ba19e3ecdb05aba5",
+      "bytes": 2922891
+    },
+    {
+      "path": "originals/drive/dungeon-art/giant-tree-yolo-01.original.png",
+      "sha256": "1137b707aedef275c9c192a5ca19e20a6620baf720bc2c4b787ce47d1aee459f",
+      "bytes": 3517841
+    },
+    {
+      "path": "originals/drive/dungeon-art/frozen-shore-yolo-01.original.png",
+      "sha256": "148f4f9728119ddd9bb7e14472434e795c990d7238b55da1899b4a952aafd9c4",
+      "bytes": 3055513
+    },
+    {
+      "path": "originals/drive/dungeon-art/forest-canopy-yolo-01.original.png",
+      "sha256": "6d7e94cf6ab4120b97e9c29c23c1ded8fed4a289ba2f121826be1b25a423955d",
+      "bytes": 3420599
+    },
+    {
+      "path": "originals/drive/dungeon-art/floating-island-yolo-01.original.png",
+      "sha256": "305e935800f015ca97cabfe92c12ff85b3b156041cd6ec9b07c76971cbaa34e0",
+      "bytes": 2668050
+    },
+    {
+      "path": "originals/drive/dungeon-art/floating-castle-yolo-01.original.png",
+      "sha256": "d623f357c240d015bfb711735bf64dfefafcc3f0eb589817772480fa3d8b2708",
+      "bytes": 2888852
+    },
+    {
+      "path": "originals/drive/dungeon-art/fishing-village-yolo-01.original.png",
+      "sha256": "ac02e4f661081bbd82d30c6d2c9e11ea69579aee8f2371b4db4fd0818beb0feb",
+      "bytes": 3037474
+    },
+    {
+      "path": "originals/drive/dungeon-art/fey-court-yolo-01.original.png",
+      "sha256": "a8553ce98e5c292afe26d813cfe754258b091aea36ea04fe49dccc946d70eb72",
+      "bytes": 3280199
+    },
+    {
+      "path": "originals/drive/dungeon-art/ferry-crossing-yolo-01.original.png",
+      "sha256": "21ae188c360b31f72bcb5183d8ae8cdaebd06a2af7e1bfc8429e9b54bf0b7bb7",
+      "bytes": 3517676
+    },
+    {
+      "path": "originals/drive/dungeon-art/fairy-ring-yolo-01.original.png",
+      "sha256": "95acc35a5cba0113a37bb2d833a7264f806ba934e28b0bc9c429841f9b0ea02f",
+      "bytes": 3261794
+    }
+  ]
+}
