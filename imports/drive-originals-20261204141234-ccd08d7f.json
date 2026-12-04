@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/farming-village--yolo-02.png",
+      "sha256": "556ea22633e49baee0b5136b7ab3d8a75d837331f5ec491112258ffe30609fac",
+      "bytes": 3700598
+    },
+    {
+      "path": "originals/drive/dungeon-art/farming-village--yolo-03.png",
+      "sha256": "1d59ffadcb3cc57d9e3a35d95c2aa20e99919f1d4b268ba59f50e9c569644751",
+      "bytes": 3640200
+    },
+    {
+      "path": "originals/drive/dungeon-art/dwarven-mine--yolo-01.png",
+      "sha256": "7f8eb0b56a77bb8e9a6257af3f62eb8406993c5bbe99ec02f073815597053651",
+      "bytes": 2533640
+    },
+    {
+      "path": "originals/drive/dungeon-art/dwarven-mine--yolo-02.png",
+      "sha256": "cde194f43756040ce58c7cd46dcef4999c00e8ee7fd78d09474c18d0eaff8a1b",
+      "bytes": 2927245
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-entrance--yolo-02.png",
+      "sha256": "a679b9b1c61f01065efd609f1b41b4f16a3615feecca8af67f27bb3e5646d87e",
+      "bytes": 2903720
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-entrance--yolo-01.png",
+      "sha256": "aab1a05e2762692ea876fc26bcfe23b209901b8f7dc957ea2fd4c36420943cca",
+      "bytes": 2709067
+    },
+    {
+      "path": "originals/drive/dungeon-art/dense-forest--yolo-03.png",
+      "sha256": "299f5d7c1018a03b4b097b7bbf622f07309cfca583514a88a03c814c64b027b4",
+      "bytes": 3179167
+    },
+    {
+      "path": "originals/drive/dungeon-art/dense-forest--yolo-02.png",
+      "sha256": "b4fd139be28761096870de74d9d9bf359b8a4f8cc0f8ef74058a56525ac1b7d0",
+      "bytes": 3551536
+    },
+    {
+      "path": "originals/drive/dungeon-art/dense-forest--yolo-01.png",
+      "sha256": "77a24d75a9a99401a946eec9a8de43bcc509d3d7a41debdf1f8d1f0d9d1b9381",
+      "bytes": 3269489
+    },
+    {
+      "path": "originals/drive/dungeon-art/crypt--yolo-03.png",
+      "sha256": "187f870f4a550b439d047c074e09d0db89dd3eaa2c713d561ee705979144efed",
+      "bytes": 2458610
+    },
+    {
+      "path": "originals/drive/dungeon-art/crypt--yolo-02.png",
+      "sha256": "e79eb4f6fad9bd8dd82389d19009ca08f69c7b0ee538de48520c1537fb6b464f",
+      "bytes": 2741579
+    },
+    {
+      "path": "originals/drive/dungeon-art/crypt--yolo-01.png",
+      "sha256": "c5660c4a04b991f902503f31b37145cdbe1ebc33916bcf2111e2af98bda8988a",
+      "bytes": 2791435
+    }
+  ]
+}
