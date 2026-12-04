@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/training-yard--normal-02.png",
+      "sha256": "c4d4c88b5d2838fe7f598b866380e5b52d613c01b9294079646846c6ca20ea9a",
+      "bytes": 3119655
+    },
+    {
+      "path": "originals/drive/dungeon-art/troll-cave--normal-02.png",
+      "sha256": "b71646806495c06b4f45bf0ec31324117023f15f2d95b46e75b75bbc7f0c3535",
+      "bytes": 3044920
+    },
+    {
+      "path": "originals/drive/dungeon-art/torture-chamber--normal-02.png",
+      "sha256": "b8939a85da25d3b36d08a710448b1dd29e20549f61ca7d92541c8cf4294fee8c",
+      "bytes": 2487823
+    },
+    {
+      "path": "originals/drive/dungeon-art/tea-house--normal-02.png",
+      "sha256": "70d2936f3a47545c547f3a08cd8adea841ee510fd819f452ad67e093d73a52af",
+      "bytes": 2508127
+    },
+    {
+      "path": "originals/drive/dungeon-art/theater--normal-02.png",
+      "sha256": "346503b17c493fa79116516dc5e10b833d277531d096f55eb926734fdc26f01b",
+      "bytes": 2546807
+    },
+    {
+      "path": "originals/drive/dungeon-art/spider-chasm--normal-02.png",
+      "sha256": "46219fedd84d990745a72126ddcf7200e9d7ad5176e3ed70328d96078d693a5c",
+      "bytes": 2768064
+    },
+    {
+      "path": "originals/drive/dungeon-art/sunken-shipwreck--normal-02.png",
+      "sha256": "959fb387ea6cabc77617ada310aafc7c25a4c7012dbb665ecd16c984b96c2e2e",
+      "bytes": 3016830
+    },
+    {
+      "path": "originals/drive/dungeon-art/smuggler-hideout--normal-02.png",
+      "sha256": "7528508f89c92b3b90ae58779cdd4a23a31c43956db3332690f7c25a3f31d9fb",
+      "bytes": 2670033
+    },
+    {
+      "path": "originals/drive/dungeon-art/siege-camp--normal-02.png",
+      "sha256": "c0209143fe1a6ff4fce6d8e668335e10399f32d7f6a093d1209ce50067429dd3",
+      "bytes": 3256945
+    },
+    {
+      "path": "originals/drive/dungeon-art/shipyard--normal-02.png",
+      "sha256": "ea521e90cf40aa4e52578b9cb887fe036a1b0cd7f2978aaea26d133d25c9244e",
+      "bytes": 3161468
+    },
+    {
+      "path": "originals/drive/dungeon-art/ship-hold--normal-02.png",
+      "sha256": "b3f6e30d6010002cbe19461c7641e81e1a6515a8549c7fadd506c9c2c22dd3df",
+      "bytes": 2507226
+    },
+    {
+      "path": "originals/drive/dungeon-art/shadow-city--normal-02.png",
+      "sha256": "fa885eea098561825cf79058dd853242090fa9dd543c6e42c98bfa224d7a5606",
+      "bytes": 2159566
+    }
+  ]
+}
