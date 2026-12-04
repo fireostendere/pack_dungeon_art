@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/collapsed-tower--normal-02.png",
+      "sha256": "e27dcdff6d71a190078a267be3e6ee37c3c29a45b2a715a85badfde0fc46d610",
+      "bytes": 2953605
+    },
+    {
+      "path": "originals/drive/dungeon-art/collapsed-tower--normal-04.png",
+      "sha256": "5ef2f870337f52d8fa5451012d0b23b0c112428e1db3df064434285935c70662",
+      "bytes": 2718924
+    },
+    {
+      "path": "originals/drive/dungeon-art/coastal-cliffs--normal-04.png",
+      "sha256": "5a54f8657c1008b233a9d25bbf65fae213fab5774e3445d34e227223af909bc3",
+      "bytes": 3362743
+    },
+    {
+      "path": "originals/drive/dungeon-art/coastal-cliffs--normal-02.png",
+      "sha256": "0e9739a3f8d4b07d47b0141d6a8c0259b9abd4755059bbf8b7d45a6b514c41ad",
+      "bytes": 3341827
+    },
+    {
+      "path": "originals/drive/dungeon-art/coastal-cliffs--normal-03.png",
+      "sha256": "c34a4c5faad12840047f7b529fceafb4695da9d253fe835c04df99aa63915b6a",
+      "bytes": 3441610
+    },
+    {
+      "path": "originals/drive/dungeon-art/cliff-ledge--normal-04.png",
+      "sha256": "ff83e0ffef3ed6121f618c024c8da6dd5d6844bba05cbdb82f79e9b30de3b0ea",
+      "bytes": 3043677
+    },
+    {
+      "path": "originals/drive/dungeon-art/cliff-ledge--normal-02.png",
+      "sha256": "8bd1f6ed22a72987e9c81135065e55d6e7782547d0a2d391cdb313c915ddc85d",
+      "bytes": 3096651
+    },
+    {
+      "path": "originals/drive/dungeon-art/cliff-ledge--normal-03.png",
+      "sha256": "8c432c91649bc0f815cbdc6dcd86df6c5fcfb073054b15c5f9b72616462f5018",
+      "bytes": 3234204
+    },
+    {
+      "path": "originals/drive/dungeon-art/city-rooftops--normal-04.png",
+      "sha256": "5a7580bc1d044345f456cf887c0f1805c82656d705839b3d1a64ee8ffe742c0c",
+      "bytes": 2790445
+    },
+    {
+      "path": "originals/drive/dungeon-art/city-rooftops--normal-03.png",
+      "sha256": "27052c1d65429943b0483a4a4204bb70014221a5e04ca9d0e8bb6d7b042c0e7c",
+      "bytes": 2861789
+    },
+    {
+      "path": "originals/drive/dungeon-art/city-rooftops--normal-02.png",
+      "sha256": "af80f06421f70e15cd462a9299af7f0d5f6362c3c0735b054eea79fbf58496b5",
+      "bytes": 2979044
+    },
+    {
+      "path": "originals/drive/dungeon-art/chapel--normal-04.png",
+      "sha256": "e737f40a87311ae7e22a9e2b0039b12ade044b4570fb36fa3b508d81ca6745f5",
+      "bytes": 1831172
+    }
+  ]
+}
