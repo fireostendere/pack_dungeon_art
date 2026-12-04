@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/ferry-crossing--normal-01.png",
+      "sha256": "007a69a8472a10801eacfeaff7abc06730f01fc3c80c176f6c60c6536fc42cad",
+      "bytes": 3485881
+    },
+    {
+      "path": "originals/drive/dungeon-art/fairy-ring--normal-01.png",
+      "sha256": "8c4995c0f55aeb0bda3978795579004abe65eb0345e702189e5869727e61f93e",
+      "bytes": 3274343
+    },
+    {
+      "path": "originals/drive/dungeon-art/elven-city--normal-01.png",
+      "sha256": "7b06d88156b8c3c6ad85b71f716a03285228a64b0d40c9ca86de2259743cd682",
+      "bytes": 3326893
+    },
+    {
+      "path": "originals/drive/dungeon-art/dwarven-city--normal-01.png",
+      "sha256": "e0870c549a7a36005888b2f9efaf26b90bc03875564d1b0a3a665574faa7b02b",
+      "bytes": 2925610
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-cell--normal-01.png",
+      "sha256": "1bb5586a7ac09d702fe2b937d47b1b7807c7d3dbbf954c20680f1f47564b3094",
+      "bytes": 2931750
+    },
+    {
+      "path": "originals/drive/dungeon-art/duergar-fortress--normal-01.png",
+      "sha256": "53a11deef5b89b256a47687bab49b262ae7a8ce4d76dfc14ecebe25f6995d6fc",
+      "bytes": 2518002
+    },
+    {
+      "path": "originals/drive/dungeon-art/drowned-ruins--normal-01.png",
+      "sha256": "13fd07b32b2f642f52329cde32a49a5d39b9f34afd421430ccf7100499e720d8",
+      "bytes": 3044572
+    },
+    {
+      "path": "originals/drive/dungeon-art/dream-realm--normal-01.png",
+      "sha256": "854a6acec9c1cf2ce72660133d09b71b0239c712ec18c503ef35e421fceb0d23",
+      "bytes": 2819384
+    },
+    {
+      "path": "originals/drive/dungeon-art/desert-city--normal-01.png",
+      "sha256": "62b364753993ccc9a015cd2a4770d1885ffa7e453a88605412179e41f19ab563",
+      "bytes": 2896801
+    },
+    {
+      "path": "originals/drive/dungeon-art/desert-badlands--normal-01.png",
+      "sha256": "1a866c955a22582b816a72ba0b47e29c0ba455b3e02df54728bb22d427acfadb",
+      "bytes": 3339594
+    },
+    {
+      "path": "originals/drive/dungeon-art/deep-gnome-village--normal-01.png",
+      "sha256": "252159842a4fb9249c9fae25109398d827df6f45a0ee6d7d2ec8234a198890e5",
+      "bytes": 2760585
+    },
+    {
+      "path": "originals/drive/dungeon-art/cursed-village--normal-01.png",
+      "sha256": "8153324dd0100dbbc27c4524d5d78b43ac864c9392e1acca6934c5eb1372c70a",
+      "bytes": 3262229
+    }
+  ]
+}
