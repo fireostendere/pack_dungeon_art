@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/back-alley--normal-05.png",
+      "sha256": "4313a629a38e152cba07e68db1feb69fdd4addedde461e9150cdb5c1043acc3b",
+      "bytes": 2787627
+    },
+    {
+      "path": "originals/drive/dungeon-art/abandoned-mine--normal-05.png",
+      "sha256": "1afb1f6a6491e7fb5bb5a68cd18622f4e259cbd350030018d89525ecae6382f1",
+      "bytes": 2829434
+    },
+    {
+      "path": "originals/drive/dungeon-art/abandoned-mine--normal-03.png",
+      "sha256": "95088438b7bf17bb82eb4a756e4c0a2c05506380e99632c0e5881e5a44918a14",
+      "bytes": 2749531
+    },
+    {
+      "path": "originals/drive/dungeon-art/back-alley--normal-03.png",
+      "sha256": "edde9976406f459f502e7c2debda7890e6c0ac1915af141f7d184afa0031574e",
+      "bytes": 2796382
+    },
+    {
+      "path": "originals/drive/dungeon-art/back-alley--normal-02.png",
+      "sha256": "50225b64cbe3b6df1e7ed09ccebc1a994ddffd5115d8cda508b6169b4eea0fbe",
+      "bytes": 3160722
+    },
+    {
+      "path": "originals/drive/dungeon-art/abandoned-mine--normal-02.png",
+      "sha256": "49d185cbad948372342271469601ea30e12f6c941033bfc3f206259fe8aa77e2",
+      "bytes": 2833719
+    },
+    {
+      "path": "originals/drive/dungeon-art/abandoned-mine--normal-04.png",
+      "sha256": "2f5c6f8bc50fc5208c5d1b0c96d2e98a0603bf07ae01bf78ad670e21f9b149eb",
+      "bytes": 2738224
+    },
+    {
+      "path": "originals/drive/dungeon-art/town-street--normal-06.png",
+      "sha256": "06dadc4f23561b99f08e587db775914a0b8bade0a4cdbb78a18edc7c975601fe",
+      "bytes": 3234129
+    },
+    {
+      "path": "originals/drive/dungeon-art/town-street--normal-05.png",
+      "sha256": "86b5233d2612fed848bb79d16f6b68d9823e2499085409b63c4a01b3099319a9",
+      "bytes": 3127121
+    },
+    {
+      "path": "originals/drive/dungeon-art/town-street--normal-07.png",
+      "sha256": "b5f48a47b48e85cffcfb262e9b7a50ce73961c65175934182499ca9b3eea16a8",
+      "bytes": 3281209
+    },
+    {
+      "path": "originals/drive/dungeon-art/town-street--normal-08.png",
+      "sha256": "5698a6c60d4f52909fe33c5b363b73b331bea8f609feedc49f14b55645b6b1f1",
+      "bytes": 2988522
+    },
+    {
+      "path": "originals/drive/dungeon-art/town-street--normal-10.png",
+      "sha256": "e575a80f23bd5cf62eaa32aa1b99485a356f9e09620449bef40414e64e9cf242",
+      "bytes": 3236965
+    }
+  ]
+}
