@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/mind-flayer-colony--normal-01.png",
+      "sha256": "e485bad7f00d261621b4a438508188e5cb2759a01c57d0660c29f0991d79a650",
+      "bytes": 2831258
+    },
+    {
+      "path": "originals/drive/dungeon-art/mangrove--normal-01.png",
+      "sha256": "bdcfc1238399961990d27cbd01eaa3b14db043d931f7fd3556207d498949db1e",
+      "bytes": 3318467
+    },
+    {
+      "path": "originals/drive/dungeon-art/magical-desolation--normal-01.png",
+      "sha256": "73173b3a6bf0d552364b323cb5f275615e9107e370de130f3703c2f91eb7cbea",
+      "bytes": 3012896
+    },
+    {
+      "path": "originals/drive/dungeon-art/living-beast-interior--normal-01.png",
+      "sha256": "534211fdb770ac50e411328719abff0002019f59cf727a38648e4d8d998b1e60",
+      "bytes": 2804932
+    },
+    {
+      "path": "originals/drive/dungeon-art/lava-field--normal-01.png",
+      "sha256": "c5d02633676089d79b22f1beb665a7f6840a07f8ef169bae3d1cdd271f7eb6d1",
+      "bytes": 2731063
+    },
+    {
+      "path": "originals/drive/dungeon-art/lava-cavern--normal-01.png",
+      "sha256": "e355291f60f0d396bccab80c62ca1bd6da768a2984eacf0030c400932426182d",
+      "bytes": 2565208
+    },
+    {
+      "path": "originals/drive/dungeon-art/kraken-lair--normal-01.png",
+      "sha256": "d846fe16f8fc950ad5e0988c897346cb7d4822c6194171286378fad5c50c31c7",
+      "bytes": 2689008
+    },
+    {
+      "path": "originals/drive/dungeon-art/gnomish-city--normal-01.png",
+      "sha256": "63a68d83e7824b118c6ee00c1ca126c89a27e26038986ae50ca019d45df160a1",
+      "bytes": 3210797
+    },
+    {
+      "path": "originals/drive/dungeon-art/hunting-lodge--normal-01.png",
+      "sha256": "68476c857de9b977ae65d5127e1a1d20a9bb9fbe86d624770ebbd6818a7b4972",
+      "bytes": 3427993
+    },
+    {
+      "path": "originals/drive/dungeon-art/giant-graveyard--normal-01.png",
+      "sha256": "b754696ac5b9d72ae72935c8fe8e973ac088171971acfe7e9899fb9d6b586b02",
+      "bytes": 2992732
+    },
+    {
+      "path": "originals/drive/dungeon-art/glacier--normal-01.png",
+      "sha256": "47e936a7e1c3164051211f71e311c2a760af61ec3321a5cb415c7659747d7118",
+      "bytes": 3197424
+    },
+    {
+      "path": "originals/drive/dungeon-art/fungal-marsh--normal-01.png",
+      "sha256": "f73bb94535e8fe593ce4c978c014c170f6e547276ad477fac647d9afacfb98ec",
+      "bytes": 3279345
+    }
+  ]
+}
