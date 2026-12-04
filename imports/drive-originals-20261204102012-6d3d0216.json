@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-dau-01.png",
+      "sha256": "435fb58d6db11e718ee3fc82397427c01c2a2bd94038a62d791238233326794b",
+      "bytes": 2107835
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-dau-02.png",
+      "sha256": "22e23429deb98ada1f76c865a5f35d40e32c64aea15554804e6a5230b836671b",
+      "bytes": 2515513
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-cave-giant-04-correction1.png",
+      "sha256": "6f7bb665cbf39fbfcb6b71e2538f7a3df0f5ebb79e25236146667d4424b6daf8",
+      "bytes": 2578902
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-cave-giant-03.png",
+      "sha256": "ddf68d7a3d2da8a345df27c3d87a19f4fa203e2f8d66c9cfb9a8a11eadbab1f1",
+      "bytes": 2739337
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-cave-giant-02.png",
+      "sha256": "289d8b703415a3d526f2b56d87df2445fa18a676df8e5334d4762f66991f58f9",
+      "bytes": 3350140
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-cave-giant-01.png",
+      "sha256": "b8f200e1163771e25bb6c3e1deec5a315f195bdb809de8a671c86c2d720be25a",
+      "bytes": 2994109
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-azi-dahaka-04-correction1.png",
+      "sha256": "01693f3bda53de5a0072285b5bd290d64979575086fabffb9b011fec5766792c",
+      "bytes": 2972506
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-azi-dahaka-03-correction1.png",
+      "sha256": "adc6e7758e4a9ae28e0ca937ef6a9697e0a1498a17963ed534c3b0996a566c91",
+      "bytes": 2490014
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-azi-dahaka-02.png",
+      "sha256": "4a9c11f8c4a10c64d64cc54b9bbf965eff3c57d8e3c9f761758b9fb070fc4657",
+      "bytes": 3128485
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-azi-dahaka-01.png",
+      "sha256": "4111732c50820ccbedb41ef20a23ac087a9f149cb4094e251258120b1e2f321c",
+      "bytes": 3192317
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-automata-devil-02.png",
+      "sha256": "febb6501dea21580bd4a790e1352c501af193de6a2b5d250c6abecdfe8da7b26",
+      "bytes": 2460445
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-automata-devil-04.png",
+      "sha256": "5a8c28149ca3a8c6a173bc1e368dcf51797ef24f149cb51f622527ed0e4c08ab",
+      "bytes": 2378749
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-automata-devil-01-correction1.png",
+      "sha256": "b8d55c2077c58b48236bce683d51cdd4c9da03ced28bc73e983ec1409d2594f2",
+      "bytes": 2297155
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ashwalker-tob1-2023-04.png",
+      "sha256": "1119e8e71422929ad68d2a5ceb4872c9784694ca9faa32e9015c1287e98222c8",
+      "bytes": 2617238
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ashwalker-tob1-2023-03.png",
+      "sha256": "e9c773f650b45053d204ca9d5f9d5e49742a78c4f199df63c6cc85cb51b22a8f",
+      "bytes": 2655594
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ashwalker-tob1-2023-02.png",
+      "sha256": "bd4a6d6750b690cbf92a96725627bbc9c007568b1f1a4e38468af361609733c4",
+      "bytes": 2533969
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-aniwye-04.png",
+      "sha256": "ea325c2dcfdc9a071e1af92ee5c214df436149bb3544e13f0b573f7adabf0a39",
+      "bytes": 3342586
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ashwalker-tob1-2023-01.png",
+      "sha256": "1b652829b375f672ba72c1c3e6e3d9c04bc94c1f36722c3720ba96179c7fe92c",
+      "bytes": 2640270
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-aniwye-03.png",
+      "sha256": "cb39c85d56b219b42eb58631bae5585cc6a956c856c1bb62f0e8d8c6e4e7f3c1",
+      "bytes": 2977970
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-aniwye-02.png",
+      "sha256": "99472bb0d3e0ea843f8aa6fd644ae5913e33c734a4f462de18ce5844c446ed84",
+      "bytes": 2688552
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-aniwye-01.png",
+      "sha256": "12eda3a9927840460358453c08383b09958029dca6a6bfa0b7c46cfc20d258a8",
+      "bytes": 3223554
+    },
+    {
+      "path": "originals/drive/dungeon-art/completion-20261022-watchtower-yolo-01.png",
+      "sha256": "ecb6904c421677b838b3d6768ec6294b38e0f6c2308ccc64f06bde00738e87bd",
+      "bytes": 2864994
+    },
+    {
+      "path": "originals/drive/dungeon-art/completion-20261022-alt2-treasure-vault-yolo-02.png",
+      "sha256": "57dcffd013fdb181f14882f4975db3798d636e2329ed3db984eda5e81ba6dba0",
+      "bytes": 2602212
+    },
+    {
+      "path": "originals/drive/dungeon-art/warehouse-district-yolo-02-recovered-20261022.png",
+      "sha256": "8ca61ed3b726acf4f63fc1892cd97ae9dc81372268940eec394beeb8f191c7d7",
+      "bytes": 3218275
+    },
+    {
+      "path": "originals/drive/dungeon-art/completion-20261022-ruined-city-yolo-01.png",
+      "sha256": "2a0b2512d7a027f48c55ec70846f1f3444ce63f5245f1e755d9c8d524b40c601",
+      "bytes": 3200895
+    },
+    {
+      "path": "originals/drive/dungeon-art/completion-20261022-royal-tomb-yolo-01.png",
+      "sha256": "446946eb25681df2b4b847b40e4742c69859e646353f6e3021d3df8e587e78a0",
+      "bytes": 2612513
+    },
+    {
+      "path": "originals/drive/dungeon-art/completion-20261022-manor-hall-yolo-02.png",
+      "sha256": "9f953f23b394a382b64e796b490dee62a83e88144af53f6887faeca57e520243",
+      "bytes": 2433986
+    },
+    {
+      "path": "originals/drive/dungeon-art/completion-20261022-ritual-chamber-yolo-01.png",
+      "sha256": "86c7bfb1a6797d885ee2c9928bcf62784dde249b0c6f1f850aba1603178b1b86",
+      "bytes": 2432263
+    },
+    {
+      "path": "originals/drive/dungeon-art/correction-01(20261020-091400).png",
+      "sha256": "1a030a2af4a57f3ee12984b243b5796c118854a63abc7475345da4227562f748",
+      "bytes": 2940278
+    },
+    {
+      "path": "originals/drive/dungeon-art/correction-01(20261020-091936).png",
+      "sha256": "dc05ebc905031458ad4b8adb17a544b78c7581b77e986275e7525c9c710e5109",
+      "bytes": 3349297
+    },
+    {
+      "path": "originals/drive/dungeon-art/yolo-01(20261020-090002).png",
+      "sha256": "15ed473b4012eafae8713b7f40861bfa9cf4b6a02714e83d7abf6fb6063be4d4",
+      "bytes": 3456498
+    },
+    {
+      "path": "originals/drive/dungeon-art/correction-01(20261020-090608).png",
+      "sha256": "6bb105e4bd203def6ef8fdc2e639e483e92c7c7a9747e5d51b75049842ec0d48",
+      "bytes": 3432332
+    },
+    {
+      "path": "originals/drive/dungeon-art/yolo-02(20261020-085731).png",
+      "sha256": "b33b1bd87d2dd0609ec7c4debe8aefafcf3b9edc394b7127433a1cb609f43b86",
+      "bytes": 2690760
+    },
+    {
+      "path": "originals/drive/dungeon-art/yolo-02(20261020-083717).png",
+      "sha256": "798b5012b9186104541faa88a8107d58074fe0336edbb574acda04be8f0ebdf4",
+      "bytes": 3226339
+    },
+    {
+      "path": "originals/drive/dungeon-art/yolo-01(20261020-083513).png",
+      "sha256": "b517f22a39e7535efb5025c1fa86a59432e1e13b6be6918f53bf9e8c60e43f2c",
+      "bytes": 3088303
+    }
+  ]
+}
