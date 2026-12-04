@@ -1,0 +1,79 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-seahorse_bf-02.png",
+      "sha256": "cc25b5918034d9f6d7947108b48e665bed70ae59d6e1491a5846191515b9640d",
+      "bytes": 2503039
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sarcophagus-slime-04.png",
+      "sha256": "c6c37801dff767e3bad310f7e393c19412fe03df114872c2c2dfdf7dd72df460",
+      "bytes": 2488266
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-seahorse_bf-03.png",
+      "sha256": "88974a3d0cb04262117936b7ed453ef471c93783bbdba88a0f3465f5387c481d",
+      "bytes": 2276318
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scorchrunner-jackal-03.png",
+      "sha256": "a63fe7aa42b7bbb4ed8cb9f02d65d82550a1ddd39bfb4b657b10685875ffc7e2",
+      "bytes": 2931616
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sarcophagus-slime-03-correction.png",
+      "sha256": "051c3ffc9a38113881831988893df64eea758c9dee00c802d2a820a74101d57f",
+      "bytes": 2854176
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scarecrow-a5e-02.png",
+      "sha256": "f86d82c3b1464563f884d02545d80bdd3d7af64fa7219916c87f61da0d06f84b",
+      "bytes": 3025708
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rust-drake-02.png",
+      "sha256": "cb5312a269e665ea8a9a0e6b6af9a5ef3d1881943ef478a572be0108f20c2435",
+      "bytes": 2844574
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sarcophagus-slime-02.png",
+      "sha256": "e468bae8091a5552258bf21e6b1616e575203007836aea38f3afa91cef45f7ef",
+      "bytes": 2607624
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sarcophagus-slime-01-correction.png",
+      "sha256": "43541d1ca0bc14918fc37c4fec64b0fe8338d805a777a6f26c2f1e4ab4c1b1f4",
+      "bytes": 2729592
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sand-silhouette-04.png",
+      "sha256": "ee1a36d3408f8990d90cc0c0d4685fcb5f471d41478f575fa80acb74a97d0121",
+      "bytes": 2506232
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sand-silhouette-03.png",
+      "sha256": "8038f61bc5cd86c1895326c06bf9dbbf2d9d4914c4d416b50aba54604cbfee72",
+      "bytes": 2725435
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-salamander-nymph-a5e-03.png",
+      "sha256": "9e3ec4c43ad18399eb953ca8b02b8a5e7dfb8cadd30782275ae1a57bc59394d2",
+      "bytes": 2710388
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sapphire-dragon-wyrmling-a5e-04-correction.png",
+      "sha256": "0399f55943e4101cb95e2b125cd95e135cfa4520f504bba1c26d99086094fb8f",
+      "bytes": 2972931
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sand-silhouette-02-correction.png",
+      "sha256": "e671f7be2e5df4ed774c0baf15a74bd7e666f12b80edb3ea887aa598427e3fc2",
+      "bytes": 3067109
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rust-drake-01.png",
+      "sha256": "4ba538345815b5f366551465ddc69a049c379b8c3aaa29148a92d4ce93d0e418",
+      "bytes": 2898563
+    }
+  ]
+}
