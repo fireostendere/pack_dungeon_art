@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-cantabrilla-guards-01.png",
+      "sha256": "11e25d15b75dd325d80d55fb330b44e2afbbe8463f9ee0aeeb1710104d7b36f9",
+      "bytes": 2948477
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rat-king-04-8fa1a031b89f.png",
+      "sha256": "8fa1a031b89f18c1c36597eb67b089cba7eb4fee2a9f9412eaf823f5374c7ef3",
+      "bytes": 2697236
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-cantabrilla-guards-03.png",
+      "sha256": "7ac0d454b2fc56df124404531153fd5c4d1fd6c5cdd50ec6b97bbf7bbe099042",
+      "bytes": 2645021
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-revenant-a5e-03-6fed0bb7bbbe.png",
+      "sha256": "6fed0bb7bbbea038143102bd381cb584a2957f0746865c37021e94f6c761e329",
+      "bytes": 2652446
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-cantabrilla-guards-02.png",
+      "sha256": "31544953194315ddc5674a726efbb351f5e496cec53fb27812c581a4a59c9f90",
+      "bytes": 3080612
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-revenant-a5e-04-6158789089c7.png",
+      "sha256": "6158789089c7ee2d6ad9d9caf9af1b17de08c49a6b4a52aaa77d004c736d01da",
+      "bytes": 2301911
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-rescued-soldiers-04.png",
+      "sha256": "aa9a3607d4ad0b5cbcdac5d14e2f3f52da45d35ec0b344c2e8568f6597bc0d23",
+      "bytes": 2653278
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-revenant-a5e-01-2e0c858298bc.png",
+      "sha256": "2e0c858298bc4c368d2e253d513502ee16b80e9ebdec3e629dfaa610b5048123",
+      "bytes": 2390945
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-starving-specter-03-a8b902bee20d.png",
+      "sha256": "a8b902bee20da75865b7d2acc6d2d55d42b178c7a023c6f6f59f5c94aa882ae2",
+      "bytes": 2285111
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-rescued-soldiers-01.png",
+      "sha256": "2f62744c999e526f8f905208a3e979b8380e0fc3a2db09f15b409d6a63d93b2d",
+      "bytes": 2734243
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rat-king-01-0cb6bfb97c82.png",
+      "sha256": "0cb6bfb97c82f1143fa2256e066b782e23a599b82b08ec7fad92e14841d0b9b9",
+      "bytes": 2721914
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-rescued-soldiers-03.png",
+      "sha256": "4603dced02bfd1df33634b143519309771238aa746e98b7b3e6be3315765e021",
+      "bytes": 2967048
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-starving-specter-04-e6c6ed9a4ed8.png",
+      "sha256": "e6c6ed9a4ed83b89c3be3101e6a82d9d86e378663922294b7d9ee7c78d0e2466",
+      "bytes": 2486408
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-redcap-04-5b9e33bf4663.png",
+      "sha256": "5b9e33bf466366435e0f7d767c069965921a8340e6247c5fe44186f48af6b3c8",
+      "bytes": 2624298
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-lux-musketeer-04.png",
+      "sha256": "2533d5a5148e443c457f31f5240f5343d2dcec5fb14de8be6d1cafbfbfaa2e10",
+      "bytes": 3013095
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-lux-musketeer-03.png",
+      "sha256": "c4203f7ad046c10ddb45c380944b37734c7dcfb1a8e1a645671d0e0f5551ee3d",
+      "bytes": 2452305
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-revenant-a5e-02-6dcd12b13b11.png",
+      "sha256": "6dcd12b13b115077ecb1009d09a2fd38f11d674d4f3f7bc7de18b4c8b48d543e",
+      "bytes": 2250340
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-rescued-soldiers-02.png",
+      "sha256": "928b02006ddca2bf9fabaf32caf6df1ff65f224d9e3e63c345a1778fc0f602c0",
+      "bytes": 2627057
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-miremal-04-3954bcb0f904.png",
+      "sha256": "3954bcb0f904797f33e92c9454dd07c3267e809e95d377fc86aa76fcd8d7e724",
+      "bytes": 2454983
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-lux-musketeer-01.png",
+      "sha256": "87ed26d087465170cc66408b8f37bfb73857e0f3c9cb3e1275c71125d2167f59",
+      "bytes": 2432106
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-redcap-03-2e9066261d33.png",
+      "sha256": "2e9066261d3336477bf504ebfe088b470ff0365fbc39b31efd75d3d1c4760cd6",
+      "bytes": 2980705
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-lux-musketeer-02.png",
+      "sha256": "d5f9ba0acd93501c730558795d0f32ce109aeaa52e9d42b1ecccabfe87b29486",
+      "bytes": 2367872
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-redcap-02-fb6526e15c84.png",
+      "sha256": "fb6526e15c84f46f5e4e91177869f550e72b50b5c06f84c00e3f0121d8365684",
+      "bytes": 2719757
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-gnoll-cultist-04.png",
+      "sha256": "0761a6c9d523f15c6eaff1b0ae3c3e9fa93a4b92377d8e20c3101b40b1a294ff",
+      "bytes": 2939143
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-miremal-01-fcbf2b5f813c.png",
+      "sha256": "fcbf2b5f813ce7b84cc9e1ab3ae72f3190fdd08d027cd2858a7429ba60ee3787",
+      "bytes": 2249847
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-gnoll-cultist-01.png",
+      "sha256": "68c3dd35a87b316ad39d3a8970331ca418f1a642bedc51a83d645a3513d5066e",
+      "bytes": 2933621
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-miremal-03-5e630a40d1ac.png",
+      "sha256": "5e630a40d1ac8cbe290bd760960777dab0e57e15227d269656c3927e6b29dcc2",
+      "bytes": 2539756
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-gnoll-cultist-03.png",
+      "sha256": "6b62919874bbbd0ce56276124a243218bd1b81aa25d594feb727db4f29e69660",
+      "bytes": 2910721
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-gnoll-cultist-02.png",
+      "sha256": "bcd11050377def5a8a46f4bb6917101fc358851acc32251ae59f570503a00747",
+      "bytes": 2704696
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-redcap-01-3019f15c7e40.png",
+      "sha256": "3019f15c7e40b42a60ed5a6c3cf035be2a49574781146d3ec57d2cc1a889c7c9",
+      "bytes": 2542347
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-shadowlisk-01.png",
+      "sha256": "acc8b1b83b0499b9de6a568bd29cc933bc00c473e467a6aa0e7ab9392bd50664",
+      "bytes": 2648338
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-shadowlisk-03.png",
+      "sha256": "220a69dbd30ccb7081385def2e912e5999a23233d94e0551646dc717042c9770",
+      "bytes": 2023489
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-orniraptor-02-f3ace71c244e.png",
+      "sha256": "f3ace71c244e77386fdc06422f9973d0e005e135e8234d959a6c14627432d194",
+      "bytes": 2471860
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-shadowlisk-04.png",
+      "sha256": "196e76937b222d0dd298b5d978ec2326ef6c3acc9d01b88339d011928c2a2a9f",
+      "bytes": 3188114
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-orniraptor-01-3142928b2d03.png",
+      "sha256": "3142928b2d031235f9e9f84f742df5e548dbfc18b09273cd876b3c27885b4839",
+      "bytes": 2399555
+    }
+  ]
+}
