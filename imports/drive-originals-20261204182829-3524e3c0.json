@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/dense-forest--normal-02.png",
+      "sha256": "717a886a1397a86529cb965f930b41880b9f8e2fc682f42fa31f41648beed9e0",
+      "bytes": 3473788
+    },
+    {
+      "path": "originals/drive/dungeon-art/crypt--normal-05.png",
+      "sha256": "58fe38c2fd61c48f38b1a9d5673da25923c01c62bf59bbe5dbfb766af54388ce",
+      "bytes": 2761794
+    },
+    {
+      "path": "originals/drive/dungeon-art/crypt--normal-04.png",
+      "sha256": "d122f3829ba1ee2daf44d161ecbcaa248da243d4d29b8dc5de647f33b1370914",
+      "bytes": 2459098
+    },
+    {
+      "path": "originals/drive/dungeon-art/crypt--normal-03.png",
+      "sha256": "af6e04f7bf4d401b3edb6175930c3bfd91f9de7e80747ed9c342753205ca6cdc",
+      "bytes": 2737544
+    },
+    {
+      "path": "originals/drive/dungeon-art/country-road--normal-06.png",
+      "sha256": "471ed60ca2313f25855b1500027431002e9d3d1d49cdb82f7e7946a11c02d3e9",
+      "bytes": 3387566
+    },
+    {
+      "path": "originals/drive/dungeon-art/country-road--normal-05.png",
+      "sha256": "3b98b1aec71b958510ed7a3688de6908c86c66fa995a28dc075756e62d14fab0",
+      "bytes": 3181462
+    },
+    {
+      "path": "originals/drive/dungeon-art/crypt--normal-02.png",
+      "sha256": "b5158b3f88873ae995e4f1bc800ff355a3ea23634ff5fecd6511ecc241f35542",
+      "bytes": 2526687
+    },
+    {
+      "path": "originals/drive/dungeon-art/country-road--normal-04.png",
+      "sha256": "84534195c9f60f8cb5c423034d1faa5a8d6900da28ddf0a4fd6dcc8b5608c721",
+      "bytes": 3232043
+    },
+    {
+      "path": "originals/drive/dungeon-art/country-road--normal-03.png",
+      "sha256": "b684b756426c446ff751ff64ada498a12958e0e034b1e7b5e7830be0ce67d393",
+      "bytes": 3509974
+    },
+    {
+      "path": "originals/drive/dungeon-art/country-road--normal-02.png",
+      "sha256": "9ec8f4831d5bd764b9947ce63575e053773022293d67a36efb3a5cc4ea806369",
+      "bytes": 3139072
+    },
+    {
+      "path": "originals/drive/dungeon-art/abandoned-mine--normal-06.png",
+      "sha256": "5a2d05bdc3f84d71510469035afa2c2b26eb4b1ab1c5203c2e43573d9e523759",
+      "bytes": 2867180
+    },
+    {
+      "path": "originals/drive/dungeon-art/cottage-interior--normal-06.png",
+      "sha256": "f483364c72d4ac700c9282efce76cc040ac23388bfa74f5f5c8170b4afb43db8",
+      "bytes": 2592654
+    }
+  ]
+}
