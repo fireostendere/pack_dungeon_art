@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-luck-leech-02.png",
+      "sha256": "ce3d39aa2aa1cffc33d1f5ba2d961335128dc64993a317ecf9414e1aee45a45e",
+      "bytes": 2434191
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-marsh-dire-03.png",
+      "sha256": "6257a741f8a8533750e1a5161748f8aabccf1325eedd3e42f5cae05a00b16fde",
+      "bytes": 2384654
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-luck-leech-04.png",
+      "sha256": "787c7389dccc6d3906eb91ef21806acbc394b23f1cbab4b17317623f76f6a60e",
+      "bytes": 2601341
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-luck-leech-03.png",
+      "sha256": "82ecb0034883e563f15dee7b9faa9cbc9a72b197d171a0858a65e600d65bbe22",
+      "bytes": 2226862
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-marsh-dire-01.png",
+      "sha256": "f29f4b8a84bb2291f9add9998b2d969d7b28bfe9dbab4ecc9af2a0cc55755c2f",
+      "bytes": 2530767
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-luck-leech-01.png",
+      "sha256": "470485e39956bf915ed8f1a80e772f0bc6b81cb1b547dccb81429a4b4b4cefa2",
+      "bytes": 2468056
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-marsh-dire-02.png",
+      "sha256": "9b833f4be12b6c3fcfe0ca2a9a36eafa0e10f21b1fdcafefb61ef1bf43a16e39",
+      "bytes": 2862516
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-leashed-lesion-03.png",
+      "sha256": "deae7a85b7c4665391fe5405b4206f8cfb9f959dd74c6c89c0678cd9b2e70e36",
+      "bytes": 2893459
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-lava-keeper-04.png",
+      "sha256": "340cad254762ab4c9300c9ec8116977432e93b7a228b1deaa727223429056209",
+      "bytes": 2846310
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-leashed-lesion-04.png",
+      "sha256": "c8eb41a992fee18538e8a217fc0d00e12007c934cbd5dfdd9fc2d6fc80d94e9c",
+      "bytes": 3171599
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-lava-keeper-03.png",
+      "sha256": "5f91d69aded0fd81dbf8b0d189873459b273c1400eafc409122af32c8814a78c",
+      "bytes": 3051331
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-leashed-lesion-02-correction1.png",
+      "sha256": "2811da70d72b36db702038152509aa70c9bc33858266235e851377e17e0a77ff",
+      "bytes": 3227245
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-leashed-lesion-01.png",
+      "sha256": "d511188c46c178864dc87cea955d367bf396d001c89ee6b7a64d77448b3f274d",
+      "bytes": 3047269
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-lava-keeper-02.png",
+      "sha256": "51d87af3202f0d5908f03a17019ff0147ceeb62ae759fb3b94a39d83299e1a2a",
+      "bytes": 3159979
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-lantern-dragonette-02.png",
+      "sha256": "d71f3eee6654273a53e557f1f3d65591b0ef6923cdf5fb809c7baaafcee28990",
+      "bytes": 2095228
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-lantern-dragonette-04.png",
+      "sha256": "dfde02c6a953c07fb7df2cb981cdf6bfc2981a1f6cb3efec7e9392b8b2cc9b13",
+      "bytes": 2222682
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-lantern-dragonette-03.png",
+      "sha256": "4edc0bddd0d4125d69702bcf00939c5bee596627abdf3a9e222d65b639381069",
+      "bytes": 2325381
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-lava-keeper-01.png",
+      "sha256": "e1a256a7c377a45dd714a33b1f4414ea1e6a0f71dc7358ced38f918afa1a6548",
+      "bytes": 2928312
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-lantern-dragonette-01.png",
+      "sha256": "4295bff538a503af11df0d6926b7d03c06b42dc1395141c4a7beb872ce27b204",
+      "bytes": 2522489
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-kuunganisha-04.png",
+      "sha256": "0d87a42ae258f895be29b6978bf8570cf09f330c5d96be1a3a247eb8562b5230",
+      "bytes": 2623981
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-kuunganisha-03-correction1.png",
+      "sha256": "a0a175fe653f05a29b6c98697b2a18f6262240451bcaa9d0a5eea196b4c90e1f",
+      "bytes": 2526679
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-koralk-tob1-2023-04-correction1.png",
+      "sha256": "dd4b3434bccd7b9a9f49165bd3b49c93de6520149ea0f99e2b07e285e03cbfcd",
+      "bytes": 2457389
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-koralk-tob1-2023-02.png",
+      "sha256": "42037cfea37b6dcb50c881a4507a7b9d3fc2a862199e143e5bf3b509d8b89e39",
+      "bytes": 2533737
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-kuunganisha-02.png",
+      "sha256": "d5bcbaf45e5acaa0bf3d5530865dc3fd4e867ad6b31051461702e912d7042ae2",
+      "bytes": 2704725
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-koralk-tob1-2023-03.png",
+      "sha256": "47ffc1e0c926a59cc358f1cd5bb2c09addee54039d95fd0da40ccf7e59cd1071",
+      "bytes": 2888007
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-kuunganisha-01.png",
+      "sha256": "937f93f359cb6432f8f46a0ebbb831abfabd8ff14e5244ae745120058bb92ce5",
+      "bytes": 2615684
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-koralk-tob1-2023-01-correction1.png",
+      "sha256": "4c66d5b659e4f0da176b5a37c21e861a371d1d1ac27f9a91c8dde80b68f37f8b",
+      "bytes": 2681990
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-koralk-harvester-devil-04.png",
+      "sha256": "7ce494c874a68ac3c9b353d489382e8e7233614d9f0577542b398ac30437106f",
+      "bytes": 2744754
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-kongamato-04-correction1.png",
+      "sha256": "5ed12e8d4bacddc25e69becc5d1a0d2cde47b6c1c8dbcd89c03310427bef118b",
+      "bytes": 2537989
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-koralk-harvester-devil-02.png",
+      "sha256": "d2281a135114dbbe72a0c0dbaf434d23c1e69809e4aff629187e3edf3b3758de",
+      "bytes": 2604824
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-koralk-harvester-devil-01.png",
+      "sha256": "553a17854fb0fed901b5ca643dbccafe36f9c9aeff542e5e1bf8099ff04de954",
+      "bytes": 3170040
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-koralk-harvester-devil-03.png",
+      "sha256": "c0483c2aacac6b9961bddcc557b1076684aa994693011d645b4f53fc53d03090",
+      "bytes": 2541723
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-kongamato-02.png",
+      "sha256": "90879ff54c5c78cdc29d7b2ba204a219cf1bdd68347453c5a423ce3aa6328af0",
+      "bytes": 2375098
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-kongamato-03.png",
+      "sha256": "631e0816f8316e27e4c3f2d83bfcea47a4d809f7b53722c0f64e32ce50672bbe",
+      "bytes": 2442776
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-kobold_witch_bf-04.png",
+      "sha256": "afd64973526866286566f4798821a760f32218748bc017908b31fa5f17ba7251",
+      "bytes": 2364436
+    }
+  ]
+}
