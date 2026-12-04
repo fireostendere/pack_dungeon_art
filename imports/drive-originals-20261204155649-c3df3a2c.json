@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/slum-district--normal-04.png",
+      "sha256": "8ea1635b52a3a118469fd4bb00c2716dbe256d36bf528eab79147339835311dd",
+      "bytes": 2748874
+    },
+    {
+      "path": "originals/drive/dungeon-art/slum-district--normal-03.png",
+      "sha256": "287c87760b92057df872b60ea40415951efb359c9000c61ddb566160e075d543",
+      "bytes": 3060127
+    },
+    {
+      "path": "originals/drive/dungeon-art/snowy-forest--normal-02.png",
+      "sha256": "4f5ac0e6002f7f0feab178d836642417276f6e25a84687fca680c784634c3878",
+      "bytes": 3581157
+    },
+    {
+      "path": "originals/drive/dungeon-art/warehouse-district--normal-03.png",
+      "sha256": "c9ef3125e9aa2b4b4f61c4c0090cfba262aa80a3bf7dd077b2c0ec2f1a8fd3f6",
+      "bytes": 2960886
+    },
+    {
+      "path": "originals/drive/dungeon-art/slum-district--normal-02.png",
+      "sha256": "bc2a7dd34be9dabe294e0a4f5e27239a3553ba4b21a3a187156e015090f539ce",
+      "bytes": 3241680
+    },
+    {
+      "path": "originals/drive/dungeon-art/ship-deck--normal-03.png",
+      "sha256": "33f76564c1b2d14ccf399de297760f63e4d93367253abe8ac21cffa2b835d5da",
+      "bytes": 3069328
+    },
+    {
+      "path": "originals/drive/dungeon-art/ship-deck--normal-04.png",
+      "sha256": "8f0dd00d55ddd2f75bd4287244ee104045806b001979591e3d2396bdf91ced32",
+      "bytes": 2909161
+    },
+    {
+      "path": "originals/drive/dungeon-art/sewer-entrance--normal-04.png",
+      "sha256": "915a1d521c8115a44d0f16fa6029b74b8da09b1bf0688ad033a38d7815920149",
+      "bytes": 2822349
+    },
+    {
+      "path": "originals/drive/dungeon-art/sewer-entrance--normal-02.png",
+      "sha256": "2c463b00fe9b1d6d3f0feeb93607d47315adaabc54357e629bd4600566e0af0a",
+      "bytes": 2972897
+    },
+    {
+      "path": "originals/drive/dungeon-art/ship-deck--normal-02.png",
+      "sha256": "0e6306947da50bc93d1b9a59c7b6e5a090f5babb82699fcbbbb53aeb3fcdb7bd",
+      "bytes": 2961725
+    },
+    {
+      "path": "originals/drive/dungeon-art/sewer-entrance--normal-03.png",
+      "sha256": "5588e9d06b5f732c9510600cd9a578d4800f0f0c3bf1dfea0f2d4eb964ea7e02",
+      "bytes": 3112111
+    },
+    {
+      "path": "originals/drive/dungeon-art/sea-cave--normal-04.png",
+      "sha256": "012fe3d2d46d08b3ed43a206e5e93d28ec54476c2b18129880ce353d90641fce",
+      "bytes": 2981799
+    }
+  ]
+}
