@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/lakeshore--normal-04.png",
+      "sha256": "543889de70241643dc7a598f897b6b5d81ffe9274a4dd06768853a0a9adc8128",
+      "bytes": 2888202
+    },
+    {
+      "path": "originals/drive/dungeon-art/lakeshore--normal-03.png",
+      "sha256": "44831afa3d656212e6cf5ebd4d0b22b6092574fb8ba9a35e7032fd03dbd44409",
+      "bytes": 3151164
+    },
+    {
+      "path": "originals/drive/dungeon-art/lakeshore--normal-02.png",
+      "sha256": "a28dc95ae8cea8411aa7d1e67595d1641da5c204a98dcfc991944ca17c24315f",
+      "bytes": 3027319
+    },
+    {
+      "path": "originals/drive/dungeon-art/keep-interior--normal-04.png",
+      "sha256": "e8e0c9d898121efd5bfd72e43bef2296d90e133183809dd7fc41389b96ad46b0",
+      "bytes": 2570195
+    },
+    {
+      "path": "originals/drive/dungeon-art/keep-interior--normal-03.png",
+      "sha256": "376ad97346df2833e3a2ceb9f8b753e0c059b9b012fbee4f92da35df7283e3c2",
+      "bytes": 2745731
+    },
+    {
+      "path": "originals/drive/dungeon-art/keep-interior--normal-02.png",
+      "sha256": "072aefc813b84e75ca85f1133d7432182540d73f3be1b349a1eefbeed3a6a71e",
+      "bytes": 2701974
+    },
+    {
+      "path": "originals/drive/dungeon-art/jungle-path--normal-04.png",
+      "sha256": "2ecd38745c7c31876d568bb1c4f1a88689aea05d3608575ed3b0bc9eb350dbf4",
+      "bytes": 3332479
+    },
+    {
+      "path": "originals/drive/dungeon-art/jungle-path--normal-02.png",
+      "sha256": "6b1e87199bae11aa7fb1740f68a2627b311b7275dcede7b49b94564caaa5f3a7",
+      "bytes": 3562036
+    },
+    {
+      "path": "originals/drive/dungeon-art/jungle-path--normal-03.png",
+      "sha256": "ac19ce1963072f8f45b5f6b079ed9c13a63167fc3889c797221fd8e67705e7b9",
+      "bytes": 3375561
+    },
+    {
+      "path": "originals/drive/dungeon-art/island--normal-04.png",
+      "sha256": "d8fd52fbee9c2ebd9aa00b1f2a9177206d1417906450d06118455b047bbd8aa1",
+      "bytes": 2991643
+    },
+    {
+      "path": "originals/drive/dungeon-art/island--normal-03.png",
+      "sha256": "4a3683b86ca31d6ace1f82b88806d5b455b2e715880d06843a6e6d586b60352d",
+      "bytes": 3056285
+    },
+    {
+      "path": "originals/drive/dungeon-art/island--normal-02.png",
+      "sha256": "ba4dba39d51410feebb20827e13c0ed4c2a03a9c638a8f7f55153d271acbb55a",
+      "bytes": 3078232
+    }
+  ]
+}
