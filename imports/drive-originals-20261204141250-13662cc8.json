@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/tavern--yolo-03.png",
+      "sha256": "220c48106fc8d57141d88d9531870d65d4d74ed348266a77f423366405086f10",
+      "bytes": 2489203
+    },
+    {
+      "path": "originals/drive/dungeon-art/forest-path--yolo-02.png",
+      "sha256": "ce59f99bbab912c52521632e9d7ff06d5fbc829cb322eb2bc8ca4da85c4828ff",
+      "bytes": 3542405
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-corridor--yolo-01.png",
+      "sha256": "39ad044dad51aef9a329e746a9d0327a33d2aaa7d30178f577b065ab7c343170",
+      "bytes": 2782945
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-corridor--yolo-04.png",
+      "sha256": "5324f410c93cd0b3cfebfdeabfc77b9e7870e136b5765956329e9335bbdabbef",
+      "bytes": 2795900
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-corridor--yolo-03.png",
+      "sha256": "55d8f990dad19593b84670d405e5047a8e7d22dda671010995b3fe068180cd2e",
+      "bytes": 2619089
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-chamber--yolo-03.png",
+      "sha256": "3a2b784d734b962d312feb4e53d58838a9db62ca8343ebe933b60a4527cc078f",
+      "bytes": 2571292
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-chamber--yolo-04.png",
+      "sha256": "29e9a565875eafcb2e7fd0ecd43034b9fbba5be68ba0fd891c56957a59afb208",
+      "bytes": 2747354
+    },
+    {
+      "path": "originals/drive/dungeon-art/city-market--yolo-04.png",
+      "sha256": "414af2777fda4a76d2a5ce2d05c5cc5b0d61ee51c64c6e208471ed1ea386bf70",
+      "bytes": 2637889
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-chamber--yolo-02.png",
+      "sha256": "fc490aad692b8a85935fdba49dc16e56c1c16a496f86156db7cafddc86bc9b61",
+      "bytes": 2695289
+    },
+    {
+      "path": "originals/drive/dungeon-art/city-market--yolo-02.png",
+      "sha256": "bcc380770521236bbc9ffbcfb48e309d610940e1f8c25e89d3b7b02e3fa6c17c",
+      "bytes": 3144419
+    },
+    {
+      "path": "originals/drive/dungeon-art/city-market--yolo-03.png",
+      "sha256": "a39b693136c8034eb0bf4e2cb758a537c5e351d964e5f3534d5df8b52518d76d",
+      "bytes": 3002949
+    },
+    {
+      "path": "originals/drive/dungeon-art/campsite--yolo-04.png",
+      "sha256": "743e7c83d36bd0c7d318cc0f1ba8ed6469fc74798de4cd5b4b7d0df21e995eb9",
+      "bytes": 2849162
+    }
+  ]
+}
