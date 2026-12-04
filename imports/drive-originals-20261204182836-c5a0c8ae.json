@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/cave-entrance--normal-04.png",
+      "sha256": "e900e95ff506a353b81ad32f711928e65434c571b62f99a28fd18db075c83c31",
+      "bytes": 3362665
+    },
+    {
+      "path": "originals/drive/dungeon-art/cave-entrance--normal-02.png",
+      "sha256": "52d5d7647fb4e70c8c3255c6a517bb4563db1f94967fe379e0d18baa847f919c",
+      "bytes": 3433485
+    },
+    {
+      "path": "originals/drive/dungeon-art/catacombs--normal-06.png",
+      "sha256": "7d1408552aef2c9a77a2b64967bd697722ff0b4c105183212ae28acbe6c56190",
+      "bytes": 2883599
+    },
+    {
+      "path": "originals/drive/dungeon-art/catacombs--normal-05.png",
+      "sha256": "f07d31c11f319fc974acc9dd80fd092a5a79e67670b7ea84f20b4e07f35d5727",
+      "bytes": 2665389
+    },
+    {
+      "path": "originals/drive/dungeon-art/catacombs--normal-03.png",
+      "sha256": "b04101d36f7af726e88eb07dbcc8a3dbef4cf7bbe7c10f1c391d2fa57251380d",
+      "bytes": 2778173
+    },
+    {
+      "path": "originals/drive/dungeon-art/catacombs--normal-02.png",
+      "sha256": "1b27face92d85c4fbfc9436751d1051d83ef892f2b217110034213d1c54620a4",
+      "bytes": 2829272
+    },
+    {
+      "path": "originals/drive/dungeon-art/catacombs--normal-04.png",
+      "sha256": "b279a3974c1ab07295aad5f58996134835a35f08ee1f79b5961c8be284145ec6",
+      "bytes": 2546381
+    },
+    {
+      "path": "originals/drive/dungeon-art/castle-exterior--normal-06.png",
+      "sha256": "897c6bfbabb8ce7f214c479d09ad13fbf39ca8d9d0ddb3aaa03b2b5314f2c4a9",
+      "bytes": 3052281
+    },
+    {
+      "path": "originals/drive/dungeon-art/castle-exterior--normal-04.png",
+      "sha256": "f663f2536084603189e08c01ba3c99ac5a240dbbde861da55d910f3b5abacb6e",
+      "bytes": 2952479
+    },
+    {
+      "path": "originals/drive/dungeon-art/castle-exterior--normal-05.png",
+      "sha256": "d028c1b2c6a4e63de9b68bfef72a72936c484ff7c33b39034bbc066027646a31",
+      "bytes": 3001133
+    },
+    {
+      "path": "originals/drive/dungeon-art/castle-exterior--normal-02.png",
+      "sha256": "164bbc706380a994ee07336b1466d696f5218f258ec7f2f95198c44ded48e4ab",
+      "bytes": 3039139
+    },
+    {
+      "path": "originals/drive/dungeon-art/castle-exterior--normal-03.png",
+      "sha256": "597b483930ff346486b8d9f303a40ddbb814d4d73ceaae5ad73f8fb99c3e7e49",
+      "bytes": 3093117
+    }
+  ]
+}
