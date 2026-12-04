@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/octopus-04.png",
+      "sha256": "fe98f874998ce155c543c69118dd8f7cbe3a35f50c53a225f3f8b02c3c4a7394",
+      "bytes": 2724396
+    },
+    {
+      "path": "originals/drive/dungeon-art/octopus-02.png",
+      "sha256": "d03e4afe9d2db16118867c5e32f1f4386b10e0837fffc1bd06daaf0d4e5cf922",
+      "bytes": 2628276
+    },
+    {
+      "path": "originals/drive/dungeon-art/ochre-jelly-04.png",
+      "sha256": "9fa33ef68467aa9ff3f08316b23c31293efb7ebbd86efc6665c0c91af7b10556",
+      "bytes": 2622878
+    },
+    {
+      "path": "originals/drive/dungeon-art/octopus-01.png",
+      "sha256": "b5a8feefbd75fd6ece93c4db373b431c99a73e695e59444713273cef5d6f01e3",
+      "bytes": 2620519
+    },
+    {
+      "path": "originals/drive/dungeon-art/ochre-jelly-03.png",
+      "sha256": "3667a9e2273f895ced19ec93015b31500eb1b35ec987b3bad04b8c13ca911cd5",
+      "bytes": 2498726
+    },
+    {
+      "path": "originals/drive/dungeon-art/ochre-jelly-02.png",
+      "sha256": "77548ab08006a7ff8b1af7441914b83ae0d57ae5e83d1688ccf9e8f94ca54a79",
+      "bytes": 2769892
+    },
+    {
+      "path": "originals/drive/dungeon-art/ochre-jelly-01.png",
+      "sha256": "690952b283865c1b5c8fa6c6ef5e65aeb0d17394cc5bc0722629c8fa9ef854de",
+      "bytes": 2798835
+    },
+    {
+      "path": "originals/drive/dungeon-art/obsidian-ophidian-04.png",
+      "sha256": "d665a9a2d592912c3a8030a5fc54e31449ea6393c0c2133002c48119810334b3",
+      "bytes": 2702375
+    },
+    {
+      "path": "originals/drive/dungeon-art/obsidian-ophidian-02.png",
+      "sha256": "77a34659f4783269a930a3e704fc7dd2dc749f5ecdfcfec1dc81778b55546cc3",
+      "bytes": 2456044
+    },
+    {
+      "path": "originals/drive/dungeon-art/obsidian-ophidian-03.png",
+      "sha256": "b98ea81aaa85d339e3f69e61d205397a2407e02a5a5d6eae30545a4dda83b36c",
+      "bytes": 2865309
+    },
+    {
+      "path": "originals/drive/dungeon-art/obeleric-04.png",
+      "sha256": "b1adcdce5d1a37c5680e959e878759fa8c673c17e5c0f06d0f49382eecf44366",
+      "bytes": 2585913
+    },
+    {
+      "path": "originals/drive/dungeon-art/obeleric-03.png",
+      "sha256": "9b755f599d0092cf903e2c2265dc6377e4107f4f23221f13b73f3e0d669add0d",
+      "bytes": 2826253
+    }
+  ]
+}
