@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/manor-exterior--yolo-01.png",
+      "sha256": "8ff47662165fca86e2e67b72fd6ea5cb9f24bf47378024a9c0ecb4ccbd592184",
+      "bytes": 2895599
+    },
+    {
+      "path": "originals/drive/dungeon-art/mausoleum--yolo-01.png",
+      "sha256": "673009ac9d3e4667f5a90ca092fa33d02a2dd1020a133128043b74c1aa81ce49",
+      "bytes": 2451876
+    },
+    {
+      "path": "originals/drive/dungeon-art/meadow--yolo-01.png",
+      "sha256": "dff69bbc9afc2f880e04afadfe2996122d0e79f50ff4a8cf5739e85972cba585",
+      "bytes": 2840681
+    },
+    {
+      "path": "originals/drive/dungeon-art/manor-hall--yolo-01.png",
+      "sha256": "83f0754cec055baf95517aed3a6e34f1a67bc9595e6ac67484f1d44dc70842fd",
+      "bytes": 2555689
+    },
+    {
+      "path": "originals/drive/dungeon-art/meadow--yolo-02.png",
+      "sha256": "04d4abe7b41822b34130dbf62fcea3390507da54eba1b582380cc0f4e71f0597",
+      "bytes": 3112092
+    },
+    {
+      "path": "originals/drive/dungeon-art/mine-entrance--yolo-01.png",
+      "sha256": "ccb685a546a7fa66bd81dab0730f5ff6e82c415e4a5274b10190e6cf1b91f24c",
+      "bytes": 3348736
+    },
+    {
+      "path": "originals/drive/dungeon-art/mausoleum--yolo-02.png",
+      "sha256": "bef68039c0cc80670b065b601aff4ff587be8e64bea0b8efc77db1384c19b638",
+      "bytes": 2630077
+    },
+    {
+      "path": "originals/drive/dungeon-art/library--yolo-02.png",
+      "sha256": "4970603f2dce812797708169eaa4c5ed849d18980b6eece2e8f6a45e14ee3ba1",
+      "bytes": 2364758
+    },
+    {
+      "path": "originals/drive/dungeon-art/keep-interior--yolo-01.png",
+      "sha256": "822c9f03d6365e87f76dc96dfdf3b0ea76bb73d291f796b45723c7b577c0f4fe",
+      "bytes": 2299626
+    },
+    {
+      "path": "originals/drive/dungeon-art/lakeshore--yolo-02.png",
+      "sha256": "783bc68b8b748972f110e9ee6c490868ebc597a4cc7c9503bb6e4de1900ca5c9",
+      "bytes": 3140138
+    },
+    {
+      "path": "originals/drive/dungeon-art/lakeshore--yolo-01.png",
+      "sha256": "7a1f3f8467d087e9885305abf40477f9bd77308374a70b209e71fc2d31008ebf",
+      "bytes": 2767261
+    },
+    {
+      "path": "originals/drive/dungeon-art/magic-shop--yolo-01.png",
+      "sha256": "5098a9204af7e93e97c1f076647c2bb65d9ebae833abf4cc1805e5bf2447f394",
+      "bytes": 2515953
+    },
+    {
+      "path": "originals/drive/dungeon-art/manor-exterior--yolo-02.png",
+      "sha256": "f7187fca269f1b71a5f09952c4341fd9a6d46e7aac5111c1c571a318be856124",
+      "bytes": 3329894
+    },
+    {
+      "path": "originals/drive/dungeon-art/keep-interior--yolo-02.png",
+      "sha256": "b7b6a09bff3d76d824bb9476bd80b0f10f932abdba06c999a2f96a4ada340f65",
+      "bytes": 2738985
+    },
+    {
+      "path": "originals/drive/dungeon-art/inn-bedroom--yolo-02.png",
+      "sha256": "6cbab7dab9fee136fac84e782bbe801c4276d1b1c4f6984c0d53295c7ad5e055",
+      "bytes": 2326189
+    },
+    {
+      "path": "originals/drive/dungeon-art/inn-bedroom--yolo-01.png",
+      "sha256": "9bfa407a28c39c5613a2a014757ac5d5795c8cfc879dbf49aaaaa2451008278f",
+      "bytes": 2564474
+    },
+    {
+      "path": "originals/drive/dungeon-art/jungle-path--yolo-02.png",
+      "sha256": "26517b2c3439d8466fd375d9f548d9573aad15ef48f31182c942b47366a9af0c",
+      "bytes": 3284105
+    },
+    {
+      "path": "originals/drive/dungeon-art/jungle-path--yolo-01.png",
+      "sha256": "d4313481de0166f08e69951bd7e95c878b495610432999ad6857789ad3a92169",
+      "bytes": 3207098
+    },
+    {
+      "path": "originals/drive/dungeon-art/island--yolo-02.png",
+      "sha256": "f3b5e0b05838255bafd81a3a8e147f1470c9b2dcd6c64cccecfb745c3ba516fa",
+      "bytes": 2879700
+    },
+    {
+      "path": "originals/drive/dungeon-art/hill-country--yolo-02.png",
+      "sha256": "933901d34ed64c45ea1ccefbf6deb99853e40793eb3862bdccd5b7731c30774c",
+      "bytes": 3512023
+    },
+    {
+      "path": "originals/drive/dungeon-art/haunted-manor--yolo-02.png",
+      "sha256": "4187c60c3aab7cdcb192043a706fc59a9566527e2c31672a882aaeae989cf5a1",
+      "bytes": 2368402
+    },
+    {
+      "path": "originals/drive/dungeon-art/guildhall--yolo-02.png",
+      "sha256": "6426a7ff37e96aeab0e075ba75971516336a89b1877745843d0ca8c846db6862",
+      "bytes": 2433768
+    },
+    {
+      "path": "originals/drive/dungeon-art/guildhall--yolo-01.png",
+      "sha256": "83936e12c1759f40cefc69aa4e080f07428b5e43cc976c91cac4b9d34a773967",
+      "bytes": 2480751
+    },
+    {
+      "path": "originals/drive/dungeon-art/guardhouse--yolo-02.png",
+      "sha256": "44512801eb65a870396c3d06a642f3ce5e8ecf180e9b012415296f634d3faa07",
+      "bytes": 2488768
+    },
+    {
+      "path": "originals/drive/dungeon-art/haunted-manor--yolo-01.png",
+      "sha256": "6aa610ea65ca376f6b215e02415645e30bdccfff7006cbe94ce10782210744cc",
+      "bytes": 2379365
+    },
+    {
+      "path": "originals/drive/dungeon-art/guardhouse--yolo-01.png",
+      "sha256": "962cdd0c5a449173a25e10dc4d295a954907db14114960c54329e90967b35204",
+      "bytes": 2634661
+    },
+    {
+      "path": "originals/drive/dungeon-art/grassland--yolo-02.png",
+      "sha256": "b214337ea15cd0c96d691e270a30066bc5ac0977195ea0eeba1f321ea28fc419",
+      "bytes": 2897125
+    },
+    {
+      "path": "originals/drive/dungeon-art/gambling-den--yolo-02.png",
+      "sha256": "b44430465915175a6072fb3a3cd3d6b7857377c9c66e92b2ce37365bf0d89c69",
+      "bytes": 2438808
+    },
+    {
+      "path": "originals/drive/dungeon-art/grassland--yolo-01.png",
+      "sha256": "47a57379f20d7cf0ae5c8482e1d6f66a97059eac74bc326eef9b530aff2779b4",
+      "bytes": 2426961
+    },
+    {
+      "path": "originals/drive/dungeon-art/ghost-town--yolo-02.png",
+      "sha256": "28f7a7bb5eee32e90ea5325d5a9af668e445aff868136b70f0e67a7f10a63ec9",
+      "bytes": 3043687
+    },
+    {
+      "path": "originals/drive/dungeon-art/ghost-town--yolo-01.png",
+      "sha256": "875aa62764030d9e7d939c4df412361f7ec769603b648ffe4bb6b86bb8d44081",
+      "bytes": 2907607
+    },
+    {
+      "path": "originals/drive/dungeon-art/fortress-wall--yolo-02.png",
+      "sha256": "a9d925b0c4800676d703e9e5cf45e2b326b063254de5029045ccdd4327be95bf",
+      "bytes": 2878932
+    },
+    {
+      "path": "originals/drive/dungeon-art/fortress-wall--yolo-01.png",
+      "sha256": "6825e8fcde95aecefdfd114a54ca0c8ec7ae9c00587d85cb5cb29f00975f900b",
+      "bytes": 2938999
+    },
+    {
+      "path": "originals/drive/dungeon-art/formal-garden--yolo-02.png",
+      "sha256": "b1eb6f9c6300763c89e77bd53708ea4913108aa56a5c2e0f5d6c541c5c410cfe",
+      "bytes": 3401643
+    },
+    {
+      "path": "originals/drive/dungeon-art/flooded-chamber--yolo-02.png",
+      "sha256": "34250872cdbe48472ddeb7252f265fc0425f262e7c98e90baabb6a201110cad5",
+      "bytes": 2885905
+    }
+  ]
+}
