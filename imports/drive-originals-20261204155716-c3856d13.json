@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/mausoleum--normal-02.png",
+      "sha256": "4bdf62fa7cd034c0126e50e498cba82874f52c5205c32003d92a40d347565dbb",
+      "bytes": 2918376
+    },
+    {
+      "path": "originals/drive/dungeon-art/mausoleum--normal-03.png",
+      "sha256": "37e4604fb1bf16395e849396216cd20503a32b13821b768566d697d638b904d3",
+      "bytes": 3053043
+    },
+    {
+      "path": "originals/drive/dungeon-art/mausoleum--normal-04.png",
+      "sha256": "2ce8c6b044a0c848f221b11b711cf4163a3e81ee34cc8890b9e1b07729507d8e",
+      "bytes": 2903385
+    },
+    {
+      "path": "originals/drive/dungeon-art/manor-hall--normal-04.png",
+      "sha256": "ba3ee43582bb9b8e9d64be9702ec1e20871b070084cb365444ba210f8ed90c17",
+      "bytes": 2501229
+    },
+    {
+      "path": "originals/drive/dungeon-art/manor-exterior--normal-04.png",
+      "sha256": "e049df1d5377fe515965591643b1a1f5671c0ee46c4e640ddd43a02ba41499f2",
+      "bytes": 3137928
+    },
+    {
+      "path": "originals/drive/dungeon-art/manor-hall--normal-03.png",
+      "sha256": "0f76fe21cdfabd3de7ad899dbcd8ecf56d8c08940c6b70c0134bc758070abd7e",
+      "bytes": 2798920
+    },
+    {
+      "path": "originals/drive/dungeon-art/magic-shop--normal-04.png",
+      "sha256": "82ab19dcfd6b0375c9372aba4c51d50e37b254db58964e6b6dcc0e3668a85e3f",
+      "bytes": 2433890
+    },
+    {
+      "path": "originals/drive/dungeon-art/manor-exterior--normal-02.png",
+      "sha256": "650e52bfcae9ad1dc76f1b7d5303caf89dd4f261854e86510c9b3ded60f5ec88",
+      "bytes": 3226429
+    },
+    {
+      "path": "originals/drive/dungeon-art/magic-shop--normal-03.png",
+      "sha256": "dd46d0ec3831e9a64b4242dd77fa3847929a6c1d198be97b27aca4511944c3c7",
+      "bytes": 2744149
+    },
+    {
+      "path": "originals/drive/dungeon-art/library--normal-04.png",
+      "sha256": "282809c1921e4a341516da954398918ba721f03fd58ab978d339748fad3f3423",
+      "bytes": 2087446
+    },
+    {
+      "path": "originals/drive/dungeon-art/library--normal-03.png",
+      "sha256": "d46c6bdc335c6722640ebb49a79bfbe04c0f14e3a8f144a07e7297696d9c704e",
+      "bytes": 2418512
+    },
+    {
+      "path": "originals/drive/dungeon-art/magic-shop--normal-02.png",
+      "sha256": "2ce1a6da1dbdc3b4b7529781f97dc4ec932caf27d278d311d674423f046891b0",
+      "bytes": 2894055
+    }
+  ]
+}
