@@ -1,0 +1,79 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/glacier-yolo-01.original.png",
+      "sha256": "2b3dba88c822400550dbb0aa4335b9a64130b4ea700e7bcc3d8af4cf6f9ca167",
+      "bytes": 3099528
+    },
+    {
+      "path": "originals/drive/dungeon-art/fungal-marsh-yolo-01.original.png",
+      "sha256": "95036d1d042c7e69ad157c8aa8f47ede6d5eb00ea93c165bb8cebd76015b3934",
+      "bytes": 2816852
+    },
+    {
+      "path": "originals/drive/dungeon-art/faerie-glade-yolo-01.original.png",
+      "sha256": "f080e972267c35bc12c5e2fb7efdc139e49f7b2e35b07b4937b67f58c0d961b8",
+      "bytes": 3348345
+    },
+    {
+      "path": "originals/drive/dungeon-art/floating-village-yolo-01.original.png",
+      "sha256": "a1ca4f67c2ab261f812a352a364a1178f24c1e1314ede002c078fd3790aa946c",
+      "bytes": 3223352
+    },
+    {
+      "path": "originals/drive/dungeon-art/ethereal-border-yolo-01.correction.png",
+      "sha256": "62aed982cde87034b6c44c896f31a30da6e9ff18837192f42c55283599f76d93",
+      "bytes": 3147265
+    },
+    {
+      "path": "originals/drive/dungeon-art/elemental-water-yolo-01.original.png",
+      "sha256": "d47bfb10efa250b6ec3c950e4ae70d503933fe2d6ee765c40398f321b681e56b",
+      "bytes": 2841517
+    },
+    {
+      "path": "originals/drive/dungeon-art/elemental-fire-yolo-01.original.png",
+      "sha256": "4e9a87f04fe4d709792993cda20e52d4ec43a8922b05eb9c981d65df1e6a910b",
+      "bytes": 2609081
+    },
+    {
+      "path": "originals/drive/dungeon-art/eternal-battlefield-yolo-01.original.png",
+      "sha256": "9207b586d3d6eab428a3bbfed04ff1a6a1a2dfea62999105a7023e9f755ed991",
+      "bytes": 3091513
+    },
+    {
+      "path": "originals/drive/dungeon-art/endless-corridor-yolo-01.original.png",
+      "sha256": "fcc45925a33fcb48f674a800586a81352b81975892bd04957ecfe529ce7423e0",
+      "bytes": 2686317
+    },
+    {
+      "path": "originals/drive/dungeon-art/elemental-earth-yolo-01.original.png",
+      "sha256": "1a9a2c4bc802f4565cf158cdc2b006e715acdb987aa40b54b7bc9c80cad3b1e6",
+      "bytes": 3210332
+    },
+    {
+      "path": "originals/drive/dungeon-art/elemental-air-yolo-01.original.png",
+      "sha256": "8cd6a970923c4b3cbb0bdf18acb8378ea670196f1d3cdf9f236707d752e304f3",
+      "bytes": 2927200
+    },
+    {
+      "path": "originals/drive/dungeon-art/coral-reef-yolo-01.original.png",
+      "sha256": "41d8e26e55e778f12327e256471f2918c0667941e51a50ea52c19963ee0aafda",
+      "bytes": 3514344
+    },
+    {
+      "path": "originals/drive/dungeon-art/demiplane-vault-yolo-01.original.png",
+      "sha256": "60754bfeda8ef027728e3ee8cf82c6fa033bf682859473b47e5867820409c0ea",
+      "bytes": 2956684
+    },
+    {
+      "path": "originals/drive/dungeon-art/construct-interior-yolo-01.original.png",
+      "sha256": "333e89b68fc836272fbc6751d7a193d1ca4edec172aad954cd1557de6d38a598",
+      "bytes": 2916572
+    },
+    {
+      "path": "originals/drive/dungeon-art/clockwork-plane-yolo-01.original.png",
+      "sha256": "23ab6e7fbcf002c9d3d67f730b124e62ca6ef4abced4c5caea71f86993c9c270",
+      "bytes": 2924131
+    }
+  ]
+}
