@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/obsidian-ophidian-01.png",
+      "sha256": "698aad7f6c3cbc22f8ef4ba4e89dd7583d0e968282677c4783af5e7e5ee37921",
+      "bytes": 2648697
+    },
+    {
+      "path": "originals/drive/dungeon-art/obeleric-02.png",
+      "sha256": "0a294701bc24cee4e541f152ae5307503046260ccbb6ced2091b9b2b50ebbd31",
+      "bytes": 2983248
+    },
+    {
+      "path": "originals/drive/dungeon-art/oasis-keeper-04.png",
+      "sha256": "39d0c4b4a95e432068d58ba724aa21f493ecabcffa161a6a4e8fe1e92b91670a",
+      "bytes": 3037256
+    },
+    {
+      "path": "originals/drive/dungeon-art/obeleric-01.png",
+      "sha256": "21809b345e8545ae05c50f8d895816e5635c24a3f8334d7ce9c609109e89e6c0",
+      "bytes": 2843016
+    },
+    {
+      "path": "originals/drive/dungeon-art/oasis-keeper-02.png",
+      "sha256": "804f54b8f2f688fd29f68ba0d30cbcd695517f4424865df0119f8603d2fe7d71",
+      "bytes": 2837807
+    },
+    {
+      "path": "originals/drive/dungeon-art/oasis-keeper-01.png",
+      "sha256": "3ec771e801e23a35194a7b782a9929da957fc7992eacd36c815fb1205dfc70e3",
+      "bytes": 3120352
+    },
+    {
+      "path": "originals/drive/dungeon-art/oasis-keeper-03.png",
+      "sha256": "385838d44de62c2d58abedb4cb72138b591e0ec4ffaf5e4a3a3e971b9e339f46",
+      "bytes": 2779798
+    },
+    {
+      "path": "originals/drive/dungeon-art/oaken-sentinel-04.png",
+      "sha256": "8910b21198b79334385c2b1aefb776255bf00d325e53d8203dfbd848e49bb64d",
+      "bytes": 3565981
+    },
+    {
+      "path": "originals/drive/dungeon-art/oaken-sentinel-02.png",
+      "sha256": "a5fbc3df5e5bda2e26b1e9c6cb63aa165b78e7d743599dec28898e5043b5b176",
+      "bytes": 3681378
+    },
+    {
+      "path": "originals/drive/dungeon-art/oaken-sentinel-03.png",
+      "sha256": "22182d674396c1f21ac507fd8508fae2cf2cd0fece1d5c57a6349e701ca27264",
+      "bytes": 3363510
+    },
+    {
+      "path": "originals/drive/dungeon-art/nyctli-swarm-04.png",
+      "sha256": "37cd1547d103275b6ad4020e54168f1fb501f55748ef405bd7b572e8e023f592",
+      "bytes": 2657660
+    },
+    {
+      "path": "originals/drive/dungeon-art/oaken-sentinel-01.png",
+      "sha256": "56b7993c9d270e90352c206f524620b914dbb2795868964bbeff5a2052fd5cc0",
+      "bytes": 3986019
+    }
+  ]
+}
