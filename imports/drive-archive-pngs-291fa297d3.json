@@ -1,0 +1,119 @@
+{
+  "images": [
+    {
+      "path": "archive-art/drive/bee7dc8ebe90/publication/creatures/originals/panther/02.png",
+      "sha256": "857541a9ad0a58f971eb58b7bb8bdc18264c515425172926bdadeac30f5c9e97",
+      "bytes": 2564284
+    },
+    {
+      "path": "archive-art/drive/84ce20c6b364/publication/creatures/originals/polar-bear/01.png",
+      "sha256": "dfaef4de11f35258cd0e1172e98b526ec7ee1b62a45ae3da6d432fe9ffced2d4",
+      "bytes": 2573448
+    },
+    {
+      "path": "archive-art/drive/600f174cb808/publication/creatures/originals/weasel/01.png",
+      "sha256": "bb3d499e1c9cb01b0bb478f0ef8a69404cac1d2722999925e602199825cea896",
+      "bytes": 2565670
+    },
+    {
+      "path": "archive-art/drive/0d6240be454f/publication/creatures/originals/ice-mephit/03.png",
+      "sha256": "bed53a9c05b9a28ca4b6a93c51ee730e2120cebc3780e5b8333eb6920e3e4c1d",
+      "bytes": 2573732
+    },
+    {
+      "path": "archive-art/drive/9f71aea8b70b/publication/creatures/originals/weasel/03.png",
+      "sha256": "b5083e51bbeefbb3ba8693d07121435c9d531ac56fa3f6a523c8d477ebfe063f",
+      "bytes": 2585384
+    },
+    {
+      "path": "archive-art/drive/0184a6704b43/publication/creatures/originals/winter-wolf/01.png",
+      "sha256": "78d0bc066cf72fc3b6d5baa178b8dd3833038dfbb4c9cd4395fe0b76d2dea37c",
+      "bytes": 2576604
+    },
+    {
+      "path": "archive-art/drive/5080fa98d32d/originals/04.png",
+      "sha256": "80f75f58a4c552c0ee7a702366a3600e12f91dec5976d67fd9c953392b586c14",
+      "bytes": 2574918
+    },
+    {
+      "path": "archive-art/drive/9b9789048119/publication/creatures/originals/panther/03.png",
+      "sha256": "b7054db975729f910d2d97c53cf499d24597cf642b60f99356a1c79cd7feac33",
+      "bytes": 2591536
+    },
+    {
+      "path": "archive-art/drive/a991bc5a68a2/publication/creatures/originals/rat/02.png",
+      "sha256": "6485282aaa6d3e7fc2891735c5832162efb4a64883fa1da593295909f1fe0234",
+      "bytes": 2591669
+    },
+    {
+      "path": "archive-art/drive/e93296fe9526/originals/04.png",
+      "sha256": "19baaef2b403935b6039a2720c9a59a8930d1e98d29b64f3133b4648a47ee957",
+      "bytes": 2602018
+    },
+    {
+      "path": "archive-art/drive/3de2a4c43875/publication/creatures/originals/owl/04.png",
+      "sha256": "4b00cc15e83f77b1399941fb5b28bf6f3266cfd1fbe22a20e17e209d7cbe74d2",
+      "bytes": 2596452
+    },
+    {
+      "path": "archive-art/drive/dd4431e931b9/publication/creatures/corrections/reef-shark/04/04-original-rejected.png",
+      "sha256": "76c0389bff5717a60abd0e0d02ef9bdfdcc97ccc93bee102707fde7ef62457e0",
+      "bytes": 2592837
+    },
+    {
+      "path": "archive-art/drive/65aca55ec6e3/publication/creatures/originals/white-dragon-wyrmling/04.png",
+      "sha256": "a06bc353a7e4adb32e83505cb2e37c4399ffda29fcd5b5acab1d3da7ace71f4a",
+      "bytes": 2605013
+    },
+    {
+      "path": "archive-art/drive/0e8beef41f10/publication/creatures/originals/vulture/04.png",
+      "sha256": "99678049785b3ae892675ef24967fb28919929c84ce741d2b736427a4e5679f8",
+      "bytes": 2605170
+    },
+    {
+      "path": "archive-art/drive/adb61d66db10/publication/creatures/originals/ice-mephit/04.png",
+      "sha256": "7c8ee09b4d654e26352179946c18259be795bde9b1daf9eac50681573885d6d9",
+      "bytes": 2610122
+    },
+    {
+      "path": "archive-art/drive/ada2c5fe32aa/originals/council-chamber/normal-01.png",
+      "sha256": "c423873102d431a5a162746e448913ecc811e1f4f39e1234ecd057dbe4bcd737",
+      "bytes": 2612517
+    },
+    {
+      "path": "archive-art/drive/91e7138184d4/publication/creatures/originals/rat/01.png",
+      "sha256": "22bbb7b67558104bf96eb98d16a7b05f242b08c7d3b592546283640d47563cb6",
+      "bytes": 2614944
+    },
+    {
+      "path": "archive-art/drive/2f21252f6b20/originals/barracks/normal-01.png",
+      "sha256": "c11c1c63979f2238cd083174b6c804825793928dc4f4b36b3ad4b94d137361dd",
+      "bytes": 2619461
+    },
+    {
+      "path": "archive-art/drive/85bd81b54847/publication/creatures/originals/vulture/01.png",
+      "sha256": "dafadff38091fc5bbff699264adcd3e5e62c9806d70ebb81ca6138f3410f166d",
+      "bytes": 2620202
+    },
+    {
+      "path": "archive-art/drive/5346930ece07/publication/creatures/originals/owl/02.png",
+      "sha256": "a455fb3d1a1944dace3fee583de88541a8f940d400135858cc600b9ffc7eb2e1",
+      "bytes": 2620607
+    },
+    {
+      "path": "archive-art/drive/55c66d8517ee/publication/creatures/originals/ochre-jelly/04.png",
+      "sha256": "9fa33ef68467aa9ff3f08316b23c31293efb7ebbd86efc6665c0c91af7b10556",
+      "bytes": 2622878
+    },
+    {
+      "path": "archive-art/drive/8709a53d2b6a/originals/thripper/02.png",
+      "sha256": "b44e94f8a2d9b15f9f839606411a4dcd1e3e4db00481fd7dd4da5a40ccc2f7c6",
+      "bytes": 2623623
+    },
+    {
+      "path": "archive-art/drive/72a687e4b338/originals/necromancer-lair/normal-01.png",
+      "sha256": "04c5d321b3429566d842750716f7f376ae692a25182cf0ff3df8f2023a0f0f20",
+      "bytes": 2624683
+    }
+  ]
+}
