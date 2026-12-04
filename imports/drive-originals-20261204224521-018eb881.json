@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/yumerai-04.png",
+      "sha256": "f98ace92efd7b72b68a8c430726ef28e71477331c7c9f0e0b8273ca7efe9e34e",
+      "bytes": 2259837
+    },
+    {
+      "path": "originals/drive/dungeon-art/yumerai-02.png",
+      "sha256": "2f07810a47820e461f73429e52b5e607dda074292050297c1fd0c338ff4296ee",
+      "bytes": 2662411
+    },
+    {
+      "path": "originals/drive/dungeon-art/yumerai-01.png",
+      "sha256": "1bca1354f45bf95bf3e181e68d8ee625bdea1f2147fbbf26f7307e62d09d0358",
+      "bytes": 2534392
+    },
+    {
+      "path": "originals/drive/dungeon-art/yathon-04.png",
+      "sha256": "ce58f87f744b6e6a599fea41cb6e14d8cc76c2b1569d078c695eb001053b006c",
+      "bytes": 2479296
+    },
+    {
+      "path": "originals/drive/dungeon-art/yathon-02.png",
+      "sha256": "e884207f5662f3d0a9893154f2f029d4f2f2d39a750bfcc2eb566cd68b3c472c",
+      "bytes": 2815386
+    },
+    {
+      "path": "originals/drive/dungeon-art/yathon-03.png",
+      "sha256": "1c33988fba92fcb5998480e66676ba13ea13082e0bc7cb5f30ca661240b4652c",
+      "bytes": 2615763
+    },
+    {
+      "path": "originals/drive/dungeon-art/yathon-01.png",
+      "sha256": "816a9e7b6a99f7ef858387da17b7e028a913cc8192a45879f2cf2f98094b4a2d",
+      "bytes": 2870703
+    },
+    {
+      "path": "originals/drive/dungeon-art/wraith-bear-04.png",
+      "sha256": "a2da071c9c583de283cde5d9f3c6b93cce0931a85998aac9ca5751cfa88c5007",
+      "bytes": 2570382
+    },
+    {
+      "path": "originals/drive/dungeon-art/wraith-bear-03.png",
+      "sha256": "2c61b7c22514a07c74c1ee796474254700c736f9171aca214b238f17af4f3798",
+      "bytes": 2576223
+    },
+    {
+      "path": "originals/drive/dungeon-art/werynax-03.png",
+      "sha256": "f3da11988d35d77899d884573952a1c585e0c1b3ce56b5130f40c9800223ee80",
+      "bytes": 3174349
+    },
+    {
+      "path": "originals/drive/dungeon-art/werynax-04.png",
+      "sha256": "7e4a11d82a360300161f9cae15c79d3d709db358b0bfb7ebc350723d7825a483",
+      "bytes": 2687384
+    },
+    {
+      "path": "originals/drive/dungeon-art/wraith-bear-02.png",
+      "sha256": "071c59cbf9ac1460a139c06f8bc84f1c409a530d4b8d70f47e0426475a6cdafc",
+      "bytes": 2363896
+    }
+  ]
+}
