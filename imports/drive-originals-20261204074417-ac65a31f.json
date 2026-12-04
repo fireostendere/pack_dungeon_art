@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-quagga-02-correction.png",
+      "sha256": "dbbe24fec34b4c0db3f97e5a63a54f445757e082164567ad0635eaa71aa0f893",
+      "bytes": 2811043
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-putrid-haunt-03.png",
+      "sha256": "c0e0dfd936c0b0c0109cf29f0f26c48a7a62204e1a14bf5d312d9c13c1a510bc",
+      "bytes": 2598078
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-queenofwitches-tob1-2023-01.png",
+      "sha256": "83bad19b57deaa3f9173987349b427824d0d08e5084e51f4477900b785483368",
+      "bytes": 2621112
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-putrid-haunt-02.png",
+      "sha256": "5e4332e4ffa8c722e4b1904877c8fdae81dd9510557416a9a5c57f4e43f9dd9a",
+      "bytes": 3031049
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-possessed-pillar-02.png",
+      "sha256": "fabdbbd448c9f7f6b38f17ac169a4bef73f026938f48958b1f1121ac4712bfb9",
+      "bytes": 3042548
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pseudodragon-03.png",
+      "sha256": "b26bc9be8fa149771e0408da0cf98367f034e8b73cb5a0e8dc364d0655bb335c",
+      "bytes": 1939899
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-planewatcher-tob1-2023-03.png",
+      "sha256": "5f6dba30abb9eb8b4eab9fd1816f9262e3360ec33a23a404c63e7ff385f5ef76",
+      "bytes": 2529372
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-queenofnightandmagic-tob1-2023-04-correction.png",
+      "sha256": "2f589001f7e6c3862c4cf2dbb9854b5e43b729a82378ce1fc7be93f3bdd507b9",
+      "bytes": 2547207
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pseudodragon-01.png",
+      "sha256": "f96ad721e5375de99f88a15b6af215c9ac2aa793199d9d5410fea61f469a06af",
+      "bytes": 3004831
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-possessed-pillar-01.png",
+      "sha256": "6ec933973ee24ed9f65d450dd84555f5f72bbac2cbd707c2a045d534a0739fb2",
+      "bytes": 2790275
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-quagga-01.png",
+      "sha256": "a85b9a28d9fdd986d381fb61bfb0c35a539411b8e2f6dd3a70f4a03745784826",
+      "bytes": 2496766
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pseudodragon-02-correction1.png",
+      "sha256": "4c74fa599b681b25361d27fdd8ae86699a254e8192cdcaac40be28251f488f6f",
+      "bytes": 2649481
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-planewatcher-tob1-2023-02.png",
+      "sha256": "eb76070f2ae1f35243749d6952f640c729e2ff496c000b75cb4396ba381b01e7",
+      "bytes": 2372364
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-putrid-haunt-01.png",
+      "sha256": "7e22138847e754e8bf51de95ee416c04a3fda583f0defbfbf0ba52c47fec3aa4",
+      "bytes": 2486588
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-planewatcher-tob1-2023-01.png",
+      "sha256": "ea7fe6fa3452aba19f2c4b4ab863a04f76937d0ef4708360e489991fd6e06f23",
+      "bytes": 2800467
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pseudodragon-familiar-a5e-04.png",
+      "sha256": "6776cea27ef1ce81e45aa308aae7fa34f103d3d26193c15192e77f3c80b06f0c",
+      "bytes": 2526565
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-queenofnightandmagic-tob1-2023-03.png",
+      "sha256": "0367361c20a9ff51de3840419919d37fbd5979a9c3ed404f4cad8199300e700e",
+      "bytes": 2476982
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-qorgeth-tob1-2023-04.png",
+      "sha256": "da45aa3b9da0cac7dcc9dadd8273649d55fbf3f9e56cf683cc0f7af348047a65",
+      "bytes": 2520775
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-putrescent-slime-04.png",
+      "sha256": "3f2c4f6285c5fbaea36beb10cf5021bd9c8ccb70382dcce421f9315e73d068e4",
+      "bytes": 2450699
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-porcellina-04.png",
+      "sha256": "f591a977a8fb992d121a41103d8be9a841bef87340946d10bb909e7a8eb3a9a2",
+      "bytes": 2343257
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pixiu-04.png",
+      "sha256": "79529e9e1642dcfba9c085008b999f43a9051947f0080fa8d948af92c2a1a0f5",
+      "bytes": 2629036
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-porcellina-03.png",
+      "sha256": "24088edab089c2aaf9932bcb69013d2bbf3c259def877f7affa42524c5efbd4f",
+      "bytes": 2300205
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-putrescent-slime-03.png",
+      "sha256": "02d5eecd40f97dd9ef8ff26c1c2e538837a90cd188b57ec11bc57732d137c78b",
+      "bytes": 2605495
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pseudodragon-familiar-a5e-03.png",
+      "sha256": "b2f4b53005fdc35f9617d1907e0ed548ed248cf4e43fc6e7ba9186087f5c4688",
+      "bytes": 2083926
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pixiu-03.png",
+      "sha256": "d13d4a4f8f6877753b3eb7e1460b9d19dd7f3d1806356fa49d520aafc1d46a2b",
+      "bytes": 3052112
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pseudodragon-familiar-a5e-02.png",
+      "sha256": "8250ba4471dc0ef0876ac50cf53e28b2178c5358322879eed97d7a1ca59eb351",
+      "bytes": 2617187
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-porcellina-02.png",
+      "sha256": "f7c2416d015ec550229dbcfce82adaa097a76d53e6c941c9f26f824351f4a455",
+      "bytes": 2567468
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-putrescent-slime-02.png",
+      "sha256": "10bba328388d657084bb4c0dd6570d9d549c0446db1f46705be7e11e66646269",
+      "bytes": 2661319
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pixiu-02.png",
+      "sha256": "29556aaada7f6ee2703b8343883c4143bb5b46b9683fab717d565d18311db6e3",
+      "bytes": 3047545
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pixies-umbrella-04.png",
+      "sha256": "ea439361f74fb2190734d331758c1c5afcd065c7bf07e9f3d416da99c1de41f5",
+      "bytes": 2288191
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pixiu-01.png",
+      "sha256": "86ee577f4783e19b9e8884bf4a125e599e1ef54e6e410cda90d37f9b4ed58c4e",
+      "bytes": 3007437
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pixies-umbrella-03.png",
+      "sha256": "4d1064fc5faf54553bafb01ca5511dc0b8e8d490eabfacda396c2bcf7e21a1aa",
+      "bytes": 2002965
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pixies-umbrella-01.png",
+      "sha256": "d652f81a031f2048902d73cae74f6efdf76940fa965abbff951db84fb5950bbf",
+      "bytes": 2604616
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pixies-umbrella-02.png",
+      "sha256": "640cf601070354431e7c2bb56c8e8b98beef6ef7aafa31a32d474c843666611b",
+      "bytes": 2417008
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pit-fiend-02.png",
+      "sha256": "fbe9d3a4b3eb59fe74595da117ff9040987721875ac797020572e2a2da816794",
+      "bytes": 2701470
+    }
+  ]
+}
