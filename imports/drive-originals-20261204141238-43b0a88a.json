@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/country-road--yolo-02.png",
+      "sha256": "76704264185c71af499d7663290a740a68d10d71e650dbd553635df664ff1bdc",
+      "bytes": 3437141
+    },
+    {
+      "path": "originals/drive/dungeon-art/country-road--yolo-01.png",
+      "sha256": "84f393cad83d47720510c435d65cfb637d98a1b69426494ea7bc9c7a05ffa0bf",
+      "bytes": 3401236
+    },
+    {
+      "path": "originals/drive/dungeon-art/country-road--yolo-03.png",
+      "sha256": "f3127675a206533e9a1cea918f1a171357eaeefa2b5796b7b11a7b473c84a4a9",
+      "bytes": 3250878
+    },
+    {
+      "path": "originals/drive/dungeon-art/cottage-interior--yolo-03.png",
+      "sha256": "c9608cce0eac1e2fac9d8ce46f3f9344b4ba9d3ccdc2f74f41c7d1de71871e8b",
+      "bytes": 2718090
+    },
+    {
+      "path": "originals/drive/dungeon-art/cottage-interior--yolo-02.png",
+      "sha256": "10c66fae391aeebb9c9fee37220945283aa3c7a4082c7f90257fefdb51ac4b19",
+      "bytes": 2987135
+    },
+    {
+      "path": "originals/drive/dungeon-art/cottage-interior--yolo-01.png",
+      "sha256": "ee63aafb98c2e6c07bf2ab2b795d12533f8dd8424765d326378d336557c3dc9f",
+      "bytes": 2776189
+    },
+    {
+      "path": "originals/drive/dungeon-art/city-gate--yolo-03.png",
+      "sha256": "77380fb5d6b7c5537dbaaba3a5fb94dad52175ec836b2703d77243226c02e134",
+      "bytes": 2732171
+    },
+    {
+      "path": "originals/drive/dungeon-art/city-gate--yolo-01.png",
+      "sha256": "233451f1307584fd3259892832076a93cdee607bba60c6f54653084d83bd0d65",
+      "bytes": 3138503
+    },
+    {
+      "path": "originals/drive/dungeon-art/city-gate--yolo-02.png",
+      "sha256": "3a7418c57d27a906cac5a3ec732192400d543e712cf2005d15164f241f81152f",
+      "bytes": 3087050
+    },
+    {
+      "path": "originals/drive/dungeon-art/cave-entrance--yolo-03.png",
+      "sha256": "078677a42d7fad8e8da9bf317172585b8906a94c8fb61d8b6ab39075c8702718",
+      "bytes": 3292585
+    },
+    {
+      "path": "originals/drive/dungeon-art/cave-entrance--yolo-02.png",
+      "sha256": "5d1f98b065df76ec6b0ce408c4a53b9565f92f9e9ace22925e99fbea3d6591b5",
+      "bytes": 3117974
+    },
+    {
+      "path": "originals/drive/dungeon-art/cave-entrance--yolo-01.png",
+      "sha256": "ed229192b6025c3d0553fac17e35592ec92c9e032b5eb1bb13bd5b0fc02360ce",
+      "bytes": 3095107
+    }
+  ]
+}
