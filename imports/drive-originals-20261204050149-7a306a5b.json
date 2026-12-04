@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-salamander-nymph-a5e-02.png",
+      "sha256": "48a385b756fc68f54ab33b41676ac6778c5f8ee0a3a53dcd950c9e59c3471964",
+      "bytes": 2220180
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sapphire-dragon-wyrmling-a5e-02.png",
+      "sha256": "c91112adbab07628379be013da2a46797fb83818a9e6af6d71dec1847bef8611",
+      "bytes": 2733789
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rusalka-04.png",
+      "sha256": "c7d9dcf2637c8c7cb77444f70d86e4ace0da002e04970ddc0fdbcb6006130f30",
+      "bytes": 2557899
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sapphire-dragon-wyrmling-a5e-03.png",
+      "sha256": "7a087e7e9129c3c7c5de35a9d5e9afc627a1d26c2f4404e87783a8c00a49e566",
+      "bytes": 2608595
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-salamander-nymph-a5e-01.png",
+      "sha256": "94c67ae3b481d3e790fb832b1bf5d75e7ed92fa36ba73e84bc43fdbeb5c8d1d3",
+      "bytes": 2551431
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rusalka-03.png",
+      "sha256": "124db4d59d40e3535aa13c0e492a752ae132bcd844d9c1d02dee55fff0c75961",
+      "bytes": 2589849
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sand-silhouette-01.png",
+      "sha256": "c93f105fce1e58b0bcc1d4e19cd3d3ec3faf1564a65537b6bd4b778bfca985ca",
+      "bytes": 2730542
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rusalka-02.png",
+      "sha256": "c2c466e64630e11bd6588037267823776d778f685d9dd63bb4749513a1f7474d",
+      "bytes": 2529210
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sand-ray-a5e-04.png",
+      "sha256": "c56dcd9e8cd13ff8d6c279743233b67ff05c1f31b8be1cc91b56243cdf56d6c7",
+      "bytes": 2772165
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-salamander-noble-a5e-03.png",
+      "sha256": "98922698f8bc1c00659b5223b4eda3db8ef404247a5fb90ccc2a76cc27b1e93d",
+      "bytes": 2973795
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-salamander-noble-a5e-04.png",
+      "sha256": "ceaf1264bd9bc48220fbf8efb9c8477052b78430db9fb0741d8c86ef73ba87f1",
+      "bytes": 2930943
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sapphire-dragon-wyrmling-a5e-01-correction.png",
+      "sha256": "c365a6bc96b27a5eb0b1e1d9fa02d0905176ce99fd4ac2add3a2a4b5f597df0b",
+      "bytes": 3260315
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sand-ray-a5e-03.png",
+      "sha256": "52ffee6ad93c06a8e88fc5eb8a244120ba3e1b1b0a7434067847c3e2a4066c16",
+      "bytes": 2375385
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rusalka-01.png",
+      "sha256": "38a127651d52bdbaf4a6b009095b8835130f5e0f2f020687438aaaf8fe3da872",
+      "bytes": 2523821
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rum-lord-04.png",
+      "sha256": "659d0f0b7e6b7fd990cf2bfee0cbb62fb14ef844f257b80ec46467dc2d3eb328",
+      "bytes": 2218630
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sap-demon-04.png",
+      "sha256": "d36fc69195206113f9b789e088f877c67c3afd3379f9ea622af3843579a5a3c4",
+      "bytes": 2603952
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-salamander-noble-a5e-01.png",
+      "sha256": "fb6ec5e461ab66c8bafe392ee7a1a4914a5dda83c8b385a3a8a10fa6ab66dfc5",
+      "bytes": 2782179
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sand-ray-a5e-02.png",
+      "sha256": "c7e2281079c76a253ff37a8dd3a7a410a47ab957baae650d77f2f21719ce385b",
+      "bytes": 2838220
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-salamander-noble-a5e-02.png",
+      "sha256": "fd776915113661153f002153e3a7a3c395b9947fef7c7b8fa46b9c85045557aa",
+      "bytes": 2858840
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sap-demon-03.png",
+      "sha256": "afec5f94c9d04691fc1409277b63e1afa990d5243a9409cd0462c012db861322",
+      "bytes": 2614580
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sand-ray-a5e-01.png",
+      "sha256": "c9927e39b8a112ce9a91c67b391b90d06d2b95bd6fce52008f73d60b728e3029",
+      "bytes": 2241731
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sap-demon-02.png",
+      "sha256": "1a902766e465c3701fd8ca1f7432c2bdabec56eaf9e0a18a30d057587c3c8c97",
+      "bytes": 2475387
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rum-lord-03.png",
+      "sha256": "f925e7ec9f9aee52980e8cfc809eac75378ddde86b0b4decec7e8c84994416a5",
+      "bytes": 2238779
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-salamander-04.png",
+      "sha256": "a7ea64b0deaa0956d83dfed91fe009e0c9f09194bddb0bffe3387c30b3c79f30",
+      "bytes": 2696978
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sand-hag-04.png",
+      "sha256": "06d2f98102ef9ee04877ba2c08de607a80b106690d1ecfe01b12fde6549d4af9",
+      "bytes": 2522124
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rum-lord-02.png",
+      "sha256": "5856733dea2e13d49a0d556ae6fab009e4764367fded70c1d9a63ee8da4c44d2",
+      "bytes": 2575545
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-salamander-03.png",
+      "sha256": "4f6fa9b52889e660d026713c32085170ec93ad2b4fbb7f052f26210b2075d7c4",
+      "bytes": 2845258
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rum-lord-01.png",
+      "sha256": "f02c884c3a45d24845fc1b6491fad4b70645eccb671998025d533c0715ffdf97",
+      "bytes": 2203341
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-salamander-02.png",
+      "sha256": "05541bcac1a4dbcb7e082824b06b51840c35e55437ee9427febd11f31fb458f9",
+      "bytes": 2668655
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sap-demon-01-correction.png",
+      "sha256": "d3938b90dd28af9cee5fb0db0104846d7a0d0414587644682f91fa230d41ed56",
+      "bytes": 2506005
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sand-hag-03.png",
+      "sha256": "ccbda0096909c89c2d5a3cef43bd5fa5c4c339f016d9318f0635e0e3cfb9763f",
+      "bytes": 2519407
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sandwyrm-04.png",
+      "sha256": "b642a4f3392528bf0c555921c3d07fcddcebbbbbe6adcfcffcbce47f4afa8c20",
+      "bytes": 2711754
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sand-hag-02.png",
+      "sha256": "e8837ac039d8c63a5382034d1644a30ba6c63cce5cabd2d3b2fae93d38c76fe5",
+      "bytes": 3463549
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rum-gremlin-04.png",
+      "sha256": "bb0b312c62ea96dc618c1f5627ce497ce8c03446c597d316f6def1ce99e6e85d",
+      "bytes": 2505836
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-salamander-01.png",
+      "sha256": "dd6c99f4219fd3fb2db4a5ee37e244e5be4f7c1ce0a18b8918b8b69ef0583b61",
+      "bytes": 2767093
+    }
+  ]
+}
