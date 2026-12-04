@@ -1,0 +1,119 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/thieves-guild--normal-03.png",
+      "sha256": "b9d65479d13e994c707150bf08da12f0124251e9224c58bbd04404322a8090ec",
+      "bytes": 2243189
+    },
+    {
+      "path": "originals/drive/dungeon-art/thieves-guild--normal-02.png",
+      "sha256": "2225c0d26130768efb8f1ddc11b59f4f393025906ed549a5715e97b3c92f9aa0",
+      "bytes": 2312247
+    },
+    {
+      "path": "originals/drive/dungeon-art/throne-room--normal-02.png",
+      "sha256": "524587a0a6faad3adbc8bb24e3366db3dacce2320939874427f56a2dfdd0d0d1",
+      "bytes": 2480151
+    },
+    {
+      "path": "originals/drive/dungeon-art/temple-exterior--normal-04.png",
+      "sha256": "87a179b97800a99bc7b28413c1ef722e835111dccf2800f7e3f1ea8a7db99731",
+      "bytes": 2807645
+    },
+    {
+      "path": "originals/drive/dungeon-art/temple-exterior--normal-02.png",
+      "sha256": "80996226c0e5b3896c73fa619178382cf87961fa5769edd4c8fd09f4726dbdca",
+      "bytes": 2903516
+    },
+    {
+      "path": "originals/drive/dungeon-art/temple-exterior--normal-03.png",
+      "sha256": "cfce2586b4e0b126f46ee90ac1c0c36735d5ebe4d8046800da7bef1ae4907a5d",
+      "bytes": 3161439
+    },
+    {
+      "path": "originals/drive/dungeon-art/swamp--normal-04.png",
+      "sha256": "d8ae8b7db4132facb11d04a7f6397368a5e77b5ea7e1e6a45e40e99526742d5d",
+      "bytes": 3255525
+    },
+    {
+      "path": "originals/drive/dungeon-art/swamp--normal-02.png",
+      "sha256": "9ad3eef8a654f0349a437253e67f50922556f180a126c8952889f6e2254dd23e",
+      "bytes": 3001980
+    },
+    {
+      "path": "originals/drive/dungeon-art/swamp--normal-03.png",
+      "sha256": "8301987ed28237b409c5ee7113992835ac0184773557d4bfaa880b7bace33afe",
+      "bytes": 3418590
+    },
+    {
+      "path": "originals/drive/dungeon-art/stream--normal-04.png",
+      "sha256": "6909ba06008529328bf2d6174ef61159363de8881f6874e9df4545eb8afaadc1",
+      "bytes": 3393181
+    },
+    {
+      "path": "originals/drive/dungeon-art/stream--normal-02.png",
+      "sha256": "18af1fc2123e07109c534cdbf9f60eb860b225a5dba44d2e53c4f60443dc6655",
+      "bytes": 3652174
+    },
+    {
+      "path": "originals/drive/dungeon-art/stream--normal-03.png",
+      "sha256": "184c48567ac26974ea185b7f570504c26122823a94f33eb50aefd1716ef36eb7",
+      "bytes": 3755122
+    },
+    {
+      "path": "originals/drive/dungeon-art/standing-stones--normal-04.png",
+      "sha256": "726319b609c94efc68c7b35981c24fe7a52f41f2ab307929c480c158cfd73742",
+      "bytes": 2852170
+    },
+    {
+      "path": "originals/drive/dungeon-art/standing-stones--normal-03.png",
+      "sha256": "05c937bfeb9629bf8860318ccd83d02c62eb0cdfb6e23e993a020424fade2304",
+      "bytes": 3054096
+    },
+    {
+      "path": "originals/drive/dungeon-art/standing-stones--normal-02.png",
+      "sha256": "557f1d0fdb3623e3e3e64340ea8f1c6b5f928f6f7a0182dd8fa5fa2888924e5e",
+      "bytes": 2962929
+    },
+    {
+      "path": "originals/drive/dungeon-art/stable--normal-04.png",
+      "sha256": "639b7506ea9541d5d1aaeec169ed4e1e748eca4452355a32c24804d3424ee7f3",
+      "bytes": 2850741
+    },
+    {
+      "path": "originals/drive/dungeon-art/stable--normal-03.png",
+      "sha256": "12b419a7d4ba0e0af9d9f2bc5e2024ca913dad176f667e44e50031a4b401715f",
+      "bytes": 3107169
+    },
+    {
+      "path": "originals/drive/dungeon-art/spider-cave--normal-04.png",
+      "sha256": "effd0a0946c939d7ee627d0fc5385a09ea46071dcd60077a3be4f71a8a33c032",
+      "bytes": 2873493
+    },
+    {
+      "path": "originals/drive/dungeon-art/spider-cave--normal-02.png",
+      "sha256": "07dea3914e23ee218e76f3c9200797b249c1d5d457f03b4a8085e1a7849300a1",
+      "bytes": 3376012
+    },
+    {
+      "path": "originals/drive/dungeon-art/stable--normal-02.png",
+      "sha256": "f226fd4d0fdd7a624fc604b0421d339f361a6a144eaa4e984c46fdcd67c16a5d",
+      "bytes": 2873751
+    },
+    {
+      "path": "originals/drive/dungeon-art/snowy-forest--normal-04.png",
+      "sha256": "97b3c559db582c1d2596df824dc4fd74cf28b2fbabe84783a87b77db5cc01239",
+      "bytes": 3499049
+    },
+    {
+      "path": "originals/drive/dungeon-art/spider-cave--normal-03.png",
+      "sha256": "af5919f38e2ab3a01632f0522c7b50e2675a1980e60f3236be70fe4280d056d4",
+      "bytes": 3217469
+    },
+    {
+      "path": "originals/drive/dungeon-art/snowy-forest--normal-03.png",
+      "sha256": "62bcd7b5f2ebeb8bb2676227a65e89bc161de43167c7ac687ed190ec04e3c18b",
+      "bytes": 3443533
+    }
+  ]
+}
