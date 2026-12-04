@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-grindylow-02-correction1.png",
+      "sha256": "7576e64c7d7922784db17c8fc11ba99b388d397d47f074268a740893d98938c9",
+      "bytes": 2602214
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-grindylow-01.png",
+      "sha256": "6a609e94a8bbb5ebcf1caef1b29737aee1fdae7f51fcdda84dc619f0249d2c3c",
+      "bytes": 2573058
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-grick-03.png",
+      "sha256": "452cb325d03d6019fb69c6078a184b0232e36882c9c84f676939272db6f69515",
+      "bytes": 2663787
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-grick-04-correction1.png",
+      "sha256": "8eb84d7a61e7b912ddff73e09a3e80d61cdb8cf7054bad3d41b3c4f2bafebfbf",
+      "bytes": 2414348
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-grick-02.png",
+      "sha256": "53452bf10bdea6dba9346aca835f849c212674cc7052f3ab33ee20515bcbb836",
+      "bytes": 2542016
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-grick-01.png",
+      "sha256": "9bfdbc12290e85d1e0f583f85b8618bfc8523f2db17e8bda9724bb5dd6bdc9d3",
+      "bytes": 2618025
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-godslayer-03.png",
+      "sha256": "66028413f96c5d0995959f5fa68bfa872767f9b653db8c7131eae829d1cdbbc1",
+      "bytes": 2788802
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-godslayer-04.png",
+      "sha256": "b17cd9325983b500a109aa3baa07974614f573b12227b2bccefa1c3f4cf919cd",
+      "bytes": 2856485
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-godslayer-02.png",
+      "sha256": "8ae70ae6c1e0fea540296c0b9602fc318833f70ac933c0f7e831575ef182c57a",
+      "bytes": 2991201
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-godslayer-01-correction1.png",
+      "sha256": "803d7440355ded2089b18cacea3e4fdae595b08424bb36ceb1a6136f9d57e1ed",
+      "bytes": 2925385
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-giant-honey-bee-04-correction1.png",
+      "sha256": "61ac5732bca54a657128519aa8c939fce4d1df65b48aa065330e92c996c4f69c",
+      "bytes": 2578508
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-giant-honey-bee-02.png",
+      "sha256": "40b703b38552342305b22785b58fa70fdfbbcbfce5db315bed200d35e26bf2f3",
+      "bytes": 2753635
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-giant-honey-bee-01.png",
+      "sha256": "abdbfacdd1dc6745f548fe3c423ce0aff29db6bb106b195e295f111ca1ac5bec",
+      "bytes": 2587245
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ghost-dwarf-04.png",
+      "sha256": "979a34cc365f2bd7d1391c547a2b03490e473d742defbe15a3af251064f1eb71",
+      "bytes": 2588359
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ghost-dwarf-03.png",
+      "sha256": "118407e2850efc9066cb1165c25c3b8a60d696bc6b9e7a258684ee6caba8e5be",
+      "bytes": 2613215
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ghost-dwarf-02.png",
+      "sha256": "6767e8001f38220231dc176ecb036d582d893a0ad9db1684f515c2d151a85df3",
+      "bytes": 2789625
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ghost-dwarf-01.png",
+      "sha256": "cceea804984a4a28b93fadf7230e07a2bbe9b2ca123a783e3d869bcd60323356",
+      "bytes": 2744565
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-fragrant-one-04.png",
+      "sha256": "7d1573e6734bcb032dd484b8cc214308586715e7cdebf8a4998765c51dc7198e",
+      "bytes": 2371971
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-fragrant-one-03-correction1.png",
+      "sha256": "56f1dc933ae4596a3931f2ed821e0d8635fbd005670eb77585c25ea5ad3d3abc",
+      "bytes": 2305159
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-fragrant-one-02.png",
+      "sha256": "0e25323ec35f0de84a36ecd5f47cb1ac71905d132b2b9f2c06a54874cc34002f",
+      "bytes": 2268596
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-fragrant-one-01.png",
+      "sha256": "29127d61b08733480b893aae9a65f782d1b34732d48ea57248bd2605d1318edb",
+      "bytes": 2356789
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-forgotten-regent-04.png",
+      "sha256": "47fc3796fbaceb8be2c59990f91a3f19456bac08c68593229a7474d091a361a0",
+      "bytes": 2925323
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-forgotten-regent-03.png",
+      "sha256": "f95fe2044f918d179f94f8e0a5996c7449bb2845b43a3c94527b849181ec6824",
+      "bytes": 2854352
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-forgotten-regent-02.png",
+      "sha256": "524d8abbe2028779ac9deae5edf2ea19b4fec184f6eb0abc7aab0b6b49c5824f",
+      "bytes": 3281147
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-forgotten-regent-01.png",
+      "sha256": "c8cee88555c326625adbe3c1364f81c1fa0048462b4f511c71a72b8b6f8d2be6",
+      "bytes": 3130159
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-felid-dragon-04.png",
+      "sha256": "cf89024c32a93a94443d272fcc797f4d168df913972fc9ef2db531dde8c7fc21",
+      "bytes": 2692999
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-felid-dragon-03-correction1.png",
+      "sha256": "e8de631c823cab90f373f26dab6d021a3ee4d8a68ffdd5255111147657b59024",
+      "bytes": 2543143
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-felid-dragon-02.png",
+      "sha256": "825ad369fd71ac8b559e9a49afd9c4d9c26f8e348e09d0a7ec2b32e6df93647c",
+      "bytes": 2974184
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-felid-dragon-01.png",
+      "sha256": "4880e355f462fe2953fa43fcf269f70310a1b045ec89d12d15c9c66bc4b5f59f",
+      "bytes": 3039397
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-dire-tyrannosaurus-rex-a5e-04.png",
+      "sha256": "eb73ac12416f8a5c1c7f5864def6d789f424f3d96d66e5e139d8a26f64fb02b1",
+      "bytes": 2784115
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-dire-tyrannosaurus-rex-a5e-03.png",
+      "sha256": "ff9bfd17330429c36e3cec3d3c41d24b95115e6b5e4d63a617fb1fbf5a101796",
+      "bytes": 2906139
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-dire-tyrannosaurus-rex-a5e-01.png",
+      "sha256": "c89dbbf11bea19d17218901d2176b444488e412bcf130b086c37fc3cd0c79f74",
+      "bytes": 3249943
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-dire-tyrannosaurus-rex-a5e-02.png",
+      "sha256": "f234ae82f565693888d7d3f6bdb6322e8448f8b879bc1ea5ba945206efc3a9fd",
+      "bytes": 3112989
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-dau-03.png",
+      "sha256": "50c54fc6e200afca1522275671c2a8372c498d2beaac91c9b8200f96577f1190",
+      "bytes": 2288114
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-dau-04.png",
+      "sha256": "be525c7afdbb9ecd35c8b7242d71fc1207cbf38f46d4d69dede8bda07661937c",
+      "bytes": 2404912
+    }
+  ]
+}
