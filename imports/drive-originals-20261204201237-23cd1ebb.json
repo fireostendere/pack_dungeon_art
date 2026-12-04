@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/shadow-forest--normal-01.png",
+      "sha256": "6c434d1111f929954eb0de7e22920de6842b520b0ef7bfffab2b28c9b317a500",
+      "bytes": 2740880
+    },
+    {
+      "path": "originals/drive/dungeon-art/observatory--normal-01.png",
+      "sha256": "e2786efac84dea17b0e9d16f5f930d15a58541b0700252198b0e9f883218b935",
+      "bytes": 2637023
+    },
+    {
+      "path": "originals/drive/dungeon-art/nomad-camp--normal-01.png",
+      "sha256": "7a160dd69ef9e0ee3e87682e541fb17681c537875645562123ce9aab3ccbaacb",
+      "bytes": 3156415
+    },
+    {
+      "path": "originals/drive/dungeon-art/quarry--normal-01.png",
+      "sha256": "89c2f027ee04e0dfa39c58c04c67ccfe2dc2f02da31202068ae0e46c708051c8",
+      "bytes": 3418370
+    },
+    {
+      "path": "originals/drive/dungeon-art/orc-settlement--normal-01.png",
+      "sha256": "7d62bab296f38a81b5a61a8d97bcded225b01071a3c847868f3d8c8422cdb33a",
+      "bytes": 2945675
+    },
+    {
+      "path": "originals/drive/dungeon-art/pilgrimage-site--normal-01.png",
+      "sha256": "05ad2c88500002c50341792ed98cc85730d3d63fa52579ee61f00dcb238aff1f",
+      "bytes": 3400568
+    },
+    {
+      "path": "originals/drive/dungeon-art/ranger-outpost--normal-01.png",
+      "sha256": "67a28c829f267f77532091e36f6a9b7a61367acaa149125d0cf2c5114de07d36",
+      "bytes": 3586502
+    },
+    {
+      "path": "originals/drive/dungeon-art/noble-bedroom--normal-01.png",
+      "sha256": "705ff4766bf6ed51cf7c3a43a0c23248f016222e6f475a586ffde9b9660fdaa5",
+      "bytes": 2666525
+    },
+    {
+      "path": "originals/drive/dungeon-art/moor--normal-01.png",
+      "sha256": "901726cf9d0692c9925f070f0c89f8e67f649f06871413587814af270fc10795",
+      "bytes": 3054406
+    },
+    {
+      "path": "originals/drive/dungeon-art/mountain-peak--normal-01.png",
+      "sha256": "4f869a827ed13a59e09999097919c5bf64a2177ff273601d0b2bfbd8feb427d1",
+      "bytes": 2875109
+    },
+    {
+      "path": "originals/drive/dungeon-art/monastery--normal-01.png",
+      "sha256": "513ef8ea4c25531bd169e680f71cd881efd3354466f4a6a6669a868635e66422",
+      "bytes": 2496508
+    },
+    {
+      "path": "originals/drive/dungeon-art/lost-civilization-ruins--normal-01.png",
+      "sha256": "fe5d41cba2bc49c7e4c87a8c970593ffc7d609c2b974c1b5fd295d26d270c40f",
+      "bytes": 3283112
+    }
+  ]
+}
