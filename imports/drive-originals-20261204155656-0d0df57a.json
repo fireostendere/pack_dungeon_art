@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/ruined-city--normal-02.png",
+      "sha256": "bbe5c422dad57e8e7f6215445d600a98db232098b9e746c3c389a0995e144f8b",
+      "bytes": 3202405
+    },
+    {
+      "path": "originals/drive/dungeon-art/royal-tomb--normal-04.png",
+      "sha256": "8a63180b65f3444feb4ad6f272a2d46160ee365d2e9d5d45e88e3fa4d8c96e58",
+      "bytes": 2340143
+    },
+    {
+      "path": "originals/drive/dungeon-art/royal-tomb--normal-03.png",
+      "sha256": "c00181ff050a43cbdbd435f76dfdfa70c84818e12f50a506e597e7082d37541b",
+      "bytes": 2545556
+    },
+    {
+      "path": "originals/drive/dungeon-art/royal-tomb--normal-02.png",
+      "sha256": "6042b7c4beced3a2620b396dffca7c9c657d114e4f9b73aec69bd32f1898c8fd",
+      "bytes": 2341760
+    },
+    {
+      "path": "originals/drive/dungeon-art/roadside-waystation--normal-03.png",
+      "sha256": "683c0b9a1a84e8c051043a47297b7b61731f6665edc2a60075519893f70081aa",
+      "bytes": 3294658
+    },
+    {
+      "path": "originals/drive/dungeon-art/roadside-waystation--normal-04.png",
+      "sha256": "10bba214682b8405d3826d082a87956e979fadab4aef6f4d753b707ee3d3d328",
+      "bytes": 3261486
+    },
+    {
+      "path": "originals/drive/dungeon-art/river-ford--normal-04.png",
+      "sha256": "e0a800bb5ec94efe2239535aa3b1d44c795394de563705b0e59741b0c09a285b",
+      "bytes": 3636561
+    },
+    {
+      "path": "originals/drive/dungeon-art/roadside-waystation--normal-02.png",
+      "sha256": "963c35d54ec4a851003d73042782930a13f553ea20e085d72447f3ddbaf9b1d0",
+      "bytes": 3528301
+    },
+    {
+      "path": "originals/drive/dungeon-art/ritual-chamber--normal-04.png",
+      "sha256": "5293dc91cfdf7fc0dcba2019ecd362b98c08cce02e82dbc6fb9602bf6ac2f37c",
+      "bytes": 2220405
+    },
+    {
+      "path": "originals/drive/dungeon-art/river-ford--normal-03.png",
+      "sha256": "8fbaf1fad03a7cc0b739c6fc34e0fc12aa4f8f61cc668a7d2f70dba453ad08b0",
+      "bytes": 3562432
+    },
+    {
+      "path": "originals/drive/dungeon-art/ritual-chamber--normal-03.png",
+      "sha256": "8effae9a2de3f1918bb8dc9986f9a7fee4f4a4394c096d32179b7c637c4e6159",
+      "bytes": 2585793
+    },
+    {
+      "path": "originals/drive/dungeon-art/river-ford--normal-02.png",
+      "sha256": "77d1f4fad00ba5134a77b6d43c09687321adbf1454dec6e8ecced997961e021a",
+      "bytes": 3528011
+    }
+  ]
+}
