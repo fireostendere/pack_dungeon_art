@@ -1,0 +1,124 @@
+{
+  "images": [
+    {
+      "path": "archive-art/drive/0e5a9f9cc5c4/publication/creatures/originals/shrieker/04.png",
+      "sha256": "73583ed6d16e2c66e416d375ce81ff7a566851533f6457f58e0954c31a2f013d",
+      "bytes": 2851725
+    },
+    {
+      "path": "archive-art/drive/d45b00f07f33/originals/back-alley/normal-01.png",
+      "sha256": "016c8b59152b712df5eac524f29df354bcee5ec586bd55aca9967e5b6f8844b9",
+      "bytes": 2849799
+    },
+    {
+      "path": "archive-art/drive/b7cacd20c247/publication/creatures/originals/plesiosaurus/04.png",
+      "sha256": "4d7f2e8a1340b57eefd936bb66b63ad4760bdce115688591e8cf988941903f1c",
+      "bytes": 2850942
+    },
+    {
+      "path": "archive-art/drive/b9faa83beeb1/originals/beach/normal-01.png",
+      "sha256": "72cb4e27e43f090c1edf20404fef061eae2f149a1b3cdb3cf557e78989bceaad",
+      "bytes": 2851637
+    },
+    {
+      "path": "archive-art/drive/1c43d87c60c0/publication/creatures/originals/winter-wolf/03.png",
+      "sha256": "826c2fedb1f9a02443934c65ddaf0d06cea39a5075dfea08168eedf4d5254990",
+      "bytes": 2868211
+    },
+    {
+      "path": "archive-art/drive/ebe60ef73fa7/publication/creatures/originals/satyr/02.png",
+      "sha256": "08e487ea9fef7ebd056cbc467bcb8842d2dd3a7b7ee3c7728337cc3604900085",
+      "bytes": 2858943
+    },
+    {
+      "path": "archive-art/drive/b624de4ae5f6/publication/creatures/originals/tyrannosaurus-rex/02.png",
+      "sha256": "8826faf052f8406a8c221538bd4557a7d52529c2ee79fed1309b3b86c10f4d52",
+      "bytes": 2869169
+    },
+    {
+      "path": "archive-art/drive/4bb2df7ace84/originals/harbor/normal-01.png",
+      "sha256": "cd9e30c29e236668af27fc551f1c52559576001f9a1688b9c0ac084115cfb400",
+      "bytes": 2861710
+    },
+    {
+      "path": "archive-art/drive/fc966ad36941/originals/01.png",
+      "sha256": "d19236ab9d7de0ebe57c95a6eecf8026fbfa0ac2dde8d6186414b9f9983315dc",
+      "bytes": 2872891
+    },
+    {
+      "path": "archive-art/drive/de9dd6be4966/publication/creatures/originals/warhorse/01.png",
+      "sha256": "0bdf2e5fc83c74e53ee76c2a68b07d103fcc8520a20312a8fc0bb83c5ee46622",
+      "bytes": 2881518
+    },
+    {
+      "path": "archive-art/drive/9966453748e3/publication/creatures/originals/plesiosaurus/01.png",
+      "sha256": "13ff75d48068dfccb26095c0833aac46277f236cd92497dd24d46952685fca2b",
+      "bytes": 2880793
+    },
+    {
+      "path": "archive-art/drive/5592b90df752/publication/creatures/originals/white-dragon-wyrmling/lineage/02-rejected.png",
+      "sha256": "0987597ce84e16f6e50bb02c6a9ef61aae8dafedb8092e019fdd4f4d70ca5e0f",
+      "bytes": 2877645
+    },
+    {
+      "path": "archive-art/drive/f68a7a6dbb61/publication/creatures/originals/purple-worm/04.png",
+      "sha256": "3d3521dbb815ce199935b66cf3abecb3b55cbb3d2b8e9dd6e81e25740e1851c6",
+      "bytes": 2881964
+    },
+    {
+      "path": "archive-art/drive/c589c9443be8/originals/city-rooftops/normal-01.png",
+      "sha256": "0b6cafeb201da4dcd9877b3f5cf2f310895d44c6a69b228cce77756da4b22c92",
+      "bytes": 2890726
+    },
+    {
+      "path": "archive-art/drive/d518618e9e24/originals/apothecary/normal-01.png",
+      "sha256": "cf5419932b6612a8127e72dbd1f94b25598b2a1d6dc75ba68d488d3c77b1b389",
+      "bytes": 2886503
+    },
+    {
+      "path": "archive-art/drive/fdd541c385ab/publication/creatures/originals/shrieker/01.png",
+      "sha256": "bd5d9890f17b18c8e164b5ea915fcb2660246220a34571e8244dd2dae3c13fec",
+      "bytes": 2889264
+    },
+    {
+      "path": "archive-art/drive/70b686930d8a/publication/creatures/originals/plesiosaurus/03.png",
+      "sha256": "d179586a3c076a90abddedfd9d9049f31242bf952bb356768a3119412232c131",
+      "bytes": 2903930
+    },
+    {
+      "path": "archive-art/drive/257bb5db1502/originals/01.png",
+      "sha256": "b5c52d9ab3a1aa50378e2c9aa2664a1ab8c6cb1b446451caddf297eaebe89cb2",
+      "bytes": 2898100
+    },
+    {
+      "path": "archive-art/drive/0e7037a8e408/publication/creatures/originals/rhinoceros/04.png",
+      "sha256": "6caeba8f7f665a8395eb5eaf69752f9d799c0f1894a131d260c4710a20c85d5f",
+      "bytes": 2893964
+    },
+    {
+      "path": "archive-art/drive/ad0714b25a86/publication/creatures/corrections/rust-monster/03/03-original-rejected.png",
+      "sha256": "f2cd2924961f300b86289ada2664f6419af65dd6299ede2bf622bf3371cf2b39",
+      "bytes": 2914330
+    },
+    {
+      "path": "archive-art/drive/350ccfc357ad/publication/creatures/originals/wyvern/01.png",
+      "sha256": "473c897a4de0201908516fb91ef151be4c9a595dd52be1ae325302b507541d03",
+      "bytes": 2915292
+    },
+    {
+      "path": "archive-art/drive/5aef609d8398/originals/ghost-town/normal-01.png",
+      "sha256": "88cc3b8a012bddeb4e63e8f0b48c77a312638dfefe4ec1987594ed0d72fc80b0",
+      "bytes": 2917730
+    },
+    {
+      "path": "archive-art/drive/31049e9e352e/originals/03.png",
+      "sha256": "fd9ebd439b3070b28f285dfd38129c0a428c1b66325fd738d1705c8ea8a73ee2",
+      "bytes": 2918218
+    },
+    {
+      "path": "archive-art/drive/b7b110e5246b/originals/fortress-wall/normal-01.png",
+      "sha256": "e5b07ac7b88c04e83c2e2d305defc27f05e7e0f74591e46a417fd484df2a4eac",
+      "bytes": 2918396
+    }
+  ]
+}
