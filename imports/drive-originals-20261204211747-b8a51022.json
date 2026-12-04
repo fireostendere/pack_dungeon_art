@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/wicked-skull--03.png",
+      "sha256": "c4c79c1f1008700276652f9e3b1704182c3db35de8fd0ae3745584b096f263fa",
+      "bytes": 2309216
+    },
+    {
+      "path": "originals/drive/dungeon-art/wicked-skull--04.png",
+      "sha256": "08ef6551741406ec04c2489dc3a648acc65568fbdb5fd42275fe99d35f6e44d1",
+      "bytes": 2486645
+    },
+    {
+      "path": "originals/drive/dungeon-art/stable--normal-01.png",
+      "sha256": "6c34fc4e521902a7cd74813b24334017eddf3601f7b0b64876dbbead33e582b6",
+      "bytes": 2867928
+    },
+    {
+      "path": "originals/drive/dungeon-art/standing-stones--normal-01.png",
+      "sha256": "0de0163757282c6dd00c90141db41564c5aeb920b04a9b3737f14bd2be8c5593",
+      "bytes": 2998416
+    },
+    {
+      "path": "originals/drive/dungeon-art/temple-exterior--normal-01.png",
+      "sha256": "4289ad68db7bd7b0d30614401f356dd8e457e119725c4f6805387479826e38f4",
+      "bytes": 3068245
+    },
+    {
+      "path": "originals/drive/dungeon-art/stream--normal-01.png",
+      "sha256": "fb144d3ac76811327acc8d2ed82925c4a352bce222aef454e7663de78b6000f7",
+      "bytes": 3600925
+    },
+    {
+      "path": "originals/drive/dungeon-art/swamp--normal-01.png",
+      "sha256": "2f54390d5c5fee4b52d6eeaab253bce1a9c54d86993da2e29be84b54ef88d3e6",
+      "bytes": 3600226
+    },
+    {
+      "path": "originals/drive/dungeon-art/shadow-of-death--03.png",
+      "sha256": "4c7db60132bf18f371bf329055d0b63a4580701aba3fba40c236481fa72139d0",
+      "bytes": 2290765
+    },
+    {
+      "path": "originals/drive/dungeon-art/shadow-of-death--01.png",
+      "sha256": "10ebd26d1f0252660d84638f8e59e4cfdcb9104a816b34c4b03c8eb493e4e568",
+      "bytes": 2502264
+    },
+    {
+      "path": "originals/drive/dungeon-art/shadow-of-death--02.png",
+      "sha256": "67e4077b174d4989ee9398fcdace2b787af87fd5072a5442bcb3453e23c203cf",
+      "bytes": 2456594
+    },
+    {
+      "path": "originals/drive/dungeon-art/shadow-of-death--04.png",
+      "sha256": "d3abef09c47b31a9744a4bba007b60085d32f37de1fbd1f980b3cdac0913f17a",
+      "bytes": 2216837
+    },
+    {
+      "path": "originals/drive/dungeon-art/wicked-skull--01.png",
+      "sha256": "0377bee17f2d08504ff051d2e7d099e08df7402a6803e414db904af1c70f1e57",
+      "bytes": 2529846
+    }
+  ]
+}
