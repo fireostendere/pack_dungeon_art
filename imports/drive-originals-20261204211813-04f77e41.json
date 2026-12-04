@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/offal-walker-03.png",
+      "sha256": "79344d8888f10e6743745709b638f23561cc1edb6e232ddd21e21b5e52552d22",
+      "bytes": 2624597
+    },
+    {
+      "path": "originals/drive/dungeon-art/offal-walker-02.png",
+      "sha256": "0bb70adfcfd24bce32bc77c9c5f34419fbafcef47e1fd0f1b6c73f4e8bfaae6d",
+      "bytes": 2719962
+    },
+    {
+      "path": "originals/drive/dungeon-art/offal-walker-01.png",
+      "sha256": "0f9c86b37f46fd45d8d51376eb85735760884cb4fa1f5053f3b651f37a57d020",
+      "bytes": 2488396
+    },
+    {
+      "path": "originals/drive/dungeon-art/oculo-swarm-04.png",
+      "sha256": "644adbc3b92949f9ab73f6bb79beb419f1c4a77e36db8a7db9299f9e4f57d16c",
+      "bytes": 2530916
+    },
+    {
+      "path": "originals/drive/dungeon-art/oculo-swarm-01.png",
+      "sha256": "f8ad825235796c267726583372548e935c73f6aeb35d0fc25fd035d5d464b6b8",
+      "bytes": 2705576
+    },
+    {
+      "path": "originals/drive/dungeon-art/oculo-swarm-02.png",
+      "sha256": "060d956b90f69a4fa168be54653c7b255bfa8c15a6e5d301c99ce7bf1589b882",
+      "bytes": 2066642
+    },
+    {
+      "path": "originals/drive/dungeon-art/oculo-swarm-03.png",
+      "sha256": "3c74e1f18273a1e82d48d768d1e2d654bf21d750e5a5003e967e55ce4e35c7eb",
+      "bytes": 2722545
+    },
+    {
+      "path": "originals/drive/dungeon-art/octopus_giant_bf-04.png",
+      "sha256": "5846a57865437c9bd184a327906b7e88193d334742aa18e40bab16cee4db4727",
+      "bytes": 3073689
+    },
+    {
+      "path": "originals/drive/dungeon-art/octopus_giant_bf-03.png",
+      "sha256": "1fd13c8e8367ffc80fb9575fed3b272b72d190c08eba408fd7752fb5c58bb639",
+      "bytes": 2706140
+    },
+    {
+      "path": "originals/drive/dungeon-art/octopus_giant_bf-02.png",
+      "sha256": "a0e70bf79a6c54b1cb22f5c9fb816d22937ae2fbf954793b6e937968438fc43c",
+      "bytes": 2946633
+    },
+    {
+      "path": "originals/drive/dungeon-art/octopus-03.png",
+      "sha256": "faa9954ca0168803740dc535dd437ccdaf56f7674a8af9daf4da26256088f4d7",
+      "bytes": 2545957
+    },
+    {
+      "path": "originals/drive/dungeon-art/octopus_giant_bf-01.png",
+      "sha256": "c796fe9f1a12261e65c7baa611bb84da39b8d2b8d03200ee23e10ffe1fa3b1a9",
+      "bytes": 3156769
+    }
+  ]
+}
