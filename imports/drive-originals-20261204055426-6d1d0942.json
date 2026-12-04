@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-revilock-a5e-04.png",
+      "sha256": "13257dd5e1a8b6a68edc93893c4d5560da93ff04729dedd10eb7563e2c8cb8dc",
+      "bytes": 2300398
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rattok-03.png",
+      "sha256": "d3df72cfb9f60834dfa30b17d9b4c51897e92f14ed3dd056514ca7ee72202e9b",
+      "bytes": 2382594
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rakshasa-servitor-01.png",
+      "sha256": "6930b1260a2b9b284d794295f3669dff8de726144975c2090b749803ae3ab138",
+      "bytes": 2299003
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ratatosk-02.png",
+      "sha256": "a9ebc6cc42d71d148a315a693c8ed936be331d2355dd5d48e73fe283898d84bb",
+      "bytes": 2826012
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-red-hag-01.png",
+      "sha256": "4e1c2b8bb072e1222937eaf43beac4097c01d4f4f5360d0aa495f15e5e99ae16",
+      "bytes": 2637906
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rattok-02.png",
+      "sha256": "2e141305918292d86ac2107657a5527cece76f10ac0b1744b78627034687235c",
+      "bytes": 2897941
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ratatosk-01.png",
+      "sha256": "2afec2ba4cb7b966077ea952637cf0e72992249f3f46ae7ec981d125618bc4d5",
+      "bytes": 2899274
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rakshasa-pustakam-02.png",
+      "sha256": "8d10c961eac76114d63e8fdc4746a4c185c77d9b46fd5cadb0ae689f87c5241a",
+      "bytes": 2451395
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-red-dragon-wyrmling-04.png",
+      "sha256": "1eeb8295625bbb7830b54283374244cdf51c7819ad0ef1aa0d6a0283676f16aa",
+      "bytes": 2849136
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rat_giant_bf-04.png",
+      "sha256": "4a94adc804e2b8c01c2ccbdc9b11c9f18c34c6feeb7037f8039880fa683b29ee",
+      "bytes": 2526055
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rattok-01.png",
+      "sha256": "7a8470e361b8cfbb5868f73f6683230019da84b4b0d0f8db3a8858a56ed53d07",
+      "bytes": 2522705
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rakshasa-pustakam-01-correction.png",
+      "sha256": "ed9225b18a4e3f83d222c879337cdcfc9b1e808685dfc995f99b355f8d27b0c2",
+      "bytes": 1957025
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-red-dragon-wyrmling-03.png",
+      "sha256": "3c51bd9028d9264027d42f993b3df13116d265db28e73b638ee8ca80c881bdc3",
+      "bytes": 2517717
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ratfolk-warlock-04.png",
+      "sha256": "c6bf6dd2844162649a19cf808a087b0fd8a17e88e197f031f226af570d784b96",
+      "bytes": 2239900
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rat_giant_bf-03.png",
+      "sha256": "563ad3f9dfb1d4597aca68ec9af274f4203bc2c591cb5d1ab2a1091981f32b85",
+      "bytes": 2426473
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rakshasa-myrmidon-04.png",
+      "sha256": "aef2eae71025097378fedb216b70bd5577d74671ba22fefcf650f63b664a0819",
+      "bytes": 2412671
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-red-dragon-wyrmling-02.png",
+      "sha256": "0793ff49a254e72b77a14841eab2285f3a4f013e674c9a7f6997bd379b8484e6",
+      "bytes": 2507767
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rat_giant_bf-02.png",
+      "sha256": "defd2afa5e787bfa522275c3a1fb1474700d8ba602c2ee60200829ab8202a83d",
+      "bytes": 2474848
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ratfolk-warlock-03.png",
+      "sha256": "7148b4a8384d9504706e19b822694ffcd4c2aaaf2a30e5d0c9fe30120939b48f",
+      "bytes": 2438100
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-red-dragon-wyrmling-01.png",
+      "sha256": "65c4d1c4be57798a80944d7a7daf999bb7d76c811a04c7a6c7493f005d141b21",
+      "bytes": 2745457
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rakshasa-myrmidon-03.png",
+      "sha256": "0b6464fc0c2e55a246383087ccccdda3d8ed8e3598e37e8a95d52c655007a8d7",
+      "bytes": 2335521
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rat_giant_bf-01.png",
+      "sha256": "9e4074d995d0213b0fee13aa2d40a5fc33f8b2fb7c5258ed432d3c850541ca4b",
+      "bytes": 2625638
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ratfolk-warlock-02.png",
+      "sha256": "76a9134275bda14dda8723b42c741d189f82094ba482c9249b83f90d39fb0495",
+      "bytes": 2521565
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rakshasa-myrmidon-02-correction.png",
+      "sha256": "0f7d788248a70f9710d4519230d38f10014db46b6733ad498b58752ac1a056ec",
+      "bytes": 2736567
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-razorleaf-04.png",
+      "sha256": "55df6f043f6dccb5c42e6415b85ac3c1a4d2fd40457822ef824992c7e5810409",
+      "bytes": 2341006
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ratfolk-warlock-01.png",
+      "sha256": "c24a4dc84a95775369e29327792570274743f7529db44871796d765b15234223",
+      "bytes": 2395166
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-raptor-a5e-04.png",
+      "sha256": "bdd23d378b4380d6787854b5b9a420b8221fe5476d962a2e7824261ec3b65567",
+      "bytes": 2535958
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rakshasa-myrmidon-01.png",
+      "sha256": "12defc08136fa5f53933adb8e44ce62feef7ae5bcdec5874c8db37422cda8503",
+      "bytes": 2447677
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-razorleaf-03.png",
+      "sha256": "ad016b876fe90635c6a75300df7b1070e8a2f5095a962e5d75c5f105d032b33f",
+      "bytes": 2407977
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-raptor-a5e-03-correction.png",
+      "sha256": "c5d98dc806f94d409cdcc2dd2a04fab4960f9746807a2993efa2faf348e359e7",
+      "bytes": 2821544
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rakshasa-04-correction.png",
+      "sha256": "710d2ceec228b4ffc0cf7126ffc70c92b6bdaf2d59b7d8e56b24ae4cd3412e46",
+      "bytes": 2001238
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ratfolk-rogue-04.png",
+      "sha256": "fb00e8c00b1eef4fabe44ca4f8311ba49785cf0111bd8ab93bd06a1d3d9b0902",
+      "bytes": 2375632
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-razorleaf-02.png",
+      "sha256": "dcd5e974acfb6f1be95d1b64f54116ac3b475a6af7a147c0489ceceeffeb6bee",
+      "bytes": 2615021
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-raptor-a5e-02.png",
+      "sha256": "feea48a4c7b6365e0b5372cefdb26a687c2003dcd44c1279ababdc56f8ef8100",
+      "bytes": 2651353
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rakshasa-03.png",
+      "sha256": "9ea9b90f4b86f1c8275fe223c13ac47fbb559523f0d722d74250db7f2e29c9fc",
+      "bytes": 2099180
+    }
+  ]
+}
