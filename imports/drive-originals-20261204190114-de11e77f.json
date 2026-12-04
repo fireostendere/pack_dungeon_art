@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/city-market--normal-09.png",
+      "sha256": "b51f484759f1f7f9c0191d362e5f97bbbbdea21eaf4a8d879142a262833e4226",
+      "bytes": 3204729
+    },
+    {
+      "path": "originals/drive/dungeon-art/city-market--normal-08.png",
+      "sha256": "c1036aff44a8a20cca6cbeba6c6c55feaaa8e03e73b77f056be1a501d703d284",
+      "bytes": 3064150
+    },
+    {
+      "path": "originals/drive/dungeon-art/city-market--normal-07.png",
+      "sha256": "0a1afc342fd43732f44c062943aba230cb76d45155db583af2c7d0219c6038cc",
+      "bytes": 3256625
+    },
+    {
+      "path": "originals/drive/dungeon-art/city-market--normal-06.png",
+      "sha256": "ec7b19d04650ac5f8f6fead6376d2309e6910450e52f128f8982828192216a74",
+      "bytes": 2821571
+    },
+    {
+      "path": "originals/drive/dungeon-art/city-market--normal-05.png",
+      "sha256": "cb50333603c51b46c62821d4116c6133fe551b22975c2b1f77404521545854b3",
+      "bytes": 3236553
+    },
+    {
+      "path": "originals/drive/dungeon-art/city-market--normal-04.png",
+      "sha256": "a24807ba41213640bd48f6beb5db8229b63295e895c8a67fe86bc7d48e5c8120",
+      "bytes": 2921208
+    },
+    {
+      "path": "originals/drive/dungeon-art/city-market--normal-03.png",
+      "sha256": "d7c65ee23e683aa3929e392536b121037740a8c56f06ef5dbcf36b47299cd69a",
+      "bytes": 3175061
+    },
+    {
+      "path": "originals/drive/dungeon-art/campsite--normal-10.png",
+      "sha256": "b70e4cf54d565c417678843dac38c5798a57f6cbe28972cf7d2bed7e994f2fc9",
+      "bytes": 2800242
+    },
+    {
+      "path": "originals/drive/dungeon-art/city-market--normal-02.png",
+      "sha256": "8bdeb484e79ba20b2092af80d7a0b36fa9d114e4659273c35035d8657540d3a6",
+      "bytes": 3138916
+    },
+    {
+      "path": "originals/drive/dungeon-art/campsite--normal-09.png",
+      "sha256": "acd782d3d81497229b00095d7589fb8b9ddded22eb41342e85ef94be0eddd714",
+      "bytes": 2962727
+    },
+    {
+      "path": "originals/drive/dungeon-art/campsite--normal-08.png",
+      "sha256": "a3d0a0e1b2d11dd611c0d8b95650da764f6e2071f0ab0edb8c499000be70b764",
+      "bytes": 2797729
+    },
+    {
+      "path": "originals/drive/dungeon-art/campsite--normal-07.png",
+      "sha256": "a5f0aaf134b192cbee90129ae97b31036e2dc338b4de126ba157a8b74b6ca245",
+      "bytes": 3000872
+    }
+  ]
+}
