@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-scitalis-04.png",
+      "sha256": "a4c0f6479a99e40ea721967b39e9a549d175bbbecdf3d3a7b4949516a3ce8a74",
+      "bytes": 3063857
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-serpentfolk-of-yig-04.png",
+      "sha256": "1b95d8d719543aee7ba2cd92fe2bb033f9383531eaf876b682e8446843f4b247",
+      "bytes": 2255604
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sea-hag-03.png",
+      "sha256": "569167c749f3cfbbbf6ffd5a2fbf8493d035ee191f50b341d030d5b132444b95",
+      "bytes": 2895685
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scitalis-03.png",
+      "sha256": "45f84013b1b50b9c8a9ad43258af2fc6c490683fcf3ba81bab1b1fc337715882",
+      "bytes": 3517599
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scarab-ruin-02.png",
+      "sha256": "6fbe6bdf9e1e7465e2538522faa75dd7a358419e130f7a36db3ed31208687ca1",
+      "bytes": 2706385
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-serpentfolk-of-yig-03.png",
+      "sha256": "6f64bd064bafbd1eba991743444c7e21b644a57a65624ac9a68a406a0ad4e28e",
+      "bytes": 2269147
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sazakan-04.png",
+      "sha256": "158283b428983d900e03a151c69e5b9d2770d041c3237c80bb0450163e60726c",
+      "bytes": 2707321
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sea-hag-02.png",
+      "sha256": "c11bc652ebb507d98d331e65752239c8311ac0a6086ac84ddb28c83e9b105008",
+      "bytes": 2925057
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scitalis-02.png",
+      "sha256": "271a80a936400c35aae45d8f6469344b1f408d47a62bbf55758135f74989bfd6",
+      "bytes": 2445647
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-serpentfolk-of-yig-02.png",
+      "sha256": "4c8964a962219334cc59c733b842017b211add37798f5d4d50eea6c8aebd6450",
+      "bytes": 2542024
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sazakan-03.png",
+      "sha256": "9c41ca8b67266aea641bf2d9ee8158262c802a4f17c31bd2fb8fb48eeb374e35",
+      "bytes": 2749469
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sea-dragon-wyrmling-04.png",
+      "sha256": "2e1f20e0cbb1b601d1032ef6da3d64793a88c438e4d1f84ec4df2b4998597899",
+      "bytes": 2627740
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scitalis-01.png",
+      "sha256": "fd48be66eee7c4eeea3d084e992e05dec2c4cea358d36ce3bee641e15911171b",
+      "bytes": 2769185
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sazakan-02.png",
+      "sha256": "145727eed250ce86a37de173abf2334701e355697f6e7e247228a14833ef90aa",
+      "bytes": 3089305
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-serpentfolk-of-yig-01.png",
+      "sha256": "8bbdbb4bb9aca64a5fde373b57ceacd13bd349908d207acdfc499166a1e6a136",
+      "bytes": 2287512
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sea-dragon-wyrmling-03-correction.png",
+      "sha256": "099dc81b4535597a88a00d1a3fc03f805cc505ecb7f1366b15159c85982a0df7",
+      "bytes": 2695409
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sentinel-in-darkness-04.png",
+      "sha256": "6763a81f37c2a0f453f5f3260ff5bf4a5b6794ae042b797ce05864be593eca86",
+      "bytes": 2814223
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sazakan-01.png",
+      "sha256": "f6c1b4bc8e62da3ff27eef9a61b198a8a493a1d71e7801448c807b0614ae2bf4",
+      "bytes": 2580778
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scheznyki-04.png",
+      "sha256": "c21b2fb32c273cbafcb843bd35d1fb56da41dc617ad68e6d70cf3bab10a0f685",
+      "bytes": 2860748
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sentinel-in-darkness-03.png",
+      "sha256": "46785ad3dfe8c030e7b07e624cf13660f7621a8f5b5f39649cfa875bb3ee2f57",
+      "bytes": 3054061
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sea-dragon-wyrmling-02.png",
+      "sha256": "47ad2fb78f262e45040f431297a20306051728932ed2baa0e4e46084d939f0b4",
+      "bytes": 2441589
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-satyr-04.png",
+      "sha256": "389cfe8ec8a270d915786a54a2966fc59c22bd99b09388846695b0bd4a920479",
+      "bytes": 3092633
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scheznyki-03.png",
+      "sha256": "f4c16309ff7b04bccf19bddbb87332fbcb7efffce4dceb5ea8957b278dc26abd",
+      "bytes": 2774925
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sentinel-in-darkness-02.png",
+      "sha256": "f72bf48353de3f04c0568390d50a48eb09020a36d0cce60ac66a726ad28231ad",
+      "bytes": 3072400
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sea-dragon-wyrmling-01-correction.png",
+      "sha256": "2999c9b9f0f280c6cb10a210a5d36dc9203711c7504fe25b4be35207c3dc656f",
+      "bytes": 2444825
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-satyr-03.png",
+      "sha256": "387110d46b7702cfdf47502bb7744e3e490c4c5ae0954f4381b653184d6d9465",
+      "bytes": 2723727
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scheznyki-02.png",
+      "sha256": "30b14b0fc5eac71592fb3630be7f03914db7426fce1fa18c17ab953b7e4fd0db",
+      "bytes": 3096711
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scrag-a5e-04.png",
+      "sha256": "36c038a44d06fb3ac0d05978232affed343ebfaab7a2925c62b52a806f40e285",
+      "bytes": 2659782
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sentinel-in-darkness-01.png",
+      "sha256": "a2bfa0bf9413383bdb8c93251a3fa722ae930cc18f738cd662773aedf1e987ed",
+      "bytes": 2757429
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-satyr-02.png",
+      "sha256": "3895dd9c939cd2d525d719102c3b7f9fb14ff456406ad4b2352c7255328322f8",
+      "bytes": 2695430
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scheznyki-01.png",
+      "sha256": "1cd964ced64e2ed12aece83075834e4390846cfa45cc997446001a77de706a95",
+      "bytes": 2975173
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scrag-a5e-03.png",
+      "sha256": "17e07e657d52b59c5f6921d693bd09b8c32ed47ff523307190ec0b3462c4dcad",
+      "bytes": 2777620
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-selang-04-correction.png",
+      "sha256": "91644a10044b5b5f22596194da28e275abd5b2811031d98f459ef9d6e34ce4c2",
+      "bytes": 2728067
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scarsupial-04.png",
+      "sha256": "2984788a6980ac5a5682b43e17e08606469c1d316e05e8ef5610c4e0eff22df7",
+      "bytes": 2814440
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-satyr-01.png",
+      "sha256": "75faf18a83d28d99799547aa36fd5b32c6cfe3e1b76f9399fea80f94cabd09a8",
+      "bytes": 3074644
+    }
+  ]
+}
