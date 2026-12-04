@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-qwyllion-01.png",
+      "sha256": "2d18401684ed4e395b8ba81f4181358b48b9ffed0bcaea32ec8e26f8faadcebe",
+      "bytes": 2682968
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ratatosk-warlord-02.png",
+      "sha256": "f99d28924802ecf90aa48b84eb885fdfbe57760ed97a5cf7f5294cb2f098ff50",
+      "bytes": 2847362
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rakshasa-slayer-01.png",
+      "sha256": "c15e1824f3457f68b6a55d69896a74b4af8add48e9eccb3478a9e4e0784c0957",
+      "bytes": 2265224
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ravenala-03.png",
+      "sha256": "c4dcef0ca0bd44493b577c3d284f63cb1b9bd340706ccbdb1ffa882901fcc734",
+      "bytes": 3110729
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-qumdaq-04.png",
+      "sha256": "4bc5f1f3295b1283f3cb7ff95136596124c8ac133ee2397ef8bd591dc463d6fd",
+      "bytes": 2625048
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ratatosk-warlord-01.png",
+      "sha256": "bf9b4df527ab4e786e5c097cdbd045e8eb4e753e37d745d5da1fc8488fc41cdb",
+      "bytes": 3080673
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rakshasa-servitor-04.png",
+      "sha256": "0a5fe0f356162c7fbf1e3ec6d838aa1f771057deae5382df27ab2852b9d9ff32",
+      "bytes": 2457815
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ravenala-02.png",
+      "sha256": "86438f8974b9d9d0c543db17f611743d16c0e2966bd91c3b246ff097a86b5e01",
+      "bytes": 2982744
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ratatosk-04.png",
+      "sha256": "9e190bbfd2e1a607b4b20b9ddf5d1993941cf5b97a1b6f5c6c2a8efcd5ed1247",
+      "bytes": 2881607
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rakshasa-servitor-03.png",
+      "sha256": "48284c83c792c07e11f763a5ed912a5e510bdd4983fa624a87cacfd296119803",
+      "bytes": 2377705
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-qumdaq-03.png",
+      "sha256": "129ac6870dcb1f6a367d0790ff254e57f35316300035473b57efacfa31ce0b92",
+      "bytes": 2519093
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ravenala-01-correction.png",
+      "sha256": "5e12a2f694b70459230cba92721f7951871d47e4561523cd253d1c206fba9280",
+      "bytes": 3261440
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ratatosk-03.png",
+      "sha256": "61b54f56675bbb49be3cab7a472fd0b40c2a9c84133416a5df4767a8c0cb5b96",
+      "bytes": 2487678
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rakshasa-servitor-02.png",
+      "sha256": "8e8a5ee219e0faf87d07f24b934cd74429ae327417eebec8f6883153963f3f8d",
+      "bytes": 2654415
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rattok-04.png",
+      "sha256": "27a68a87a1da1f30b32b8e958b12cac6795df7cb2943ca9567a528fddea80c59",
+      "bytes": 2361950
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-qumdaq-02-correction.png",
+      "sha256": "545cdf2195bdbe8d4f4b1d5191f177da32ea54ae9f12715cb8e03310bdcee6f7",
+      "bytes": 2962818
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pseudodragon-familiar-a5e-01.png",
+      "sha256": "51e259c1ff09334bfc48df6c11495e71afc874935ed08b1707da509d8df1df30",
+      "bytes": 2701958
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-primordial-surge-04-correction1.png",
+      "sha256": "c20fa9e0921da04cc04b2798f1139b9255ae4680cf5970889f71e1d7968162fb",
+      "bytes": 2534008
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-putrescent-slime-01.png",
+      "sha256": "1633269c21eeeded0eef5f285ab516f593b74065a2431bc150a72296af34f1a6",
+      "bytes": 2678271
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-qorgeth-tob1-2023-02.png",
+      "sha256": "1bec50e2f2180fe76382900ed18deaad0a8d60d447b1690a4e540021c376c8eb",
+      "bytes": 2319389
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-primordial-surge-03-correction1.png",
+      "sha256": "50e7cbad731986f04cd80941d5cda7267622ad1012a0ced1288d4030e98488bb",
+      "bytes": 2681234
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-purple-worm-04.png",
+      "sha256": "f65f7f2aab6c1f2cbc19133770f3d3fc1fcc2ecb992d7bddac0e48650ec20a6e",
+      "bytes": 3316259
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-qorgeth-tob1-2023-01.png",
+      "sha256": "83db999d867982a20c37c7555117073058b0f92bb6b2e54e7936a31c4528188d",
+      "bytes": 2724175
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-queenofnightandmagic-tob1-2023-02.png",
+      "sha256": "4c7b89937570031cd2683d1df74cf061c1a5ee32b104dde81c94140ac3bd8209",
+      "bytes": 2512105
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-primordial-surge-02.png",
+      "sha256": "e6510669594a165bcbf54ad526c748ddb8360278086e7f220eae906046838526",
+      "bytes": 2572519
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-purple-worm-03.png",
+      "sha256": "6a1a55f771c30bf18de6de3f7fb5c3946f3b6cf9416ffc819c56658373044046",
+      "bytes": 3164467
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-primordial-surge-01.png",
+      "sha256": "4b36b6a190038e894fb3aeed202e6d4181e6cbde9d4ba4c525ca9a3bf9fb7fa3",
+      "bytes": 2646958
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pyrrhic-podthrower-04-correction.png",
+      "sha256": "1fc0a2dd57651c7d2c6a90aa2a6e74508c13ed5ba4ea6a0b27441a8eda839412",
+      "bytes": 2286181
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-queenofnightandmagic-tob1-2023-01.png",
+      "sha256": "bfb25c61eb2e4e1892681a58fa087b90136510206a95080bc47a2c0a8da15841",
+      "bytes": 2360098
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-purple-worm-02-correction1.png",
+      "sha256": "be7a10fb504d122dcb74410625b8a251321015df5d26be39b606631c9fb4a7f3",
+      "bytes": 3033539
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pyrrhic-podthrower-03-correction.png",
+      "sha256": "1bd83e68ab70daf0b53d6be82c080d03a5c8ddf26fcf2e37710a0fe07c138ef8",
+      "bytes": 2355292
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-qumdaq-01.png",
+      "sha256": "ff6d828fb699ced40acfc356b95c073a384def1b54e788de106bc277da073ec3",
+      "bytes": 2154913
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-primordial-matriarch-04-correction1.png",
+      "sha256": "fe930a825f3c92e12874466acf1e6d3cc899bd62d3b5de11d5786dd6956c4a6c",
+      "bytes": 2641973
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-quiet-soul-04.png",
+      "sha256": "4388a2d9e0f317a1cbdf90283095c19aaabe42ace8b5ffb492d528ba0bafbb89",
+      "bytes": 2677709
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-quasit-familiar-a5e-04-correction.png",
+      "sha256": "ef6ab8dd8b667d5a2be076b7cac2842f4141a2c5d9930c27533fe64291dcf967",
+      "bytes": 2147786
+    }
+  ]
+}
