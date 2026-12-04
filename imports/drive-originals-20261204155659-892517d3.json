@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/ritual-chamber--normal-02.png",
+      "sha256": "3c3c159be333222e9a8bfe207f57074e772da0582c23094a4b98e1ded1f631cb",
+      "bytes": 2604543
+    },
+    {
+      "path": "originals/drive/dungeon-art/ravine--normal-04.png",
+      "sha256": "ca9206303a0e21b75c40a58aa249354ab745afb6955e9ffac045b5cf09555edc",
+      "bytes": 3253004
+    },
+    {
+      "path": "originals/drive/dungeon-art/ravine--normal-03.png",
+      "sha256": "3287a4d4024639bf0e00c23c36a1121c67ce4cfe772081bed224abe71f36d467",
+      "bytes": 3185858
+    },
+    {
+      "path": "originals/drive/dungeon-art/ravine--normal-02.png",
+      "sha256": "0f531a192a8acd2be116a1f8af80b5a08499e6ceb9817c0bd373120b84ed211c",
+      "bytes": 3383709
+    },
+    {
+      "path": "originals/drive/dungeon-art/puzzle-chamber--normal-04.png",
+      "sha256": "82bb2d68221eea83e00fa533af2a96bc3c34f9fe1345b7ae53914ec11cc6f359",
+      "bytes": 2682885
+    },
+    {
+      "path": "originals/drive/dungeon-art/puzzle-chamber--normal-02.png",
+      "sha256": "cffb4f4b30e2083361afb175bf115179272697c7f7d513a96d078fcc7ab0bd4f",
+      "bytes": 2792839
+    },
+    {
+      "path": "originals/drive/dungeon-art/puzzle-chamber--normal-03.png",
+      "sha256": "f07e0cd9e0c69ee4f71d266f0e804d8aee0e970948febe2595df17809e2c21f5",
+      "bytes": 2990899
+    },
+    {
+      "path": "originals/drive/dungeon-art/prison--normal-04.png",
+      "sha256": "a515c7910ac78924c52fbeb550460151ba069339217e3bff5611901d0520950d",
+      "bytes": 2526300
+    },
+    {
+      "path": "originals/drive/dungeon-art/prison--normal-03.png",
+      "sha256": "58b1325c5bbb23142c1734bd80697543d2a39cc73fecd477be0f18e892bf0ae7",
+      "bytes": 2591887
+    },
+    {
+      "path": "originals/drive/dungeon-art/prison--normal-02.png",
+      "sha256": "f1a2763d775eaf871ff8d2cc93e2a2b92e0f94abb391d604b776b640fcf13ce7",
+      "bytes": 2647755
+    },
+    {
+      "path": "originals/drive/dungeon-art/portal-nexus--normal-04.png",
+      "sha256": "f0e25c27ededaf5892702a40c4285fdb813e2b2db5d730894ccdb2a2266a7a6f",
+      "bytes": 2528537
+    },
+    {
+      "path": "originals/drive/dungeon-art/portal-nexus--normal-02.png",
+      "sha256": "48968b2a775a13f162b9bde6f7fa8bd34eeb4d0f7bcea77ae75441278a38a8ea",
+      "bytes": 2511940
+    }
+  ]
+}
