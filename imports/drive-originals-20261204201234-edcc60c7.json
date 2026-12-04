@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/training-yard--normal-01.png",
+      "sha256": "779c5097a40f011ea71c3b41683bc1899d286005254ddd30a1c2cc38e5a18315",
+      "bytes": 3267240
+    },
+    {
+      "path": "originals/drive/dungeon-art/smuggler-hideout--normal-01.png",
+      "sha256": "2269d853c800916e82627e634392fb29a1ad902cebe2339550bd0a1f1eb521c8",
+      "bytes": 2531738
+    },
+    {
+      "path": "originals/drive/dungeon-art/spider-chasm--normal-01.png",
+      "sha256": "613ccc15b948e43e3b6805f82d9558a239060a706110a7f06f452c2ca43a5d0c",
+      "bytes": 2769519
+    },
+    {
+      "path": "originals/drive/dungeon-art/shipyard--normal-01.png",
+      "sha256": "592ec6ad31ed7af84b93726364778a26c01ecb66c402e7f69e01aa7323c27889",
+      "bytes": 3242678
+    },
+    {
+      "path": "originals/drive/dungeon-art/siege-camp--normal-01.png",
+      "sha256": "d700a09f624160931a78e64940cb4ed7f1a81baf4489fa227e952a06c3244d55",
+      "bytes": 3206714
+    },
+    {
+      "path": "originals/drive/dungeon-art/ship-hold--normal-01.png",
+      "sha256": "336f48d3f19142e4b142df8f393ec6fc87b43415494a1774af4d65278fa93338",
+      "bytes": 2555239
+    },
+    {
+      "path": "originals/drive/dungeon-art/ship-cabin--normal-01.png",
+      "sha256": "3d484cc28bfe6760ab129347408d2ffc5a546b43e72a8adfe567ee67048e9696",
+      "bytes": 2380464
+    },
+    {
+      "path": "originals/drive/dungeon-art/ruined-amphitheater--normal-01.png",
+      "sha256": "127b48f6ddce7bf51dc48c3e79c31a3e1fac0fea37dca6aa765c1a11898f994f",
+      "bytes": 3293255
+    },
+    {
+      "path": "originals/drive/dungeon-art/scribe--normal-01.png",
+      "sha256": "23dfa2c0aa5af087669da9323575ee6f2f5640e1c5d8284fe1473af76d0d1c85",
+      "bytes": 2375620
+    },
+    {
+      "path": "originals/drive/dungeon-art/ruined-aqueduct--normal-01.png",
+      "sha256": "7a1e22c576cbbbd0511095599122baf8cdef42e65a1bc668409f68c4a18378ba",
+      "bytes": 3135786
+    },
+    {
+      "path": "originals/drive/dungeon-art/remote-hamlet--normal-01.png",
+      "sha256": "5f922f5c225655fb01e4cabe05eca10a971ca3f89f86fc12e07d30cb900e817f",
+      "bytes": 3509480
+    },
+    {
+      "path": "originals/drive/dungeon-art/shadow-city--normal-01.png",
+      "sha256": "6f5f3d52f3bc2ecb16b53a860f2cfbef22149421fc5712b25e2abba9455f6503",
+      "bytes": 2490323
+    }
+  ]
+}
