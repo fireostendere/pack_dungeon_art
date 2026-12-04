@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/righteous-sentinel-03.png",
+      "sha256": "f197b01cbce40b63b757803523e9e73e5ada4e4b92a62f1630583a5d563c41f0",
+      "bytes": 2333604
+    },
+    {
+      "path": "originals/drive/dungeon-art/righteous-sentinel-02.png",
+      "sha256": "d701f83703c63d100f3eadf141bfe02c5ec306723362591ae515c3b9b0ec0f1a",
+      "bytes": 2556385
+    },
+    {
+      "path": "originals/drive/dungeon-art/righteous-sentinel-01.png",
+      "sha256": "702f1be580154a707296990104fbcd0b0ada98f766572c59426a9e3262450b8b",
+      "bytes": 2983639
+    },
+    {
+      "path": "originals/drive/dungeon-art/resinous-frog-04.png",
+      "sha256": "80fdbe5d3030b2178c2744896e8d6be2fdfecf16d26d457a51cb541cd50f9d2c",
+      "bytes": 2533310
+    },
+    {
+      "path": "originals/drive/dungeon-art/resinous-frog-02.png",
+      "sha256": "2f685a4e3284dc56eb5681d2c248b22a60ea06cf75bc66db7e8cea272f32791c",
+      "bytes": 2599581
+    },
+    {
+      "path": "originals/drive/dungeon-art/resinous-frog-01.png",
+      "sha256": "eaf5c6efeb67384cde38623c8fe91e2c9f6e72c83be7ffe8582c754a18fd48a9",
+      "bytes": 2688946
+    },
+    {
+      "path": "originals/drive/dungeon-art/resinous-frog-03.png",
+      "sha256": "dba2fa54e6a6c37def48c7edf726388b5f29dd4f0fe2a857aaa6325345c50c24",
+      "bytes": 2293160
+    },
+    {
+      "path": "originals/drive/dungeon-art/quickserpent-04.png",
+      "sha256": "f2ff493035263103475ae455888643501493349680ddf7f5e6ac289814926809",
+      "bytes": 3585501
+    },
+    {
+      "path": "originals/drive/dungeon-art/quickserpent-02.png",
+      "sha256": "567f72ec083d57c2b6492ac6870fd36105fc6fb66c3a08fbdf1bec6940cb24cf",
+      "bytes": 2756324
+    },
+    {
+      "path": "originals/drive/dungeon-art/quickserpent-03.png",
+      "sha256": "eb4a218c28939cc3d5103263a7593cf91b21ae13068f1d03b6348181f9c2c8ca",
+      "bytes": 2738786
+    },
+    {
+      "path": "originals/drive/dungeon-art/psychic-vampire-03.png",
+      "sha256": "78c1426ab0646f54b99f1d40e51265a6b209d0d7502423b4af244c314d76def6",
+      "bytes": 1934872
+    },
+    {
+      "path": "originals/drive/dungeon-art/psychic-vampire-04.png",
+      "sha256": "afff29a9e2ab3ee26dd9cf24047871d2195884a59396fa0056d6dd3ed33f4831",
+      "bytes": 2278437
+    }
+  ]
+}
