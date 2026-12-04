@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-star_crow_bf-02-dfcf17665b51.png",
+      "sha256": "dfcf17665b518ea9855d95f1d8b428a82e3428a22ad52585f2f3c858501edd4d",
+      "bytes": 2145400
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tosculi-warrior-04-0eb2545a62ed.png",
+      "sha256": "0eb2545a62ed749a24e8e78b575a8ff5e64becf5ecad3221f7e19eb04e468cee",
+      "bytes": 2396958
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-eschatologist-sniper-04.png",
+      "sha256": "d29440a51fc00127d384e125426985e84a0b6f2590b1712317775c33b2b2b7dc",
+      "bytes": 2963580
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tosculi-hive-queen-03-36e9c2152bcc.png",
+      "sha256": "36e9c2152bcc8d8c331eb05ce890ac152623a85a281864bac591de950e349c2a",
+      "bytes": 2543900
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-eschatologist-sniper-03.png",
+      "sha256": "984e174242c22f35109ea9144123d53a6665afb2760d32ea776d4040e13f488c",
+      "bytes": 2896197
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tosculi-hive-queen-04-1a6eb2bc45d2.png",
+      "sha256": "1a6eb2bc45d27c93221ffbc72409a1af8ea817ce8db55fdd40a3b2a334bcbcd1",
+      "bytes": 2428449
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-eschatologist-sniper-02.png",
+      "sha256": "12e525fd500e6f03dd68db613b33cfbbd2731b8cca774abd260df4f878716be8",
+      "bytes": 2582535
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tosculi-hive-queen-02-730f99b83f39.png",
+      "sha256": "730f99b83f39aaf04a812f1bfa354ab2af3651b2f858b82af94e1338e02b048e",
+      "bytes": 2540505
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-eschatologist-radical-01.png",
+      "sha256": "d6c463c93c3be3f872b7b316dcb3b75adcafdbd02377418c974f82309664ab91",
+      "bytes": 2903015
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tosculi-warrior-01-b4701ca02de7.png",
+      "sha256": "b4701ca02de765408eb97e043826f2e7900f542b1cf33f5d33f67a7ee1af4d1c",
+      "bytes": 2579835
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-eschatologist-sniper-01.png",
+      "sha256": "26315b12b6df1bdac17553f65a4b3a060c792f538c7237f36f25f95a46a0b492",
+      "bytes": 2833881
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-allied-police-officer-04.png",
+      "sha256": "0508f209c4b18b99c4070add87b2af7339e91ff3e5f5f28d1af811789b691e37",
+      "bytes": 3001101
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sluagh-swarm-04-8422c442e0b5.png",
+      "sha256": "8422c442e0b5aecc3ae57dde4ec5e99eec0145fa22ce7d0635e65ef40d5bf729",
+      "bytes": 2581036
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sluagh-swarm-03-e553fb552f82.png",
+      "sha256": "e553fb552f825e0b73d4d5d19b5d16378a26d049ba6fcce471bfec163ddabd2f",
+      "bytes": 2623531
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tosculi-hive-queen-01-3fb37b41d5d5.png",
+      "sha256": "3fb37b41d5d54109e49710e0bc3d68cf10cbb90f281fee986234b925031577ef",
+      "bytes": 2304366
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-allied-police-officer-03.png",
+      "sha256": "70b671556e68ad990566db1a570e81ecb0ee310c4af8f8d6efaede9b7cdddcb7",
+      "bytes": 2794788
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-allied-police-officer-02.png",
+      "sha256": "8cbf22b1183085c53696235e8e2c26fde19dfc915bc1514d27ac0ccee130ab93",
+      "bytes": 2816446
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-stuhac-04-8f3c1e175054.png",
+      "sha256": "8f3c1e175054f138b98f2cc38643931826b3daa8c229f8e38d0f50b189d86e8c",
+      "bytes": 2749633
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-stuhac-03-ffbac67f4412.png",
+      "sha256": "ffbac67f4412adc9bc928316058149b002c5a2aa35dcfe909a0fb50b6f8e7480",
+      "bytes": 2914194
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-allied-police-officer-01.png",
+      "sha256": "989170044888f6e624d4b0b7d53ceead7d9d6b8da99c6522c82119f89f8c5211",
+      "bytes": 2880129
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-kell-guild-technologist-04.png",
+      "sha256": "465958fbeb15d079ace5a152935569e8fbde7553741c97e467a0bd0062d36283",
+      "bytes": 2888924
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-stuhac-02-154087a99d5b.png",
+      "sha256": "154087a99d5bf89c559555004fe81cb3771eb482172e665368d64d1adc46fa80",
+      "bytes": 2865760
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-kell-guild-technologist-03.png",
+      "sha256": "47bb273b8581902ad27c76b62f9ce960887ac75cec18c8237a61c38d0d253f06",
+      "bytes": 2290571
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-stuhac-01-464b2e0fb6a6.png",
+      "sha256": "464b2e0fb6a64e5357bc9bc836351acd27a712b969175c200095940a64c62846",
+      "bytes": 2605168
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-kell-guild-technologist-02.png",
+      "sha256": "74e4ea778530f299fd2774e747f989e1bc2074784aa2afab4a2e4085a37fc0fd",
+      "bytes": 2745790
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-silent-crier-04-1b33523d8764.png",
+      "sha256": "1b33523d8764e1f82a78b397d197679c6aa07de2818d046e426d1f3a559eb1c8",
+      "bytes": 2163242
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-silent-crier-02-5fcd64cd82d6.png",
+      "sha256": "5fcd64cd82d65d86f8899233cb08534fe7141113de54872eac6aa290151365d8",
+      "bytes": 2042899
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-rufus-hammerton-04.png",
+      "sha256": "ff5382c42bd82099b7119f3f0a0c476008437d1dc9ee15a4b53ba56d51f3b8ac",
+      "bytes": 2888488
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-rufus-hammerton-03.png",
+      "sha256": "fa3e8f886830eeef41b1e40dda2c9ea47bd8ef469d088c6b7547c30bdc1888a3",
+      "bytes": 2530499
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-silent-crier-03-ff6e1934462c.png",
+      "sha256": "ff6e1934462ceb47b9f7edbb36c43c794854560871c20dd82ab0b530d7cfdc95",
+      "bytes": 2316572
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-rufus-hammerton-02.png",
+      "sha256": "a4502b27a426c469b4a2e591620c5c485f810b7e68ed827be59433ca9332f269",
+      "bytes": 2498106
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vines-of-nemthyr-02-7845d151d922.png",
+      "sha256": "7845d151d922e642992b650b7173105251c0dd21dd8ffc42d8a4cad1506cbe94",
+      "bytes": 3001251
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-kell-guild-veteran-musketeer-04.png",
+      "sha256": "e689b8052a4ccea763cbd94c88c86e1bde0be1620740110ad005f24b2a13c2e4",
+      "bytes": 2537784
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vines-of-nemthyr-03-559c89c425fc.png",
+      "sha256": "559c89c425fc5dca9e79892a1d82e557efe8bfc8fd1d14bc177f299b3dbd8f0b",
+      "bytes": 3507323
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-kell-guild-veteran-musketeer-03.png",
+      "sha256": "451a4b9a6c97021cae5c2ee4d06bfa451a475290ecbf4115db01a44bf9d42377",
+      "bytes": 2429494
+    }
+  ]
+}
