@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-sandwyrm-03.png",
+      "sha256": "1978ce4f55ab39d8b13b552f29e47b967f0ae87b34d2a585ffd65a7219c73521",
+      "bytes": 2903178
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sand-hag-01.png",
+      "sha256": "b1727e46db2d669454466c980d286294b23562d2c0da89b90bbc30f9bd5313f4",
+      "bytes": 2669565
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rum-gremlin-03.png",
+      "sha256": "ffa5f4b9e8229b312ece47da747462b50fdde3fa8afff558f1ae20e0c11f9e95",
+      "bytes": 2437193
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sahuagin-champion-a5e-04.png",
+      "sha256": "0d5ef1e0640c2d2592731aa124806777d8f96778dac12006440d9a8b36d1009b",
+      "bytes": 3113980
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sandwyrm-02.png",
+      "sha256": "68f8bb3fed875e8d1f9d87fc9582d5b32b2a7340361864c53549a0dd516231b6",
+      "bytes": 2632518
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sammael-04.png",
+      "sha256": "d7c52d909d71d1a791ccf288da0bf0a19f39b4d0cd9b74f91f638fcfd9a7aeea",
+      "bytes": 2564285
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rum-gremlin-02.png",
+      "sha256": "32d98265c6fdf59f26da81056c49f39051b081fd39ef37563cc30b45aa2ae489",
+      "bytes": 2766752
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sandwyrm-01.png",
+      "sha256": "f58b38ba7c72d3075ebdb641beab064d414b10c1b48496fada88a4f084e526e2",
+      "bytes": 2639035
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sammael-03.png",
+      "sha256": "91573aa20fd2261833d0b85b118d05b7e229a31433c726cc983f5934f2462527",
+      "bytes": 2345551
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sahuagin-champion-a5e-03-correction.png",
+      "sha256": "153c20d4e5607da8082908df813c35ec10d34803a8574d095a5e14e04ea3b52a",
+      "bytes": 2577557
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sahuagin-champion-a5e-02-correction.png",
+      "sha256": "ae6d9aa0d8a4fbb25a6089d9d3e991da6d4159d9b6f4d301e7a303932d1295e7",
+      "bytes": 2943959
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rum-gremlin-01.png",
+      "sha256": "417d95983ea6c933cd2bfb805e77764f946d2b0c57a59621f1e23b306d4414ab",
+      "bytes": 2241427
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sandman-04.png",
+      "sha256": "b60f3c12f7ee32550d2f7f0a5fcdfbcb58ee543cbae87db45eae37595cce3c9e",
+      "bytes": 2587856
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sammael-02.png",
+      "sha256": "bfa78cfcf1db45aa6cc9b1ae20d9a85316cf825225c9efab76c913e8e4855435",
+      "bytes": 2556126
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rug-of-smothering-04-correction.png",
+      "sha256": "a902a255e4fda30aab6154f865a3ac02d7bea548960339353b967598ace09907",
+      "bytes": 3521715
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sahuagin-champion-a5e-01.png",
+      "sha256": "e9b8e06120a1cedfa5d2ad693f4171d6326305cce004594392a08ec3fa1148c6",
+      "bytes": 2863677
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sandman-03-correction.png",
+      "sha256": "3949b63b661c03c86250d3f7328f3344464c6f38c465c2c504bbb3e6be2ffd6e",
+      "bytes": 2710196
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sammael-01.png",
+      "sha256": "a23f15098938255d620149e96702a2164c17bb4b24cbadb9b17c33e263d9fd91",
+      "bytes": 2895250
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rug-of-smothering-03-correction.png",
+      "sha256": "52d83d1a188b426742ca3739f6d11d25a90a3ebf839023a89df369d80633dab4",
+      "bytes": 3143288
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sahuagin-04.png",
+      "sha256": "1321359abe9117911cb51547c2450f347ec76e69558cf03f1736f405b600bb33",
+      "bytes": 2939759
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-salt-golem-04.png",
+      "sha256": "e675f0593034bff8a096c7e2a38fb00e3e7c12c7947e4b479e6cb79fcb115c78",
+      "bytes": 2493857
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sandman-02.png",
+      "sha256": "1d1c237ec8f8d99547f29aef9b4b9b4f4fd46bd28714d82667fef7fb9e00200c",
+      "bytes": 2851141
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rug-of-smothering-02-correction.png",
+      "sha256": "b91024a563a6724ac64ff4e269681d6c8d1cc5a359dd91e7003d7475231acf8c",
+      "bytes": 3160177
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sahuagin-03.png",
+      "sha256": "8e060ccf4ac4eeb94a41ebf094ed4a08269e8ad53a6a4a22bcc1545ac784365d",
+      "bytes": 2836481
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sandman-01.png",
+      "sha256": "c005baa03f9fa2188140b3a99133eb9804bfe4f47a694d6f9ee0973c234edff8",
+      "bytes": 2547536
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-salt-golem-03.png",
+      "sha256": "254796463c0b5a3449ba1d8c29fa8f00ff0ff1ffa32844a13ba2b341359551ae",
+      "bytes": 2584035
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rug-of-smothering-01.png",
+      "sha256": "34a1ef103804ff8535cf80a059f7e8d9b4df9e789a1b52db12fee661088d3570",
+      "bytes": 3283180
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sahuagin-02.png",
+      "sha256": "2fc8239b53b9ec5ba135c5c83699bf169c9df10175c50358118dde83feb002c0",
+      "bytes": 2822927
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-salt-golem-02.png",
+      "sha256": "05e3db6ba97ac34a1399c5abc29f9b1155c2574b266a9be8f6ed2003e9307301",
+      "bytes": 2483182
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sand-worm-a5e-04.png",
+      "sha256": "723ec1643abce85986f4b8cb4e4c4a676d66c0282d52460ff65047729be3fdfa",
+      "bytes": 2848383
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sahuagin-01.png",
+      "sha256": "8562c7a47c0ea54993ebe836d1fb3060cd811192555a5383776d361f9e635d97",
+      "bytes": 3047230
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rust-monster-04.png",
+      "sha256": "e28bddbbbaade68fe1b6326c905df005c866e65bcee664937d3b2ed292226ec7",
+      "bytes": 2745680
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ruby-ooze-04.png",
+      "sha256": "f6575e818a0578b458332d5cb0443900ab3e7b1f25d2655f8f3189ab84d7ebe2",
+      "bytes": 2721274
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sand-worm-a5e-03.png",
+      "sha256": "6a686eae5ce314f4fe73c3b79f59f8f20310925b8ee0cc8bd48eb7a4e6167677",
+      "bytes": 2743873
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ruby-ooze-03.png",
+      "sha256": "60af2ecf9a4fbc12c1a6b51b7e961ccefd359edcef17d013a2adb2fa1bda1ce0",
+      "bytes": 2632540
+    }
+  ]
+}
