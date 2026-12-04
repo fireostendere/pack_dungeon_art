@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/wood-ward-01.png",
+      "sha256": "2059fe2dfa7dfa5aee1a0a7ebd4ba63d66470b77c836ee112334461c6479219f",
+      "bytes": 2771762
+    },
+    {
+      "path": "originals/drive/dungeon-art/wintergrim-02.png",
+      "sha256": "f17c708d06286bbdeeac1681c097b69896909b974dba20ec65dd0e6699aa0031",
+      "bytes": 3107411
+    },
+    {
+      "path": "originals/drive/dungeon-art/wintergrim-01.png",
+      "sha256": "9959426903bb48b2e1135f92fed87dcb166d18e488bbe96b90d955029db8b66e",
+      "bytes": 2995381
+    },
+    {
+      "path": "originals/drive/dungeon-art/warmth-thief-04.png",
+      "sha256": "0fb8c082e9fc020cec35477cff4a3c5aa3da4488d199e4e38bafe567eaeab4fb",
+      "bytes": 2568255
+    },
+    {
+      "path": "originals/drive/dungeon-art/warmth-thief-03.png",
+      "sha256": "fa6cd8703d40438da44aa1b403491c48f2ffe8e5aa993fccf2b3eff45eba5eb0",
+      "bytes": 2348464
+    },
+    {
+      "path": "originals/drive/dungeon-art/warmth-thief-01.png",
+      "sha256": "76a5c507e29c5bc8fab32c2f9936d5f9156615fe8c6bec47e1b59d571acde144",
+      "bytes": 2345736
+    },
+    {
+      "path": "originals/drive/dungeon-art/warmth-thief-02.png",
+      "sha256": "75cfa3610a0d80de1e80574f76716a18c67f6e6d956f366ad561c48fc73b3b99",
+      "bytes": 2662950
+    },
+    {
+      "path": "originals/drive/dungeon-art/vine-golem-04.png",
+      "sha256": "f9e78abeece1cd51ac266b75ed617d19cea0732c63a7df6cc6c5af60521b18ab",
+      "bytes": 2918890
+    },
+    {
+      "path": "originals/drive/dungeon-art/vine-golem-03.png",
+      "sha256": "8e0fa8b2cf76d33c0522831d41bb2e262fe04f38aaa5ef591f93d3b14312ebca",
+      "bytes": 2924682
+    },
+    {
+      "path": "originals/drive/dungeon-art/vine-golem-02.png",
+      "sha256": "e1a3158b8660fab50f6d3e005f942f04d3b3e5c3caaff62c1a4250e9db83e305",
+      "bytes": 2659283
+    },
+    {
+      "path": "originals/drive/dungeon-art/vine-golem-01.png",
+      "sha256": "4f9b100ac23f33d2315b4a23cf726ae79bed4c7aa7e70f46a12c32ca66d40094",
+      "bytes": 3138475
+    },
+    {
+      "path": "originals/drive/dungeon-art/tormented-qiqirn-04.png",
+      "sha256": "d0c27aa3876cca5e9d75fb5eed13d071c98e7833d69982d7ee41d59991d1bb5d",
+      "bytes": 2477719
+    }
+  ]
+}
