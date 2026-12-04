@@ -1,0 +1,124 @@
+{
+  "images": [
+    {
+      "path": "archive-art/drive/881a7e3049d1/originals/collapsed-tower/normal-01.png",
+      "sha256": "4aa7efe119523616e6ca60c576536456b0d850b2038ae90d92349b5053b25c7a",
+      "bytes": 2992863
+    },
+    {
+      "path": "archive-art/drive/6e9bcc16ff4c/publication/creatures/originals/scorpion/01.png",
+      "sha256": "34597437a33a493af97e7ccc4250c4f46c21f809fd81aa63ec6f6fd8e70cbb18",
+      "bytes": 2994029
+    },
+    {
+      "path": "archive-art/drive/a57ba43dd97a/originals/02.png",
+      "sha256": "2327a2a58217c4615ec2ee44772b4ccaecf353598d689ecada2a4cae64de4bda",
+      "bytes": 3000790
+    },
+    {
+      "path": "archive-art/drive/b472c7dbb7f1/publication/creatures/originals/pegasus/04.png",
+      "sha256": "2011fd521829e9f09240a9484e9a78b2ca4e4e63735e8aa754055846d9ddb6f0",
+      "bytes": 2998856
+    },
+    {
+      "path": "archive-art/drive/c295b4f747e4/publication/creatures/originals/tyrannosaurus-rex/04.png",
+      "sha256": "df7830c75d9ea21660bf02c25820cab333b7ec642616feb8cf159b74828a257e",
+      "bytes": 3001437
+    },
+    {
+      "path": "archive-art/drive/5ad1b213705c/originals/island/normal-01.png",
+      "sha256": "2f0e2f03654f7aeb45aeab9e42cebbcb3e4e28085b6edae620639a24004798d9",
+      "bytes": 3008888
+    },
+    {
+      "path": "archive-art/drive/604f3b5cb28f/publication/creatures/originals/poisonous-snake/01.png",
+      "sha256": "34aa3030ef196247e14a75e0fe22b49e4d00640584d9e8a080e7c9450be6128f",
+      "bytes": 3009160
+    },
+    {
+      "path": "archive-art/drive/72b22dcba358/originals/beached-shipwreck/normal-01.png",
+      "sha256": "ff2d2bfb01257fa9eace501232e15a8831f61e3df9c0340655b15c5e1f77929b",
+      "bytes": 3010970
+    },
+    {
+      "path": "archive-art/drive/f289b4ebebba/originals/dragon-lair/normal-01.png",
+      "sha256": "514bcbd93ff3bc7e3691762f7573cc1015201ae54ae1cbb7dc47bdcfb4eb7602",
+      "bytes": 3016183
+    },
+    {
+      "path": "archive-art/drive/53b789ebee23/publication/creatures/originals/spider/04.png",
+      "sha256": "4ef187572e6bbf2b0be0fb2b8908da28fc90c1663f6792afbe1c1e5ab2217095",
+      "bytes": 3021818
+    },
+    {
+      "path": "archive-art/drive/38b957633967/originals/04.png",
+      "sha256": "6f3ef5be429e28ed87882258dba76554bef1798390d6feba404cfd86a9b0d60a",
+      "bytes": 3020861
+    },
+    {
+      "path": "archive-art/drive/a1b6b89f2dfe/originals/sewer-tunnels/normal-01.png",
+      "sha256": "fa821a7a7d4db72b1404b111282bc39b030efd6eb85b8b19d680ca45c4d6062a",
+      "bytes": 3016533
+    },
+    {
+      "path": "archive-art/drive/4f3edb88564a/publication/creatures/originals/troll/04.png",
+      "sha256": "fb94c88c2c949068ec6943602d62996637eb5cf380a9b328768cb62aeaa8155c",
+      "bytes": 3023989
+    },
+    {
+      "path": "archive-art/drive/4d61bce5ab9f/publication/creatures/originals/spider/03.png",
+      "sha256": "f44374621251f330be24b8ce3654545e837a1be24ea7c68bf914e10e4ad73935",
+      "bytes": 3027116
+    },
+    {
+      "path": "archive-art/drive/32dc66574d88/publication/creatures/corrections/octopus/03/03-original-rejected.png",
+      "sha256": "a8a365c4e0f948cb7f63d89fa97317350c6494a91fcad0dd7eca1ca605510d7a",
+      "bytes": 3024675
+    },
+    {
+      "path": "archive-art/drive/8d6106cfdcfa/originals/battlefield/normal-01.png",
+      "sha256": "542d69a92a7e0fef17ea98c3826d20d8bee1370cfddf53a6982bf3aa06bf81c6",
+      "bytes": 3036803
+    },
+    {
+      "path": "archive-art/drive/d3ddceb88b0b/originals/mine-entrance/normal-01.png",
+      "sha256": "99029bd774ea5539522b95532cd86c6da5f2aab4b85cad4d1a96bb30883696fb",
+      "bytes": 3039474
+    },
+    {
+      "path": "archive-art/drive/cd0ab3d5d7a9/originals/campsite/normal-01.png",
+      "sha256": "ddae21129156ec1a5c37c12ed5babb1b8d04d35ce97b4817ab2d5fd20f12855d",
+      "bytes": 3037022
+    },
+    {
+      "path": "archive-art/drive/4392561821cd/publication/creatures/originals/troll/01.png",
+      "sha256": "479aed7e52e840fe979ee5f1ec7b8e9f64e36df1188b1df3580903007ab30740",
+      "bytes": 3042335
+    },
+    {
+      "path": "archive-art/drive/40fc4f9e5343/originals/01.png",
+      "sha256": "6d23b5f40411cb3697fa2e292c41f90095fb1d0a7d88f6def7e1e9f9e10cc66d",
+      "bytes": 3041977
+    },
+    {
+      "path": "archive-art/drive/6728ef7e88ba/publication/creatures/originals/scorpion/04.png",
+      "sha256": "065071b6af2b41bfdc71ea1679b123a81fb0c359c766cbc0f0dbc81bd733ec79",
+      "bytes": 3046848
+    },
+    {
+      "path": "archive-art/drive/7fb9032a9f13/publication/creatures/originals/worg/02.png",
+      "sha256": "3a82298de53fd8a47b380ab3bee047da51aaa6779e3a40ed1b958f27ca7e5e54",
+      "bytes": 3050261
+    },
+    {
+      "path": "archive-art/drive/d78ade208cee/publication/creatures/originals/triceratops/03.png",
+      "sha256": "74a4e4034cc5d2aff10abe952d6e9c0a59a4aac8fc6047be90d270b017e9cd43",
+      "bytes": 3053271
+    },
+    {
+      "path": "archive-art/drive/8e7eaa18924d/publication/creatures/originals/white-dragon-wyrmling/01.png",
+      "sha256": "5c91ef60af76a246a00b3e94daecb6566bb898d3f3d07c3fbff58d096afff22d",
+      "bytes": 3057933
+    }
+  ]
+}
