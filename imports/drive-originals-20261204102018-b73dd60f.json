@@ -1,0 +1,79 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/yolo-02(20261020-083259).png",
+      "sha256": "dcc43cd95d26442541cfb07bfe14ad26707f4b3a154cee82886d174e263509f3",
+      "bytes": 2693217
+    },
+    {
+      "path": "originals/drive/dungeon-art/yolo-02(20261020-082645).png",
+      "sha256": "c473e424762664ccab4395dcd4bc583d67f07d251ca61d8457885fe7fdcf3543",
+      "bytes": 2679193
+    },
+    {
+      "path": "originals/drive/dungeon-art/yolo-01(20261020-083046).png",
+      "sha256": "5f984509e86fd62888f9dcb72239d9ba64eb863628fd33b849e2ffb29dca952f",
+      "bytes": 2893013
+    },
+    {
+      "path": "originals/drive/dungeon-art/correction-01(20261020-081814).png",
+      "sha256": "3a96bd24140b839cf45994fc1e293ad65c64e5b3ca6a5862d2cec036e892db32",
+      "bytes": 2656176
+    },
+    {
+      "path": "originals/drive/dungeon-art/yolo-01(20261020-082429).png",
+      "sha256": "05d601319a20a5c2bb81f22a0e7703fdc4c18bc965ef100d525a3bfc8877b2f8",
+      "bytes": 2581616
+    },
+    {
+      "path": "originals/drive/dungeon-art/correction-01(20261020-081141).png",
+      "sha256": "da0a198b41ddb611922617d12307e018ced049eb37fe05fe28fdfc3e76fe7c53",
+      "bytes": 2829833
+    },
+    {
+      "path": "originals/drive/dungeon-art/yolo-02(20261020-080533).png",
+      "sha256": "2891ae52a78f0af423c20cd9acd8689b621a13b11c284f5a6d6fc9c50936348a",
+      "bytes": 3290277
+    },
+    {
+      "path": "originals/drive/dungeon-art/yolo-01(20261020-075429).png",
+      "sha256": "af508c6c0778925ee3bb8375e89b53edbfb765297bcfad7308fbd9be9750cd83",
+      "bytes": 3486226
+    },
+    {
+      "path": "originals/drive/dungeon-art/yolo-02(20261020-075653).png",
+      "sha256": "06822625f6f1a3e139cabb010d9ddb971dc9b8873f385c85f464e1ad518bf76c",
+      "bytes": 3556005
+    },
+    {
+      "path": "originals/drive/dungeon-art/yolo-01(20261020-074741).png",
+      "sha256": "445ac51c4d5d8274218676dd8dadd61855eb2b9d90680e39fc0578066b80f435",
+      "bytes": 2792933
+    },
+    {
+      "path": "originals/drive/dungeon-art/yolo-02(20261020-075019).png",
+      "sha256": "5d09516bb2eab043ea36274cb2def9c49b563e045da3673ee3bbd5b8cc21ccd9",
+      "bytes": 2723522
+    },
+    {
+      "path": "originals/drive/dungeon-art/yolo-01(20261020-074223).png",
+      "sha256": "a998583d1e35e3dccea4aef88a3a68fc1f1526fd50908e6af74da488504998d6",
+      "bytes": 3384081
+    },
+    {
+      "path": "originals/drive/dungeon-art/yolo-02(20261020-074438).png",
+      "sha256": "9d1a934844f29e17d3a05ca4dbee64629bb7e8280e9e332c114cc6093edef0fa",
+      "bytes": 3450309
+    },
+    {
+      "path": "originals/drive/dungeon-art/correction-01(20261020-073641).png",
+      "sha256": "f879f15ddc9308eaf4d4176431d780627f4d7e996cf86ce33d747a84505bcac8",
+      "bytes": 2545492
+    },
+    {
+      "path": "originals/drive/dungeon-art/yolo-02(20261020-073930).png",
+      "sha256": "ede5f3b0ff55e197306b5e2000668fe103c94e295b4122c02e166fe89bb91bd5",
+      "bytes": 2747492
+    }
+  ]
+}
