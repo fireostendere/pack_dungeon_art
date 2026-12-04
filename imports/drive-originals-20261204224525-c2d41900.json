@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/wraith-bear-01.png",
+      "sha256": "cbd91f9717d59da31fdff95e42a83e6632c64139bec2866874647b17b7c173cd",
+      "bytes": 2503226
+    },
+    {
+      "path": "originals/drive/dungeon-art/werynax-02.png",
+      "sha256": "b31abedcafd2b86e09af1ec42accd2e2cc864814178898ae38b4f45634060766",
+      "bytes": 2844029
+    },
+    {
+      "path": "originals/drive/dungeon-art/werynax-01.png",
+      "sha256": "002857abb7c8294da7692337a3b0c0f5c76823c499040b3bd32357c68a8134b2",
+      "bytes": 3138698
+    },
+    {
+      "path": "originals/drive/dungeon-art/wereshark-01.png",
+      "sha256": "b80c4864bd0cbf241853c58f44831ffc201d70cecfb8e333b0dbb53fa8925e76",
+      "bytes": 2549503
+    },
+    {
+      "path": "originals/drive/dungeon-art/wereshark-03.png",
+      "sha256": "86c856c26b973b6ee8293eef94c1ed0614dc5ecb2b514086051f58760e134261",
+      "bytes": 2808131
+    },
+    {
+      "path": "originals/drive/dungeon-art/wereshark-04.png",
+      "sha256": "b44da0a8b0b5cea060599cc752e4ab123924a961223b49f0170346af807dbed3",
+      "bytes": 2515528
+    },
+    {
+      "path": "originals/drive/dungeon-art/wereshark-02.png",
+      "sha256": "f92f79b6728b66c01a1a80167601741ebbcf54b443a2066497769fa420726744",
+      "bytes": 2957833
+    },
+    {
+      "path": "originals/drive/dungeon-art/wereowl-04.png",
+      "sha256": "3b39abed51212ee5f3d0f2bead07922461d858223bc149d3bca8ffaffa381636",
+      "bytes": 2651218
+    },
+    {
+      "path": "originals/drive/dungeon-art/wereowl-03.png",
+      "sha256": "90d0cddfc9c059e10c8dafaade056cd588b1b2fbcadb881af46f23d9e6744e5c",
+      "bytes": 2783111
+    },
+    {
+      "path": "originals/drive/dungeon-art/wereowl-01.png",
+      "sha256": "ea5d6137f5c6b6e7ab04cce84777c49bb8bb0bf73ab94c49f678093af137661e",
+      "bytes": 2883913
+    },
+    {
+      "path": "originals/drive/dungeon-art/wereowl-02.png",
+      "sha256": "49d52ee53af7fad31131adef3a77da0c7e444f15e187cf0914ab9dabdfc98583",
+      "bytes": 3037147
+    },
+    {
+      "path": "originals/drive/dungeon-art/wardu-03.png",
+      "sha256": "19416fa57af9ed1f02a74fc457213634d5720291603c92380ecf03677b727a68",
+      "bytes": 2357824
+    }
+  ]
+}
