@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/ophidiotaur-04.png",
+      "sha256": "f3d63c79ee87e38f3a7a8d6d8c075b858571eb48f4f725ee8d57a7b5f4d94395",
+      "bytes": 2565120
+    },
+    {
+      "path": "originals/drive/dungeon-art/ophidiotaur-02.png",
+      "sha256": "34f42b3c3faaae696bac5adb2391147dcfd71134b4f16fdadbb68d603e236523",
+      "bytes": 2474326
+    },
+    {
+      "path": "originals/drive/dungeon-art/ophidiotaur-01.png",
+      "sha256": "ee6b1639d59f9b3c3344e27121b6841edd42d646156b0503cbc312b96d76aae5",
+      "bytes": 2721114
+    },
+    {
+      "path": "originals/drive/dungeon-art/zeitgeist-04.png",
+      "sha256": "ef4341ee92925148d255cd2ecc88dafcea7c4f3be1411b5b6e23d505100c3034",
+      "bytes": 2395139
+    },
+    {
+      "path": "originals/drive/dungeon-art/zeitgeist-03.png",
+      "sha256": "571fc8d1795af0a2572a7f1ee9207458b53acad782102f966e6d408b0602e174",
+      "bytes": 2422062
+    },
+    {
+      "path": "originals/drive/dungeon-art/zeitgeist-01.png",
+      "sha256": "ba42012b980b5634662182fa29f74f6211e3d6061f6ead25ec570c3534aa4914",
+      "bytes": 2369317
+    },
+    {
+      "path": "originals/drive/dungeon-art/zeitgeist-02.png",
+      "sha256": "4cef19d1937ff49b90b55b20365578a66a742f90e89ee007d5ffa9a6e9ec31b0",
+      "bytes": 2772019
+    },
+    {
+      "path": "originals/drive/dungeon-art/uridimmu-04.png",
+      "sha256": "1419a97da550215503a1d8ada8c130a553d6ed2b5889944885fc157bce665c06",
+      "bytes": 2514765
+    },
+    {
+      "path": "originals/drive/dungeon-art/winterghast-02.png",
+      "sha256": "b3506ff3b9f18cbb039a6d54820b563da4fd2eb3e045076d41bcffb9d795f94e",
+      "bytes": 2970677
+    },
+    {
+      "path": "originals/drive/dungeon-art/winterghast-03.png",
+      "sha256": "a93ed7ff67710aa29542edf6347af07c074393f4ece1a6394f7a98ea6a86e998",
+      "bytes": 2701017
+    },
+    {
+      "path": "originals/drive/dungeon-art/winterghast-01.png",
+      "sha256": "35cf5fde694a1363962978b59da0320d3165d5a471525a86b4956fea59926d60",
+      "bytes": 2684066
+    },
+    {
+      "path": "originals/drive/dungeon-art/winterghast-04.png",
+      "sha256": "9e39e8530f36b6182dcec58fb0231e6f108fa43096915a41f87bbe0ec3b9bc7f",
+      "bytes": 2452384
+    }
+  ]
+}
