@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/wicked-skull--02.png",
+      "sha256": "09719249def107836c38bc9a66e4fbd19cf742ebbf932c1c8b9f801d3dfc4796",
+      "bytes": 2597153
+    },
+    {
+      "path": "originals/drive/dungeon-art/scribe-devil--03.png",
+      "sha256": "84d0b89b8b188531e6ef2c3fa3062f6e698edb490384d4f53810233b66798ad0",
+      "bytes": 2376238
+    },
+    {
+      "path": "originals/drive/dungeon-art/scroll-mummy--02.png",
+      "sha256": "d995afbda92367dbf4620c4c0cc644ab3a5be2f7531ccb4d3057cb779f032011",
+      "bytes": 3305258
+    },
+    {
+      "path": "originals/drive/dungeon-art/scroll-mummy--03.png",
+      "sha256": "8505d1e724614d8e52d6e81ff471c27488b5a4e9aa0fd2a48c96e4e5972d1867",
+      "bytes": 2608401
+    },
+    {
+      "path": "originals/drive/dungeon-art/scribe-devil--04.png",
+      "sha256": "c43910c840ce67cf752bbd5aa2540843a2cd50761ccacdcb401516585e15f87c",
+      "bytes": 2254429
+    },
+    {
+      "path": "originals/drive/dungeon-art/scroll-mummy--04.png",
+      "sha256": "8e7490417f22f7c2063c8e33d07f3457e0b68093cf4563941b06c622e1e7be31",
+      "bytes": 2587105
+    },
+    {
+      "path": "originals/drive/dungeon-art/scroll-mummy--01.png",
+      "sha256": "f76c73df444a0e76e51c5659dbb68ae751802b4fccd18a0e0b48ad3ff19f6126",
+      "bytes": 2436677
+    },
+    {
+      "path": "originals/drive/dungeon-art/sewer-entrance--normal-01.png",
+      "sha256": "650a2bb591a9e134b31df98738d4db581cd2e2e9266f7d63dc14bfbdc45cdaa5",
+      "bytes": 3171972
+    },
+    {
+      "path": "originals/drive/dungeon-art/scribe-devil--02.png",
+      "sha256": "c9113fb93edc81cbce62618d395fe8798fcca2765f929ac27ada3ca1398803ce",
+      "bytes": 2580149
+    },
+    {
+      "path": "originals/drive/dungeon-art/spider-cave--normal-01.png",
+      "sha256": "5650b22b19e7409cd0da50e45667cd60c36dc8533560d38d0a54c04458c5835b",
+      "bytes": 3069571
+    },
+    {
+      "path": "originals/drive/dungeon-art/snowy-forest--normal-01.png",
+      "sha256": "5be1fab2fe0707efea539e6eb7b3461f69592cca12e683a6379dc9f6afa81fee",
+      "bytes": 3351525
+    },
+    {
+      "path": "originals/drive/dungeon-art/sea-cave--normal-01.png",
+      "sha256": "fb6814f3598206e7d760c369706f9a65f29ba41d2171f7ce1894d3b6edd474d1",
+      "bytes": 3348751
+    }
+  ]
+}
