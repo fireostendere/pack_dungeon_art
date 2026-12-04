@@ -1,0 +1,124 @@
+{
+  "images": [
+    {
+      "path": "archive-art/drive/81d46fd911ab/originals/03.png",
+      "sha256": "deb9ea0b6adec8145b38d3dca76500087e6a3bbc1fb55684e58c5a5047801c3b",
+      "bytes": 2696468
+    },
+    {
+      "path": "archive-art/drive/8bd0466f4570/originals/keep-interior/normal-01.png",
+      "sha256": "fc503b76bb98129d115def51b0e8fdd65519b5513679fdd331a93c40d9c18c94",
+      "bytes": 2704298
+    },
+    {
+      "path": "archive-art/drive/c00342f776de/originals/armorer/normal-01.png",
+      "sha256": "dbcd78e037cd6edb8fb0d742421c6ba3771d0044754720ae9137e21276b7ef51",
+      "bytes": 2699880
+    },
+    {
+      "path": "archive-art/drive/99cb8d983f16/publication/creatures/originals/riding-horse/02.png",
+      "sha256": "59c4b8779e43cc4d2d67bbb880df909dfae9e8cd198392b7ab40cd75caa6edb0",
+      "bytes": 2692837
+    },
+    {
+      "path": "archive-art/drive/2b28a92217e8/originals/04.png",
+      "sha256": "8b5996320c63c8e171146e4a59d1d4180e651162a2c992b14b8d4a30c2d40b12",
+      "bytes": 2707264
+    },
+    {
+      "path": "archive-art/drive/1243e9bba738/publication/creatures/originals/pegasus/01.png",
+      "sha256": "72821654bd0d9d6275d8c3f3614939410fca86f23e6aec53affbfe0abb3e0ead",
+      "bytes": 2706325
+    },
+    {
+      "path": "archive-art/drive/4a03daf29310/publication/creatures/originals/sea-horse/04.png",
+      "sha256": "d7bb18e7df3246e161d6ee395d3202b45f3dea61e83b2b68c298dce90aecca17",
+      "bytes": 2705374
+    },
+    {
+      "path": "archive-art/drive/07c81b630f6e/originals/inn-common-room/normal-01.png",
+      "sha256": "d96215bae05f40e005d7213639fb2b076fbbf552a970475b1e001052bb6c76cc",
+      "bytes": 2709322
+    },
+    {
+      "path": "archive-art/drive/0d0f9a126f84/originals/haunted-manor/normal-01-attempt-02.png",
+      "sha256": "e83575a89395912a43767d1374dbd00b88bc3c1ceb2dd0ef55755ad6777fd41f",
+      "bytes": 2709722
+    },
+    {
+      "path": "archive-art/drive/a3b501ab555f/publication/creatures/originals/sea-horse/01.png",
+      "sha256": "fbb91c3ee681d6824a07becf304726cb52bfc85e0508cf273ddf86802f65b044",
+      "bytes": 2712259
+    },
+    {
+      "path": "archive-art/drive/851ba65b5fe4/originals/03.png",
+      "sha256": "be5151b912fcdd90af5437733abe9fcc6449460d5d331535ba1668ede46066bf",
+      "bytes": 2711852
+    },
+    {
+      "path": "archive-art/drive/c332aa3e34fa/publication/creatures/originals/quipper/02.png",
+      "sha256": "0e1d26215ddb917e1e409c24fcd02e1a9f4842aaf5af2763c302b26923999b9e",
+      "bytes": 2710803
+    },
+    {
+      "path": "archive-art/drive/3b8618fb7798/publication/creatures/originals/guardian-naga/03.png",
+      "sha256": "cec5bcc134a58601079b51123fac5bd61a903eb39e17ac4af52fd3ee864deee0",
+      "bytes": 2713169
+    },
+    {
+      "path": "archive-art/drive/5d6df623699e/originals/open-sea/normal-01.png",
+      "sha256": "dcba5d940fea309956c0df5c7e8f73810d9034723e7fc679cba83f7876260859",
+      "bytes": 2715243
+    },
+    {
+      "path": "archive-art/drive/eef2986d80b8/publication/creatures/originals/salamander/04.png",
+      "sha256": "27db3f19c660803327141f582a82db5072064ec8563fd7d28b43fd49c8d910e6",
+      "bytes": 2717228
+    },
+    {
+      "path": "archive-art/drive/5175ee9f29b6/publication/creatures/originals/rust-monster/01.png",
+      "sha256": "116197d81a85b0a7318efd60cd69befd451b8b501695403aeaf86a5e429d9cc6",
+      "bytes": 2718465
+    },
+    {
+      "path": "archive-art/drive/67207c33bbfd/publication/creatures/originals/scorpion/03.png",
+      "sha256": "7fb3c3493be4ca30a797a2a290331b5ca3902a3fe2547050e38b4624fca2fca5",
+      "bytes": 2722081
+    },
+    {
+      "path": "archive-art/drive/88e40f7ba60e/originals/02.png",
+      "sha256": "e74e7a84a556364d487960fe00055b1a14325f4c3d80f1f02332ab5c032cf0f0",
+      "bytes": 2726415
+    },
+    {
+      "path": "archive-art/drive/64b8ad1bcd0a/publication/creatures/originals/poisonous-snake/04.png",
+      "sha256": "6109316837fa241b91cb976ff9ad39a9cce735c1f5bd95253513f91604c59071",
+      "bytes": 2728666
+    },
+    {
+      "path": "archive-art/drive/928c894384d9/originals/04.png",
+      "sha256": "fc02973ba18fa7bd35fde40d592a7b87f267ab62f14549ea7535e21c57a20f3f",
+      "bytes": 2726705
+    },
+    {
+      "path": "archive-art/drive/5e7a5c2306f5/publication/creatures/originals/pony/02.png",
+      "sha256": "128c5f942b0279daaa4876ac8473098b3d17a9571fc2b64ec844dbbbe14ee915",
+      "bytes": 2745027
+    },
+    {
+      "path": "archive-art/drive/fb7a78c8cbed/publication/creatures/originals/saber-toothed-tiger/04.png",
+      "sha256": "82d75d3db432805d1cacbcaac4316cbf22bf85001ca6dad45557b43b5aec7695",
+      "bytes": 2737321
+    },
+    {
+      "path": "archive-art/drive/403e95af5a10/originals/02.png",
+      "sha256": "e1b9595198a5a8e5ea51eb4a51ce622a8c722684c8e565c9f20e6afd30a77ee4",
+      "bytes": 2730090
+    },
+    {
+      "path": "archive-art/drive/7291133e0c21/publication/creatures/originals/winter-wolf/04.png",
+      "sha256": "7a6dc043bf05e2e556af8177bbf1ec06cc7abfd0d62735c312a49c9bf63c3d5c",
+      "bytes": 2744238
+    }
+  ]
+}
