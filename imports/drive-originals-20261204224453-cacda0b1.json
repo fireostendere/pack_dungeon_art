@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/sporous-crab-04.png",
+      "sha256": "278d2673d12e30967da73165dba5085d8e1b2bf222508221140f8541fe967389",
+      "bytes": 2769209
+    },
+    {
+      "path": "originals/drive/dungeon-art/sporous-crab-03.png",
+      "sha256": "b641eb642948026b01962a3e540941c84e8c557b38c3f0f981b02437b061ffc4",
+      "bytes": 2393123
+    },
+    {
+      "path": "originals/drive/dungeon-art/thornheart-guardian-01.png",
+      "sha256": "a2af1b46315b0f9166e00f273c07efb644abf89d70375d889862e3e9740036c9",
+      "bytes": 2915478
+    },
+    {
+      "path": "originals/drive/dungeon-art/thornheart-guardian-03.png",
+      "sha256": "f737617596759937393a922890c34015c113fc8ff0b0b0d0c7f2aa20c8db1fc6",
+      "bytes": 2881097
+    },
+    {
+      "path": "originals/drive/dungeon-art/sporous-crab-01.png",
+      "sha256": "8b9b53ecef49090a6425d9b4ba7e387754bc9ba4349426a42a48a888ab422ca3",
+      "bytes": 2601496
+    },
+    {
+      "path": "originals/drive/dungeon-art/thornheart-guardian-02.png",
+      "sha256": "8e2b40c6a3b081f270f4934c298dd919952b2b20c6f4389db83c236dd09318d1",
+      "bytes": 2873744
+    },
+    {
+      "path": "originals/drive/dungeon-art/sporous-crab-02.png",
+      "sha256": "3c641a64806e63e2882555d60c7f5fa0e786f9ae464b087f8bcf3e18a016c375",
+      "bytes": 2772504
+    },
+    {
+      "path": "originals/drive/dungeon-art/sapphire-jelly-03.png",
+      "sha256": "b70be88505a0a33780247369f861735ff6187960cbf8afe54d730146c8766588",
+      "bytes": 2909050
+    },
+    {
+      "path": "originals/drive/dungeon-art/salamander-monarch-04.png",
+      "sha256": "1c1d929dd8771c9c9f165f80b4c847ec6bc61e0d91686b8a35bd399379357915",
+      "bytes": 2710170
+    },
+    {
+      "path": "originals/drive/dungeon-art/sapphire-jelly-04.png",
+      "sha256": "8e18d11a2dfc89e4dfa31ad47a57dba8317279ea863910f908fbf83256d641c1",
+      "bytes": 2722120
+    },
+    {
+      "path": "originals/drive/dungeon-art/sapphire-jelly-02.png",
+      "sha256": "dd7ff8bcdd8fbae2745fd545b257dc3b5423288dde998fb4f468f0ffd9c16e8e",
+      "bytes": 2766579
+    },
+    {
+      "path": "originals/drive/dungeon-art/sapphire-jelly-01.png",
+      "sha256": "003eb72016de7b8488cba7cda69ae018abcaedc1c55c1e43fb2c693fa3163493",
+      "bytes": 2834395
+    }
+  ]
+}
