@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/ash-realm--normal-01.png",
+      "sha256": "fcfce423fba01a04c58af583ca380aa7670500b7d32df0142c2f1fbf5a4484f5",
+      "bytes": 2586398
+    },
+    {
+      "path": "originals/drive/dungeon-art/underwater-city--normal-01.png",
+      "sha256": "2bf8b8ab81ad0cf24bc32f15c019ce383131e1edcc49531c5980b8975657c28a",
+      "bytes": 2924433
+    },
+    {
+      "path": "originals/drive/dungeon-art/tundra--normal-01.png",
+      "sha256": "b3cfc8e1b4fa40d546baaceab65e66f832d3c83ba4014130fc2fe522b0b9fbdb",
+      "bytes": 3076801
+    },
+    {
+      "path": "originals/drive/dungeon-art/underdark-settlement--normal-01.png",
+      "sha256": "0877ed2902bce49ab07dbd538c2af82f7fc364c367fcf05f61784a8d523b1d7c",
+      "bytes": 2682383
+    },
+    {
+      "path": "originals/drive/dungeon-art/volcanic-wasteland--normal-01.png",
+      "sha256": "98f56b974f8bbf96165bceb81e14adcc79e0ff8bf700aa1ebd76251cfb4d4d7f",
+      "bytes": 2868996
+    },
+    {
+      "path": "originals/drive/dungeon-art/underground-river--normal-01.png",
+      "sha256": "75e88f8504d1dd17d53b7b95b43cf1bfe8c380ff34ad673e1cf413a14ba8a32e",
+      "bytes": 2936623
+    },
+    {
+      "path": "originals/drive/dungeon-art/underground-sea--normal-01.png",
+      "sha256": "3e7ef2f660a05241bc904f3c4a6ee7bcd6b1775f6eda00abbd7f0d81955170a8",
+      "bytes": 2416572
+    },
+    {
+      "path": "originals/drive/dungeon-art/sunken-shipwreck--normal-01.png",
+      "sha256": "b56a77ef6a8478486992549a78d36dae4e2c3349cbfeda3fcb698ce622fcf560",
+      "bytes": 2813886
+    },
+    {
+      "path": "originals/drive/dungeon-art/torture-chamber--normal-01.png",
+      "sha256": "52e2ddfed310f2c267697b85dfca72183d542a985de795b7911227dfe4d0ff16",
+      "bytes": 2557537
+    },
+    {
+      "path": "originals/drive/dungeon-art/theater--normal-01.png",
+      "sha256": "a2a0502ff71da76e97853bd54182fc06e3627d0be4c3cbe5a8e7a717ea3c0f19",
+      "bytes": 2563383
+    },
+    {
+      "path": "originals/drive/dungeon-art/tea-house--normal-01.png",
+      "sha256": "28ed97f5a97e82f8e248c1d077ee77a338b1d34bac2428f67c539720c22669b2",
+      "bytes": 2372074
+    },
+    {
+      "path": "originals/drive/dungeon-art/troll-cave--normal-01.png",
+      "sha256": "be98afbecdc3995b40e9f7662e8da8a5120639c2101523fc7728c2de91fc8df8",
+      "bytes": 3093819
+    }
+  ]
+}
