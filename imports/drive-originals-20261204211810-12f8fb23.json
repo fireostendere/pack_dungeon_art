@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/ogre-flesh-heap-a5e-03.png",
+      "sha256": "51fe252b99ff56e51687854a57bfb89d3522e56228e815580c3e62e1b54e4f3d",
+      "bytes": 2618696
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-flesh-heap-a5e-02.png",
+      "sha256": "f416417e7e1b6e99599d1b1144d6a6756eb5fd7419aa6b8594a16c1f3efd6d00",
+      "bytes": 2799888
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-flesh-heap-a5e-01.png",
+      "sha256": "1963ae756c05ea84cebd36fb38e59d734d6b8a17d3143b65e1a98ff5a3a95769",
+      "bytes": 2887757
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-chieftain-corrupted-04.png",
+      "sha256": "24342577b8241c05184dce2b771e9ed12a5cf20e5759c6846de7f3230ce97008",
+      "bytes": 2603681
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-chieftain-corrupted-03.png",
+      "sha256": "d431bdcffa7059e7e651587487a32110bfb6a33b68ff9b1ff20263977abb8a9c",
+      "bytes": 2597911
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-chieftain-corrupted-02.png",
+      "sha256": "340ee8fd3ed768b38b9418ce45ad3fa9ff60263c3ee4047b16d77be66f9934b9",
+      "bytes": 2944482
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-chieftain-corrupted-01.png",
+      "sha256": "1b4b4fb2d62c2fa766e82a2006e43f213682f072153b2588f9f9c0d6e9a656e9",
+      "bytes": 2918053
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-04.png",
+      "sha256": "0703036a229c2a778106c8ed2397919689784e41d503cca2743b08b4066ae152",
+      "bytes": 2926819
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-03.png",
+      "sha256": "89090e07059fab0b977e5662073633ae5a2219a1b45a2eecfda99507fa50f759",
+      "bytes": 2954908
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-02.png",
+      "sha256": "f5eb93a855ac1147ae7b369a39784168885056c9d0527b1fcddb48fc2710a940",
+      "bytes": 2896847
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-01.png",
+      "sha256": "727478057a12a98025f0286fa1c33385dad86ea9ead7a99b892ffeb41d416b86",
+      "bytes": 3146121
+    },
+    {
+      "path": "originals/drive/dungeon-art/offal-walker-04.png",
+      "sha256": "3cac96801bff3117ff993e732a7be56550604604f3616c29fb68ed869963bd21",
+      "bytes": 2756437
+    }
+  ]
+}
