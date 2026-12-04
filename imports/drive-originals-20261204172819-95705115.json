@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/gambling-den--normal-03.png",
+      "sha256": "db1f23133c5a814dbff08f198a79c3e352ca4c51790bf0a147dddc4b348396ef",
+      "bytes": 2112320
+    },
+    {
+      "path": "originals/drive/dungeon-art/fortress-wall--normal-02.png",
+      "sha256": "cf28b610776cd7b4d7fd8e6a38d1b4a1388353a945cd38de2c73f69d4b6f345c",
+      "bytes": 2900643
+    },
+    {
+      "path": "originals/drive/dungeon-art/formal-garden--normal-02.png",
+      "sha256": "d7d73d7a496b785608af647e18a2ef1a03838864275651c4cfb612bfc60a78b2",
+      "bytes": 3330360
+    },
+    {
+      "path": "originals/drive/dungeon-art/flooded-chamber--normal-04.png",
+      "sha256": "7f9ca960d8ab3ce2cfd8b647e97eb8c8c81ff3c3f3aa6a94e9c6d17d81bcf476",
+      "bytes": 2834738
+    },
+    {
+      "path": "originals/drive/dungeon-art/flooded-chamber--normal-03.png",
+      "sha256": "169d9454c93b20ef4fa4db1b97feb79eec597063173970b1eb49b44023fd5e5d",
+      "bytes": 2664883
+    },
+    {
+      "path": "originals/drive/dungeon-art/fey-forest--normal-04.png",
+      "sha256": "19dcf8cb671c5b6e3ee084add6151ad4193fbdbf2f6f040064a5495566c04718",
+      "bytes": 3405280
+    },
+    {
+      "path": "originals/drive/dungeon-art/flooded-chamber--normal-02.png",
+      "sha256": "a22673466651817d652eac07610fbd90450ba1f6237f168886fe49398af6aaf9",
+      "bytes": 2241526
+    },
+    {
+      "path": "originals/drive/dungeon-art/fey-forest--normal-03.png",
+      "sha256": "0cc89503de0674e54f83b8e7bb93ccf50bbc821d968e6a5efa2e6ace86f67ea7",
+      "bytes": 3535416
+    },
+    {
+      "path": "originals/drive/dungeon-art/fey-forest--normal-02.png",
+      "sha256": "fb653d4ee875c3cae6069f292885c7ece0fbc1fba0d0fe4a2a6590e735b0b928",
+      "bytes": 3423336
+    },
+    {
+      "path": "originals/drive/dungeon-art/farmyard--normal-04.png",
+      "sha256": "cf38134987767a828a900036babb8a347a361b479e3a08aa586af6ee38054cdb",
+      "bytes": 3450160
+    },
+    {
+      "path": "originals/drive/dungeon-art/festival-ground--normal-02.png",
+      "sha256": "b598d45f935ca2edd2cebc514b82f2c55f3a5a2ffa87d13c7f09fe60f99373d7",
+      "bytes": 3123636
+    },
+    {
+      "path": "originals/drive/dungeon-art/festival-ground--normal-04.png",
+      "sha256": "d435c5192e5966b2462cbf219acd60298199765ef0f2a8b767a52ed4163cfa39",
+      "bytes": 2909789
+    }
+  ]
+}
