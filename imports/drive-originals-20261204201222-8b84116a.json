@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/avalanche-slope--normal-01.png",
+      "sha256": "2d20956f3fced87be151e7b66767620dd58d12e7529bdcc157d6cf5f71a627e4",
+      "bytes": 3007715
+    },
+    {
+      "path": "originals/drive/dungeon-art/celestial-city--normal-01.png",
+      "sha256": "2aade6ff6343d693fae6d4a930af8e4751129191da4930b1ead39efacc03868f",
+      "bytes": 2659404
+    },
+    {
+      "path": "originals/drive/dungeon-art/chaos-realm--normal-01.png",
+      "sha256": "bb394a37492540346bcbbb0c29f96fb4f9171b1f26e67da71f79e287fcf1e44a",
+      "bytes": 3018739
+    },
+    {
+      "path": "originals/drive/dungeon-art/astral-temple--normal-01.png",
+      "sha256": "cb2d57d17e7b78b750f6c17ec9079704d7a6ca75f3ea8edbc969b5f9b45cdb0d",
+      "bytes": 2891269
+    },
+    {
+      "path": "originals/drive/dungeon-art/assassin-den--normal-01.png",
+      "sha256": "2dd2e5c5228a792f916f5b84c8f77ab7e78ddc2a9265f89ae6f418ebebff48fa",
+      "bytes": 2132347
+    },
+    {
+      "path": "originals/drive/dungeon-art/asteroid-outpost--normal-01.png",
+      "sha256": "8ea064a2f60cdf2a21a271af562f77a2c045365499c736224ec66ee4796b81ec",
+      "bytes": 2936517
+    },
+    {
+      "path": "originals/drive/dungeon-art/clockwork-plane--normal-01.png",
+      "sha256": "4c14a9e0b70f7cf885ef4538087e6241931862f5fe1622e4c74a978a456b8dd7",
+      "bytes": 2854579
+    },
+    {
+      "path": "originals/drive/dungeon-art/worm-tunnel--normal-01.png",
+      "sha256": "d88f2f11260ba012b67ea141a90022f04ed600cd6aa0098b94c666fe0e9a27ca",
+      "bytes": 2753138
+    },
+    {
+      "path": "originals/drive/dungeon-art/afterlife-court--normal-01.png",
+      "sha256": "5115dcfa7730545d664087404349b145e701e514b47982aadbd6c92bdbdaf730",
+      "bytes": 2680547
+    },
+    {
+      "path": "originals/drive/dungeon-art/wildflower-glade--normal-01.png",
+      "sha256": "66b429d383ec9ca2a3605cb94067eecd89c2d8f72639f14667cb81a1af3fd0d5",
+      "bytes": 3608781
+    },
+    {
+      "path": "originals/drive/dungeon-art/abyssal-wasteland--normal-01.png",
+      "sha256": "cda382d8de904b2f891b94b93f32df82538145a0689b7720f4f89808584c990a",
+      "bytes": 2758606
+    },
+    {
+      "path": "originals/drive/dungeon-art/watermill--normal-01.png",
+      "sha256": "3f3d1672af23ab3f785aa732df012e2ee10bb0c83c3f5d91960d76e2448a0f74",
+      "bytes": 3617572
+    }
+  ]
+}
