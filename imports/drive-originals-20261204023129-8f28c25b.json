@@ -1,0 +1,79 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-vampire-priestess-03-262e5fd9f7a2.png",
+      "sha256": "262e5fd9f7a280a5f3eba1ac5617cb57814fe54c141def3654ce501200f41de0",
+      "bytes": 2162546
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-eschatologist-prophet-03.png",
+      "sha256": "948d7931863e3113a87152375851c258b0fbee7a11918b303699b139c0b0193d",
+      "bytes": 2847468
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-eschatologist-prophet-02.png",
+      "sha256": "f635a7beeaa5e188377a164d49431fe3f65428d85e018bacb2c8d92fd49352f5",
+      "bytes": 2919505
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swarm-of-centipedes-01-b2a9c74c09c1.png",
+      "sha256": "b2a9c74c09c18ec8bc60eeb65f15fda7d4968412b311432d8016e1a3fd802847",
+      "bytes": 3421161
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-eschatologist-prophet-01.png",
+      "sha256": "601277fcdf3a2926d02a0c14ff32dbaa19d53c5245fa6fa9444cc04c74e82c50",
+      "bytes": 2922868
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vaettir-04-7130079f0fc9.png",
+      "sha256": "7130079f0fc97b9f24f6d3f9c932815abfd6ea230f6c1f69f332f3a3a4520999",
+      "bytes": 2386529
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-drakran-sailor-04.png",
+      "sha256": "0699b83d534db5c1ab011e89b910cbec81492472b965b5da1b79b146118bf34d",
+      "bytes": 3506369
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vaettir-03-4ece4a9906fe.png",
+      "sha256": "4ece4a9906fe4fea885b1d14a8ab95c20d280880c95881d5c4bc96893333efab",
+      "bytes": 2466924
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vaettir-01-0970633459e5.png",
+      "sha256": "0970633459e568796ac2b57ccf02abe3734e7f648053920664296b6d0adcf21f",
+      "bytes": 2265677
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-drakran-sailor-03.png",
+      "sha256": "3c51844eb7172bf6ee45c96407308dec29c53654a36bb08da9112d6e15aedde8",
+      "bytes": 2954869
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-drakran-sailor-02.png",
+      "sha256": "39edcd4a5f81cf3a4f75e8f72cbe6d27fddfb7abf0cc1cc5ad933df9a91d837c",
+      "bytes": 2928038
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-drakran-sailor-01.png",
+      "sha256": "524cf3d175e7fe64cd7808fbbbfbe76ac594dc2bb0c0568f964de0d3646c6135",
+      "bytes": 2735339
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-spider-drake-01-e408d3ffdbd8.png",
+      "sha256": "e408d3ffdbd8b46a47d38d13e56eeefccf3356c733147136e1e547f01891d834",
+      "bytes": 2179808
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-spider-drake-03-3e13f45d90f7.png",
+      "sha256": "3e13f45d90f74d18c0dc5267ce4d67c9fee33bf4e94e105af580ca9f8cba8ce4",
+      "bytes": 2261422
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-sentry-of-winter-04.png",
+      "sha256": "c0071374d5fbf301c08077d3d9a2db8e743fbe8bc9d84c688f82779dfbaa0614",
+      "bytes": 3432502
+    }
+  ]
+}
