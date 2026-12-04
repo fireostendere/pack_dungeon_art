@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/nyctli-03.png",
+      "sha256": "5cb4b1fcc50f301771c974648f2195e175628a408d52edcf09f7d33b628ce81e",
+      "bytes": 2189533
+    },
+    {
+      "path": "originals/drive/dungeon-art/nyctli-swarm-02.png",
+      "sha256": "dc74f10946573356c22b046f88115eb57ef12ec3e72d34721c653d9c9cac19fb",
+      "bytes": 2230295
+    },
+    {
+      "path": "originals/drive/dungeon-art/nyctli-04.png",
+      "sha256": "5259653d59d5fc6d75c8d729a0f867d9223ebb31cdd8c312eb57659b74465569",
+      "bytes": 2162349
+    },
+    {
+      "path": "originals/drive/dungeon-art/nyctli-swarm-01.png",
+      "sha256": "c78c34cf28efd545e3dfa41394f58449188433127792034961aa1660424be55a",
+      "bytes": 2797401
+    },
+    {
+      "path": "originals/drive/dungeon-art/nyctli-02.png",
+      "sha256": "4b6ffeda94d8ec8126fab2cf425f090cf6413ea7783b090ddcc40bc8ef731ea6",
+      "bytes": 2527231
+    },
+    {
+      "path": "originals/drive/dungeon-art/nyctli-swarm-03.png",
+      "sha256": "6a27f196d3b147e033aab873725333f629c5fe3e822f6d8142ff3f0606fb95de",
+      "bytes": 2753212
+    },
+    {
+      "path": "originals/drive/dungeon-art/nyctli-01.png",
+      "sha256": "9dad460305757070626c6bcf9f3a58f417132db4c8d1b1fdd6d11066bdcbc84e",
+      "bytes": 2567532
+    },
+    {
+      "path": "originals/drive/dungeon-art/nullicorn-04.png",
+      "sha256": "db296f6a4cf8de24c702e71c7e6b7e017af7ce19975288f9002beb322a2b4215",
+      "bytes": 2895585
+    },
+    {
+      "path": "originals/drive/dungeon-art/nullicorn-02.png",
+      "sha256": "ee87dfb0a70ce60c6e4aa8fae12bc4b511ff21f079c126a883a8e082cac3c3db",
+      "bytes": 2705684
+    },
+    {
+      "path": "originals/drive/dungeon-art/nullicorn-03.png",
+      "sha256": "7546ea0e89e27b1a6e12d54ba1ae201a511415df85d22e220c2ff4c9cdb7626f",
+      "bytes": 2557417
+    },
+    {
+      "path": "originals/drive/dungeon-art/roster-6e70633a2d77696e642d61636f6c797465-03.png",
+      "sha256": "3709ce11beca9e68e863536f806278bd6a0345dcc84d687f78f7e558b6e345cf",
+      "bytes": 2507828
+    },
+    {
+      "path": "originals/drive/dungeon-art/nullicorn-01.png",
+      "sha256": "284c0e071de6c2140547199fc2e9b465650304a50c7f1b2e23c8d1be8bb2615f",
+      "bytes": 2476562
+    }
+  ]
+}
