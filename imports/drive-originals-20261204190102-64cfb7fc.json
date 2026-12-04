@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/town-street--normal-09.png",
+      "sha256": "0f2bea486253e178e893a8acf7a5be41db7167ac0ea9e7401d9032b4bfdee289",
+      "bytes": 3130581
+    },
+    {
+      "path": "originals/drive/dungeon-art/tavern--normal-10.png",
+      "sha256": "4e047c639f27fd33e75d4e018969fa36ddffd20d48c81e4e25a45d33088afc17",
+      "bytes": 2560751
+    },
+    {
+      "path": "originals/drive/dungeon-art/tavern--normal-08.png",
+      "sha256": "c1c318bdcfc39c275fc27dbc2e596fa1ee0923643cb7d68349ecdde703629151",
+      "bytes": 2784399
+    },
+    {
+      "path": "originals/drive/dungeon-art/town-street--normal-03.png",
+      "sha256": "04266f8886ba016a79aa5e25ff1b7b45b355583247e87549c56609e77804eb0b",
+      "bytes": 3466951
+    },
+    {
+      "path": "originals/drive/dungeon-art/town-street--normal-04.png",
+      "sha256": "86206947a1f3df2d82894e463ec85e24838a7b1d2fb93553dce45475996fb56e",
+      "bytes": 2727739
+    },
+    {
+      "path": "originals/drive/dungeon-art/tavern--normal-09.png",
+      "sha256": "05121adb1d3a46202f281c4a50aea9efcbf0a9a55ddc6c16644b0241759abd24",
+      "bytes": 2591102
+    },
+    {
+      "path": "originals/drive/dungeon-art/town-street--normal-02.png",
+      "sha256": "4b3d6fa28759a75c778b4c74761657e24ffd2b13901a3868723d89812f88c795",
+      "bytes": 3256262
+    },
+    {
+      "path": "originals/drive/dungeon-art/tavern--normal-07.png",
+      "sha256": "b581fd9edf4d036b6bf8265538174a54d276ff927887a254d8757881da5b6948",
+      "bytes": 2688623
+    },
+    {
+      "path": "originals/drive/dungeon-art/forest-path--normal-08.png",
+      "sha256": "6eba46863e24f6592e950e4ea80b366a033161d0e14042560ac8bf4b4900dd70",
+      "bytes": 3691903
+    },
+    {
+      "path": "originals/drive/dungeon-art/forest-path--normal-06.png",
+      "sha256": "79594297ede4e6d7fb3179abc6505470fe7b572407a43c0765b39bf437859738",
+      "bytes": 3455007
+    },
+    {
+      "path": "originals/drive/dungeon-art/forest-path--normal-10.png",
+      "sha256": "5c034704d27175e7a0ba913c4fc7d8f47f527e6320f921748b4d141af54f2572",
+      "bytes": 3487509
+    },
+    {
+      "path": "originals/drive/dungeon-art/forest-path--normal-09.png",
+      "sha256": "16105cd106ccaeda8354e4c3751ea41e6c6a15a0e82b03e7b760393e938d0bb1",
+      "bytes": 3814650
+    }
+  ]
+}
