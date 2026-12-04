@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/dungeon-corridor--normal-03.png",
+      "sha256": "e553b314db98f9d76bf168a9378a824cb8c6ee6cde989d9b5be273b0039293a4",
+      "bytes": 2794981
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-corridor--normal-02.png",
+      "sha256": "5042d7f0de6040a7822fa9fbc6320c884b775fc9eb968605d77231f1e8d5b9d5",
+      "bytes": 2581342
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-chamber--normal-10.png",
+      "sha256": "efea2dbdc416fae99b0035eec554044a2a73d4c4f364006aee3fe8b1fad60711",
+      "bytes": 2835560
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-chamber--normal-08.png",
+      "sha256": "167bfec715c264fe907e57c52c4f69fe7fc843ad8895f21e806e53eefa22fc3b",
+      "bytes": 2760302
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-chamber--normal-09.png",
+      "sha256": "7caf3fd54e7479407e2c3f8ab3ece8c645064199c97b99e9e35eeda4bf4c22fb",
+      "bytes": 2653385
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-chamber--normal-07.png",
+      "sha256": "267c8aee9835fe28a977dc504f6fc7d70c39e6879fc66dfd421895e3cbe2d475",
+      "bytes": 2731587
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-chamber--normal-06.png",
+      "sha256": "fcd787b7c050fb3c2d6ce6d6a45741a850bb96a3044e7165285a692cd768adfd",
+      "bytes": 2759779
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-chamber--normal-05.png",
+      "sha256": "476080980d56898ddf78c3fd358cd0676d07e618c66a688134e599bfa8883ba2",
+      "bytes": 2763117
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-chamber--normal-04.png",
+      "sha256": "0af4a366978f4e86c85d0f8e996ef0a4ab197c88752b1e71b33542600487d1ca",
+      "bytes": 2585500
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-chamber--normal-02.png",
+      "sha256": "7b9662be27bbbfba0a4313472a91f8bdbd7fc7501261ea32bb54ec69b7929e16",
+      "bytes": 2682122
+    },
+    {
+      "path": "originals/drive/dungeon-art/city-market--normal-10.png",
+      "sha256": "cb515769e515cc2f19f23a35bf51ad459643f418596d323206bb9a9b6fc14463",
+      "bytes": 3048159
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-chamber--normal-03.png",
+      "sha256": "df61adb33295e616009f949ad109211e70416bfa83f84ee17b81ad8ac3058fe2",
+      "bytes": 2779333
+    }
+  ]
+}
