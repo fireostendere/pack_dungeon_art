@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/armory--normal-04.png",
+      "sha256": "a7a44dcfcd48643394dc4907603f393250255a4fbf456c312ec152f08b8d345f",
+      "bytes": 2619671
+    },
+    {
+      "path": "originals/drive/dungeon-art/armory--normal-03.png",
+      "sha256": "662ac4426265380c1b07462c81f5e1be3fb1475fbcd1636dac9c52fb63627dc1",
+      "bytes": 2804337
+    },
+    {
+      "path": "originals/drive/dungeon-art/army-camp--normal-02.png",
+      "sha256": "ded5d26937143e508960902956c1bc4b2f7c1b5f64cf6eceb923d1e670af15dd",
+      "bytes": 3010893
+    },
+    {
+      "path": "originals/drive/dungeon-art/armory--normal-02.png",
+      "sha256": "b45d07954e214c71fe17bf27a38373508d23dce31a79eea29a89e2f382d16cdc",
+      "bytes": 2663403
+    },
+    {
+      "path": "originals/drive/dungeon-art/armorer--normal-04.png",
+      "sha256": "58c07e62854e901a8f68f338abe3086264d2906416920fc687cb0307b7e465d3",
+      "bytes": 2623662
+    },
+    {
+      "path": "originals/drive/dungeon-art/armorer--normal-03.png",
+      "sha256": "8ba714f788a1e83a4504736bcfc28b11a153a4a2d6ff8e9abc4f0b75eeb4ed16",
+      "bytes": 2644921
+    },
+    {
+      "path": "originals/drive/dungeon-art/armorer--normal-02.png",
+      "sha256": "b7bb613fc92161ffd2e0553382d662d8f6b5e2ffabb511314ddc5cfb0accc1aa",
+      "bytes": 2875395
+    },
+    {
+      "path": "originals/drive/dungeon-art/apothecary--normal-02.png",
+      "sha256": "f47bb9df2143b5e30d45f4f428d962c18293445bd5e427fc4affe6adf82e70d6",
+      "bytes": 2716823
+    },
+    {
+      "path": "originals/drive/dungeon-art/apothecary--normal-03.png",
+      "sha256": "2336a88abb66847137db0d14e038a57f59d0b0832478245f8df55fa2fe55ec10",
+      "bytes": 2998822
+    },
+    {
+      "path": "originals/drive/dungeon-art/apothecary--normal-04.png",
+      "sha256": "5011a99c42538d433b2397a00faef404dcf98ac3f8bc802d39fb5d726046392e",
+      "bytes": 2673115
+    },
+    {
+      "path": "originals/drive/dungeon-art/ancient-forest--normal-04.png",
+      "sha256": "b95f739bd67aca0ed966bef48e3eaf4617916479c59c09bad967200882ccf32f",
+      "bytes": 3275905
+    },
+    {
+      "path": "originals/drive/dungeon-art/ancient-forest--normal-03.png",
+      "sha256": "08a59a8cec5804444e80b75e8334a40feec85cdd0a72df93b61699110b7976cb",
+      "bytes": 3691109
+    }
+  ]
+}
