@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/infernal-city--normal-01.png",
+      "sha256": "a10ee813e658f8243aff5c18af44a08b16d87de41842f5d065fa940d09aed027",
+      "bytes": 2325005
+    },
+    {
+      "path": "originals/drive/dungeon-art/greenhouse--normal-01.png",
+      "sha256": "0edf03cfe1642c08a5e6ac9c0595664a9fcea87b4839800bdc4056074769dee0",
+      "bytes": 3497033
+    },
+    {
+      "path": "originals/drive/dungeon-art/gladiator-arena--normal-01.png",
+      "sha256": "bc449f39fbee7f601f83039de9bbdf91c47a4764dc7e7115a1411bad541314c4",
+      "bytes": 2784226
+    },
+    {
+      "path": "originals/drive/dungeon-art/goblin-village--normal-01.png",
+      "sha256": "f7921d7f86798933167ac606c975c039a568a676c4a45b6ba4c3e52047c0eb78",
+      "bytes": 3281723
+    },
+    {
+      "path": "originals/drive/dungeon-art/giant-tree--normal-01.png",
+      "sha256": "197f9182a227c3a9132ae9060104671503a2b3ac42e6be384c215d0e51fbb28f",
+      "bytes": 3812079
+    },
+    {
+      "path": "originals/drive/dungeon-art/giant-dwelling--normal-01.png",
+      "sha256": "97d5f3333350b0c6f5e4ee07ce9c720333187bec4d8145442020991038be11ad",
+      "bytes": 2775669
+    },
+    {
+      "path": "originals/drive/dungeon-art/frozen-shore--normal-01.png",
+      "sha256": "a027ab3c078df8770d04d206e8ad77051d77b4de1fa390f529b3ca5112410a6d",
+      "bytes": 2904832
+    },
+    {
+      "path": "originals/drive/dungeon-art/forest-canopy--normal-01.png",
+      "sha256": "c1687ef9bbaf545be38a6de0cd13cfd9dd6daa0abe5ac4b3c28909873075e2a7",
+      "bytes": 3133652
+    },
+    {
+      "path": "originals/drive/dungeon-art/floating-island--normal-01.png",
+      "sha256": "75179d191c13afc0eb4980e5c4eb4dfbffe678f7194c337ae9f88aa9c622683a",
+      "bytes": 2698897
+    },
+    {
+      "path": "originals/drive/dungeon-art/floating-castle--normal-01.png",
+      "sha256": "83f16e0aa1f64939a28642794126c6a82e06b83f8b24f2436ca9a6d83dc1e945",
+      "bytes": 2558179
+    },
+    {
+      "path": "originals/drive/dungeon-art/fishing-village--normal-01.png",
+      "sha256": "f149a4c1af3331b8595d549c18301724b24cf6f82f05300e92c7583c5fd65af5",
+      "bytes": 3272539
+    },
+    {
+      "path": "originals/drive/dungeon-art/fey-court--normal-01.png",
+      "sha256": "b7c8a1df7b2de7ae8c12fb0f33e606d7dc8c05240bac800cd69c6ded0979ce10",
+      "bytes": 3372266
+    }
+  ]
+}
