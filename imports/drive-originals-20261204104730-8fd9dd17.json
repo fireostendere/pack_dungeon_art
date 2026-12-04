@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/gap-018-snowy-forest-yolo-01.png",
+      "sha256": "128d5e1c26db535fc1507d97bf6213648818922bb6c595fe20ab764eed4baccc",
+      "bytes": 3439540
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-014-ship-deck-yolo-01.png",
+      "sha256": "03d59149cdb3aa0aacf17c958d7658c5d2d1d55de300f67d5a815a189d44562f",
+      "bytes": 2902747
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-017-slum-district-yolo-02.png",
+      "sha256": "17fdd9801914518e294cab34914c54ab29db681752db0000857669027e0f2ee8",
+      "bytes": 3095650
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-013-sewer-entrance-yolo-02.png",
+      "sha256": "cb09cb0c33faf72d44f58a8d0f248168edef9defb96935a6e17d72f92523db81",
+      "bytes": 2824882
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-011-sea-cave-yolo-02-correction.png",
+      "sha256": "07549afd5b34911013a0dce7418c00aaeb64a9de4803a3024a8854a85558a073",
+      "bytes": 2943943
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-009-ruined-village-yolo-02.png",
+      "sha256": "c686641e8faabeff3aa499bf6afe511924b5fdda11d99065ed2e376ec0e782c3",
+      "bytes": 3324626
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-010-sea-cave-yolo-01.png",
+      "sha256": "575fde9e77e995d4ee655d7de28ee69a99ba7e6621a1bcb11d63a011354b9ed9",
+      "bytes": 3131480
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-012-sewer-entrance-yolo-01.png",
+      "sha256": "1b36f99a4023a04b06b9b5bef948a5bf572fba5f3f25532efdd63bb23a244d1b",
+      "bytes": 3020745
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-008-ruined-village-yolo-01.png",
+      "sha256": "b1b804a58fdb96aee356ab6165ba47a12be247b03fe53db13277566f69f66018",
+      "bytes": 3436744
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-007-ruined-temple-yolo-02.png",
+      "sha256": "330beaffbe17607b8cf02ddf7a5bf4626e12a25d1a4c0936c7be863a1aea87a4",
+      "bytes": 3070708
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-005-ruined-fortress-yolo-02.png",
+      "sha256": "e6196326911a7d5577d1e1f5be6e4d140cc4315a331ffa16acae435772be0f95",
+      "bytes": 3381556
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-006-ruined-temple-yolo-01.png",
+      "sha256": "4de2b2503e30c4bdd83727d08dc69337682b16e1ece0918e60894a0672b0b238",
+      "bytes": 2822872
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-004-ruined-fortress-yolo-01.png",
+      "sha256": "e3b02ec83601c9d6797c272375fc81ea66707edbab7256d686a2325d9db0a954",
+      "bytes": 3433720
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-001-royal-tomb-yolo-02-correction.png",
+      "sha256": "e66644f7e951ee0cbcdb88e82d2e109801356aecf08d121f35cf857cfad78ad4",
+      "bytes": 2489399
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-003-ruined-city-yolo-02.png",
+      "sha256": "836eb765b1e4f20006a92f77cdde3913ea371a68247c4b35b5d84d6b7613e819",
+      "bytes": 3005567
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-073-pirate-cove-yolo-01.png",
+      "sha256": "a690a98fa3b9f3016014fc01a7847b1c98a82df078b07fb43c9c0e4d979519d4",
+      "bytes": 3385803
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-071-library-yolo-01-correction.png",
+      "sha256": "f5495ec91cf0e547b7e28765e0136cbf87a6b066b76c5ef4891a2660ae46ac96",
+      "bytes": 2306795
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-072-magic-shop-yolo-02.png",
+      "sha256": "2e7a68f923ea0e2c4d40584ed23962f29478c5f8eac42b6e749d554eae012a09",
+      "bytes": 2776794
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-069-hill-country-yolo-01.png",
+      "sha256": "176bcb0b614419a519d74d7fcc3a384e3d0b9c1f551503c15b7af314491bb66e",
+      "bytes": 3226823
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-070-island-yolo-01.png",
+      "sha256": "99aeff021fe0ae70ce7df649d7bdbc4402c1d123e3728e28f75588b20eff80ec",
+      "bytes": 3133685
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-068-gambling-den-yolo-01.png",
+      "sha256": "82550c098c77d5b7b0c2636129e8fa64e5623e5f3812867bbf5e45d83cc25f6e",
+      "bytes": 2348106
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-067-druid-circle-yolo-01.png",
+      "sha256": "2ad33ae649d1fc8b41365a9390b7f5cc700f52944df5c116480b38203650cd9f",
+      "bytes": 3706090
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-066-cemetery-yolo-02.png",
+      "sha256": "6a41132f244e726321faf23293515adc41491b989d6c19bc01d09dc27fc47f64",
+      "bytes": 3286899
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-065-harbor-yolo-01-correction.png",
+      "sha256": "b4f6f8ffa095baf5301b034fdf0cd1f5c47741a1a18cea697d03eb2383a5977a",
+      "bytes": 2776085
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-064-dwarven-mine-yolo-03.png",
+      "sha256": "61bee965826c39793e3b05df58385422d76ae8ec53a47c891f25374b303703e9",
+      "bytes": 2891222
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-063-dungeon-entrance-yolo-03.png",
+      "sha256": "392fe16fe43a11f29584b4208daf681a1ae21af4e69c388a0f36eba2c0b08d6b",
+      "bytes": 2994704
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-062-abandoned-mine-yolo-01-correction.png",
+      "sha256": "8d085f749958fc5ec8e5cfe4db5d6f6e61193701e3643e0b07587a4e24d52389",
+      "bytes": 2572188
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-061-dungeon-corridor-yolo-02.png",
+      "sha256": "9d3eacb52e4ca9ad5dc4cb74e3bdb1e9b9464dc434ac0770a4fd0e66a07d5a14",
+      "bytes": 2655324
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-060-jungle-canopy-normal-02.png",
+      "sha256": "725083d5305a23da8a0f80cfd43c49374d69f8dd6fec9c047c023ccaba26a837",
+      "bytes": 3303844
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-059-cursed-burial-ground-normal-02.png",
+      "sha256": "f1eeed1f5799e2882074fd1497f86c151261756c20aca65bd879ca608f160daf",
+      "bytes": 2868039
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-058-circus-ground-normal-02-correction.png",
+      "sha256": "d88e779e69d27ddf99ce5202812692312c96c9d330ac6316e910546884158b85",
+      "bytes": 2815513
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-057-ruined-temple-normal-02.png",
+      "sha256": "7b867d0d754cea815342d1ee858cbf9fede18d3af596cdca4814115d0fa92fc9",
+      "bytes": 3258238
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-056-mine-entrance-normal-03.png",
+      "sha256": "38d04744ce1038cb51dcf94db75a831e7e3c84aac3926f3130224466fbd56d00",
+      "bytes": 3230994
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-055-manor-hall-normal-02.png",
+      "sha256": "d86dc0be9cc263f902e21e60ab882bc92beede8d5a65769d91ed9bcc7194b386",
+      "bytes": 2678817
+    },
+    {
+      "path": "originals/drive/dungeon-art/gap-052-gambling-den-normal-04-correction.png",
+      "sha256": "83ade8dbd93638c354758b56775f3ae0685ab468bd8b8e4d64a37a0fb4684a44",
+      "bytes": 1961041
+    }
+  ]
+}
