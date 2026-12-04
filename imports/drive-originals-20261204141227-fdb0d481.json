@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/sewer-tunnels--yolo-01.png",
+      "sha256": "53e58c4bc75315488135a331ded3b588aead6f1f864298edef8e7b6ad9d67505",
+      "bytes": 2389196
+    },
+    {
+      "path": "originals/drive/dungeon-art/riverbank--yolo-03.png",
+      "sha256": "11420437471b9ac010f1e83c27e81f3ca9e47258711b9947f5c5263d14ee0150",
+      "bytes": 3205466
+    },
+    {
+      "path": "originals/drive/dungeon-art/natural-cavern--yolo-03.png",
+      "sha256": "cdd83a67fa391ffdfb7cb20dcbf17ba943abe1f06628f9d119437966e0fdc4c1",
+      "bytes": 2862411
+    },
+    {
+      "path": "originals/drive/dungeon-art/sewer-tunnels--yolo-02.png",
+      "sha256": "4d9adcc3d5daea17bf2bbc8b36c28c51fe214d9f4069cc41cfe3eab6e7f6395f",
+      "bytes": 2438766
+    },
+    {
+      "path": "originals/drive/dungeon-art/sewer-tunnels--yolo-03.png",
+      "sha256": "fea4dcbb7d01bc71b88c5efe41cb5cae8749fb86f4f28bfab03d61768e93a636",
+      "bytes": 2962079
+    },
+    {
+      "path": "originals/drive/dungeon-art/riverbank--yolo-01.png",
+      "sha256": "e616e5755895ec802dcd0234bc63d855d596da2ad25e9c1d27e41f4f9db2bde3",
+      "bytes": 3362284
+    },
+    {
+      "path": "originals/drive/dungeon-art/riverbank--yolo-02.png",
+      "sha256": "a00f4094f5e9988b961089c02e5d7ef4d8b15c637575f1717427f61a549e0267",
+      "bytes": 3470868
+    },
+    {
+      "path": "originals/drive/dungeon-art/natural-cavern--yolo-02.png",
+      "sha256": "8da3f574d6de52f23d3ceaaf4f58311b90563596d0c3804dd15d70346e735a77",
+      "bytes": 2784285
+    },
+    {
+      "path": "originals/drive/dungeon-art/mountain-pass--yolo-03.png",
+      "sha256": "c2e15743c00caa6d7069d603a567a3ab94cccac0f610517862f1f6d28d742974",
+      "bytes": 3327102
+    },
+    {
+      "path": "originals/drive/dungeon-art/mountain-pass--yolo-02.png",
+      "sha256": "7af6d7e8a853078fb6edb393b35b35f964c5834c15dfcceaf3117d9eba690818",
+      "bytes": 3231535
+    },
+    {
+      "path": "originals/drive/dungeon-art/natural-cavern--yolo-01.png",
+      "sha256": "d840d33449eac0ed80bb623df6cf813d14561c834c989247e824b9a293a12c32",
+      "bytes": 2983429
+    },
+    {
+      "path": "originals/drive/dungeon-art/mountain-pass--yolo-01.png",
+      "sha256": "ca4c8163da59b3365a51e12d25a9f37b8aa23478f18655f13088de93c79e0baf",
+      "bytes": 3197066
+    }
+  ]
+}
