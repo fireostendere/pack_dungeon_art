@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-paper-drake-04.png",
+      "sha256": "133637f374923ffe1a2a795e1eca601b8a901492051f9e043e49c9c92248ba07",
+      "bytes": 2171910
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-paper-drake-03-correction1.png",
+      "sha256": "5c2edce945ab30b42b3a3760691f13a0337afa3f3d34ca090c4941456ce00687",
+      "bytes": 2101802
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-paper-drake-01.png",
+      "sha256": "03276f5a09509903680e019242b507413c414d3bef5277b1515e4d8412dda55c",
+      "bytes": 2287271
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-paper-drake-02.png",
+      "sha256": "8a3dad70688f9c72ac2d8805e31e787cf99141dce703f021968da24d356cfaf2",
+      "bytes": 2401686
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pal-rai-yuk-04.png",
+      "sha256": "a1d33ccabdf3a7cdd9c6a388c92f30eb624b2005b1f378716c2a11284049ec29",
+      "bytes": 2951644
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pal-rai-yuk-02.png",
+      "sha256": "add0b7f2503c2254eaf384144e613785efa79a8075476d16cdc98f70a713fa72",
+      "bytes": 2880163
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pal-rai-yuk-03.png",
+      "sha256": "424bfe188281e1c138eb902b4746fa7635845ec874a61c3d5769253231871fce",
+      "bytes": 2947772
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pal-rai-yuk-01.png",
+      "sha256": "605402071d63922dd1a554c5edfd78aa75ff8c6c2f47a81efd2296ea510b09d1",
+      "bytes": 2994451
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pact-lich-03.png",
+      "sha256": "f0cdf266f5aac346cb05538effaf06afb7c8f8634350987019b174ac04550f9e",
+      "bytes": 2209797
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pact-lich-04.png",
+      "sha256": "96e899eba308281006639be119bb6b2a699d11c8b6a6efc2488643b0b255a117",
+      "bytes": 2253542
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pact-lich-02.png",
+      "sha256": "44845dcb1ad4c3582ce6cb8ff94b3783a6d65ae3344db967f8c2dd43c768614a",
+      "bytes": 2612800
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pact-drake-04.png",
+      "sha256": "9a8df271b4c1324a623777fd03735c1b51d66556f2d6404d678563f15f4ca04b",
+      "bytes": 2553820
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pact-lich-01.png",
+      "sha256": "a00493c11e7ffeda75ceff44cf6179a60ea0d16b21e234e45bf5064fa2f68b54",
+      "bytes": 2519567
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pact-drake-03.png",
+      "sha256": "9a970ebb257b4d963c385af82cd59c00bb4e5ced72fb04772b6da370aaf52808",
+      "bytes": 2458210
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pact-drake-01.png",
+      "sha256": "35314d872a49fb8dcd38abda477ec5fa039452ab625ee4bfaf9a1494b2955d12",
+      "bytes": 2506819
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-owl-harpy-04.png",
+      "sha256": "3a135f840005008204ce80fa651f390eb40cb54263ae5b7c3aa230b03032fffa",
+      "bytes": 2634807
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pact-drake-02.png",
+      "sha256": "fa7b01d1ca717470ef40a55582feeceb3a9af41c0d0c3e23689b69cd90b0fe32",
+      "bytes": 2633952
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-owl-harpy-03.png",
+      "sha256": "f4a30afd1bc0e8a57b37455b03124c6d1efe9b5d6b87287c5c316d51434e048c",
+      "bytes": 2802764
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-owl-harpy-02.png",
+      "sha256": "917c8383d0ab911b8dcdb46153efba296d0d082059efaafbf21d90e7c3599cce",
+      "bytes": 2717620
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-owl-harpy-01.png",
+      "sha256": "701e5eb46c7922699a825b6bc7b36d6ccf55ae480b16eefc459a51c178a2c5f3",
+      "bytes": 3168096
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ostinato-04.png",
+      "sha256": "52e217158fee00cb6c4f606442e3b0e16c72975c2ef370115060a59471998733",
+      "bytes": 2391076
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ostinato-03.png",
+      "sha256": "fab9564754aea86328ec4d8bdf974e099356987788ef9f6acce9f0682f3ea4a9",
+      "bytes": 2866820
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ostinato-02.png",
+      "sha256": "7383bcedbf9e010cbc6344e40d893d2a936225356a15d0d7f6d670f31ca276c2",
+      "bytes": 2727786
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ostinato-01.png",
+      "sha256": "f5cf4d7a816eac435828ba22422ec5f87eee34cda55434f022252f02e1c443a7",
+      "bytes": 2974931
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ogre-void-blessed-04.png",
+      "sha256": "ec22fdfc160688668054d152b8f801d5d38c46d8fd18e72577329ec624a194e8",
+      "bytes": 2422075
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ogre-void-blessed-03.png",
+      "sha256": "7e475eda2eda397eac6ae2301b03f335e228454ce7735573d663a27a41c33fea",
+      "bytes": 2445259
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-nephirron-devil-04-correction1.png",
+      "sha256": "0529cb33e66cad4e19e639b6335c0e582616c91edee4495301a3a0b9926335a2",
+      "bytes": 2889953
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ogre-void-blessed-02-correction1.png",
+      "sha256": "085c67bba1b5d28f91f877a45800fdc19bf20aa45eb7a99e0eacd613aea05db3",
+      "bytes": 2632736
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ogre-void-blessed-01.png",
+      "sha256": "ee2e910829a39e81a170cba5ed1fc7b5de51ec2b6e0d39363568ff2774687bfb",
+      "bytes": 2675721
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-nephirron-devil-02.png",
+      "sha256": "fc8bc969eb477e279187e44d6b36cbf7532aa472609ad195916b718109e2a182",
+      "bytes": 2760085
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-nephirron-devil-03-correction1.png",
+      "sha256": "1b15cfbac4b52b77833e234596ee128a1b2c5c14a0b46b90c4660a08d0a5c6fc",
+      "bytes": 2902542
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-nephirron-devil-01.png",
+      "sha256": "fe5d7ee46b56ebb3b3f00ba8c1f53722d9a9af6f68186ed8a5d99276fbf473e9",
+      "bytes": 2834644
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-myrmex-02.png",
+      "sha256": "80a8ff4993eea88bf5380cb40c6213263e042ff6e3cc0cba7a679fd4da3d2970",
+      "bytes": 3023030
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-myrmex-03.png",
+      "sha256": "95ed16ba793a4fdf99b0884ea1c05d5653e342719889e7eddd1e362634c9cb27",
+      "bytes": 2807458
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-murgrik-04-correction1.png",
+      "sha256": "e0b024cb9832847641e800a7d4d7900333fce8a1d64177d466a7e39c8142e099",
+      "bytes": 2758647
+    }
+  ]
+}
