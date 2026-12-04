@@ -1,0 +1,79 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-wallflower-a5e-02-19d7e432c248.png",
+      "sha256": "19d7e432c24894440e8a81dcdd82412abaff23a1866258623f6b20b96f6f5d9f",
+      "bytes": 2361491
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-stone-colossus-a5e-02-2e59a469c86f.png",
+      "sha256": "2e59a469c86f5a79982d4c9e9c05976539fb9759f83baae57091aa111a1fc83d",
+      "bytes": 2643561
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-weaving-spider-01-bf3fe7d3d365.png",
+      "sha256": "bf3fe7d3d365055b503e7aac9a963468d70df16a1d59b586c6ca870813567264",
+      "bytes": 2076209
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-wallflower-a5e-01-160c90edaa0c.png",
+      "sha256": "160c90edaa0cfc7453ac7593c06e76dbb7da66c0f6896a8959217778a8c89112",
+      "bytes": 2283954
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-stone-colossus-a5e-03-2b6eddd70543.png",
+      "sha256": "2b6eddd7054326c3536c378eb90c0d586d4298662eed335ef44acd84a7f7cfe4",
+      "bytes": 2811177
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-stone-colossus-a5e-01-69768bccb4d5.png",
+      "sha256": "69768bccb4d577cbb376d86e2471bf95bb4de163b409d1dc59e19317104cde09",
+      "bytes": 2859450
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-stone-colossus-a5e-04-ce1fb4d52a8b.png",
+      "sha256": "ce1fb4d52a8b07a7df4ad537267e37111f9a8cd6569489189e3a0bc6c7482107",
+      "bytes": 2859106
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-stone-golem-04-ebefd9bbbb8c.png",
+      "sha256": "ebefd9bbbb8cc2d11d9490e0ca05ed5812b0fb378c9e15e4dd08f19afb263984",
+      "bytes": 2842230
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-steam-golem-03-1a3a103130d2.png",
+      "sha256": "1a3a103130d21c7f6dd669f08668316bf7c900128735fcb9dc09b40cc6317760",
+      "bytes": 2643585
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-steam-golem-01-6f4d205b6d48.png",
+      "sha256": "6f4d205b6d4846db287872b3fbd2b1a3273410e77a45f6df93af3ad48858fb00",
+      "bytes": 2566488
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-stone-golem-02-2d2a1c5efcc0.png",
+      "sha256": "2d2a1c5efcc0e5fc1c87bfa5b5c583f49684a1761dfbbb609f2feb9b3fbf0335",
+      "bytes": 2770947
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-stone-golem-03-35855ffa1813.png",
+      "sha256": "35855ffa181326faff6e48b4cf0b32b9971445c6c6655d1100f61af147e3e645",
+      "bytes": 2711870
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-stone-golem-01-05e6e8077ec9.png",
+      "sha256": "05e6e8077ec9c811d3661d75a0ed1db19734bcd35ea0de0e6286b6b9c827c15a",
+      "bytes": 2605435
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-servant-of-the-vine-01.png",
+      "sha256": "8cc4c70bc2f194f7bd4299114339b60048aae9829eb97e622d3b9cd2e4fdd518",
+      "bytes": 2475730
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-weaving-spider-04-d4557e430bc2.png",
+      "sha256": "d4557e430bc27e8af7e2e94638f1a36ff297dbba60825f03e89e3829e4dd3ed8",
+      "bytes": 2186584
+    }
+  ]
+}
