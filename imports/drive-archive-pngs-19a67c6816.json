@@ -1,0 +1,119 @@
+{
+  "images": [
+    {
+      "path": "archive-art/drive/0e94c31ebba7/publication/creatures/originals/pony/01.png",
+      "sha256": "6f56e41ac01091e4a8e26f089b9bd2e37a65ce22c14b0c245c2e59d451858879",
+      "bytes": 2751515
+    },
+    {
+      "path": "archive-art/drive/b9edbdccd713/originals/manor-hall/normal-01.png",
+      "sha256": "c14668ee273874b7b45f64965b944edfa776283da9d2726c6448148db42fad1b",
+      "bytes": 2745947
+    },
+    {
+      "path": "archive-art/drive/bf8f2c24aa0f/publication/creatures/originals/white-dragon-wyrmling/03.png",
+      "sha256": "926fd3cfd27074dff1cc48c7ae7af85ed3d05880cf20b35f6fb5afcd40f8b555",
+      "bytes": 2748132
+    },
+    {
+      "path": "archive-art/drive/27166ebb5f7b/originals/02.png",
+      "sha256": "68ac733b222675aefacb76950b9a3304d21cb56a79f1b0c2b007ce4670a3d93f",
+      "bytes": 2747608
+    },
+    {
+      "path": "archive-art/drive/8b9b85de34c4/originals/general-store/normal-01.png",
+      "sha256": "1a120e5cdc7d7d677cd56c7ca680f667ebcc61ef181dc053e5526c2fccfc760b",
+      "bytes": 2766394
+    },
+    {
+      "path": "archive-art/drive/efd2ce63c77e/publication/creatures/originals/worg/04.png",
+      "sha256": "92a36bbf4f52180887cbc4d852fec7054a33fee2020c1deda29d377a44cddbaa",
+      "bytes": 2757330
+    },
+    {
+      "path": "archive-art/drive/a53ca1cb014a/publication/creatures/originals/quipper/04.png",
+      "sha256": "4a4ee4f89a14e8fb30b09dd10d37271730bfa34930e2d2275f13e1908b224864",
+      "bytes": 2759981
+    },
+    {
+      "path": "archive-art/drive/aa3a96a163e8/publication/creatures/originals/raven/04.png",
+      "sha256": "10112ee2ee9cb859828cdd5d5b7beeedace19da05f5df102fd98e7f458053283",
+      "bytes": 2765992
+    },
+    {
+      "path": "archive-art/drive/60309c51c511/publication/creatures/originals/shrieker/02.png",
+      "sha256": "7588e476f1b729da8993cdf372655d71bbb7842050c2cbe373be220b4f648b2e",
+      "bytes": 2768509
+    },
+    {
+      "path": "archive-art/drive/c0bc9bb08076/publication/creatures/originals/ochre-jelly/02.png",
+      "sha256": "77548ab08006a7ff8b1af7441914b83ae0d57ae5e83d1688ccf9e8f94ca54a79",
+      "bytes": 2769892
+    },
+    {
+      "path": "archive-art/drive/452f5480d7de/publication/creatures/originals/panther/04.png",
+      "sha256": "86933feefbb19cff5373fffb67b1f18df72261a86bf46020857b713ddab3732a",
+      "bytes": 2772553
+    },
+    {
+      "path": "archive-art/drive/2242733062f8/originals/crypt/normal-01.png",
+      "sha256": "e9416a185f98748e2538df8d530be9d10377cdc01d5ac9b505c15f829619f6a9",
+      "bytes": 2772865
+    },
+    {
+      "path": "archive-art/drive/0e32f7b5c20b/originals/grassland/normal-01.png",
+      "sha256": "44659746eec250a6fcc8f2d33e05367cacdcddfaa714223bdbf335115c9aea05",
+      "bytes": 2775360
+    },
+    {
+      "path": "archive-art/drive/e54839859e25/originals/armory/normal-01.png",
+      "sha256": "b6874f516ba9d197a093a966ee3647aa99c857c6e0669e18e3a5bc17d7e37bd3",
+      "bytes": 2776977
+    },
+    {
+      "path": "archive-art/drive/76d3d650b8ce/originals/portal-nexus/normal-01-attempt-02.png",
+      "sha256": "e35267094c9c0c76337406cf84bb857c726c2e2947ed892dcaed4d9e9c172038",
+      "bytes": 2780886
+    },
+    {
+      "path": "archive-art/drive/d9385e47bf8c/publication/creatures/originals/saber-toothed-tiger/03.png",
+      "sha256": "c8335dde1970ea941134b410c476328a70b5d435497b55033e6ac2f4dcc05679",
+      "bytes": 2777294
+    },
+    {
+      "path": "archive-art/drive/64d283aaf938/publication/creatures/originals/steam-mephit/01.png",
+      "sha256": "e6781603b86ce9b02fc2bf1ddafbc59c70cff9d3ff65ae719ba07bd8bc71fb91",
+      "bytes": 2781259
+    },
+    {
+      "path": "archive-art/drive/0c96b46fd29b/publication/creatures/originals/rhinoceros/03.png",
+      "sha256": "00798bf6d8b90ab7633b79b99fd12ae066ddb012aa5f133beee09e45315dea19",
+      "bytes": 2782206
+    },
+    {
+      "path": "archive-art/drive/8d30fb88b2b8/originals/dungeon-corridor/normal-01.png",
+      "sha256": "e68d4e72db5854ebb10d9ce0609ee09121a46d74dc2df5c7621bfa4d6bf4655d",
+      "bytes": 2781903
+    },
+    {
+      "path": "archive-art/drive/8316359db9e5/publication/creatures/originals/guardian-naga/01.png",
+      "sha256": "8dbae88f033dc7417b0c7d5d345cbfd93480c23d477bc876a259ade314ae68a6",
+      "bytes": 2782894
+    },
+    {
+      "path": "archive-art/drive/250758315b6a/originals/bandit-hideout/normal-01.png",
+      "sha256": "de94fee0629b2d0e189164f1bac9420b0df38f292be7d0eac2417082dd0dba1c",
+      "bytes": 2785140
+    },
+    {
+      "path": "archive-art/drive/d5dac14f868b/publication/creatures/originals/warhorse/02.png",
+      "sha256": "9065e67a92b63c915c4dc030f4b0e434f23d257593577f8db7805eb04a85753c",
+      "bytes": 2790668
+    },
+    {
+      "path": "archive-art/drive/bf30c1e82136/originals/catacombs/normal-01.png",
+      "sha256": "cf10bfcce0ba8c13f4bbb9d5564382952708e0f5929ad52952c8d802dc913f68",
+      "bytes": 2794709
+    }
+  ]
+}
