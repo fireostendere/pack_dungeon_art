@@ -1,0 +1,79 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/witch-hut-yolo-02.original.png",
+      "sha256": "03676d9b474ba9a52903395c52260052b79817e95ba2368a4ad58732c75f5d8c",
+      "bytes": 3141028
+    },
+    {
+      "path": "originals/drive/dungeon-art/witch-hut-yolo-01.correction.png",
+      "sha256": "851192ef0e488736e2715c68156e8930d02849fedf9ff6526f1e777b5dd5ed8d",
+      "bytes": 2760467
+    },
+    {
+      "path": "originals/drive/dungeon-art/wayside-shrine-yolo-02.original.png",
+      "sha256": "308af4bb913d020967c724580d45333a7326848555b093312f7e69c0f2ca9f23",
+      "bytes": 3282230
+    },
+    {
+      "path": "originals/drive/dungeon-art/wealthy-district-yolo-02.original.png",
+      "sha256": "41f7725928f8717cc6d306f97946c4d797a9b8c06b2ed4c9171b9a0c5d90d060",
+      "bytes": 3136021
+    },
+    {
+      "path": "originals/drive/dungeon-art/wealthy-district-yolo-01.correction.png",
+      "sha256": "e54b7da6cea05efc4d23124dd571d90dce47633926108a92067b796bbd328148",
+      "bytes": 2849764
+    },
+    {
+      "path": "originals/drive/dungeon-art/waterfall-yolo-02.original.png",
+      "sha256": "679aaa3f77b723b4632bab97232ba813de552ab52b1783d93f888acf782c536b",
+      "bytes": 3301405
+    },
+    {
+      "path": "originals/drive/dungeon-art/watchtower-yolo-02.png",
+      "sha256": "85a08bc8207753f28795875f72aaa31dbb1f57396f138455aba092f9a4c55113",
+      "bytes": 2803940
+    },
+    {
+      "path": "originals/drive/dungeon-art/waterfall-yolo-01.correction.png",
+      "sha256": "3355a3166e99246b24f5c7c532e8e277ed90231dd6d8ced08f6b11278c76ab11",
+      "bytes": 3050826
+    },
+    {
+      "path": "originals/drive/dungeon-art/mountain-trail--yolo-02.png",
+      "sha256": "a035e0c5d5cb11dad41628a011d02e4112ece0ee95e72a6425a003721f21ae4f",
+      "bytes": 3370569
+    },
+    {
+      "path": "originals/drive/dungeon-art/art-f9980d6a67b9b40816ba7143711ddc09d5a326fb7f01be431be1339b548e5ede-png.png",
+      "sha256": "19c3490364890e08abe41f07d0fe507b0204064a70d761c9519e6efc8fb35901",
+      "bytes": 3367176
+    },
+    {
+      "path": "originals/drive/dungeon-art/mushroom-grove--yolo-01.png",
+      "sha256": "794ab394149022fc0039adb1aa8183cd9d09843e02d167bcbc6f053dbdd8d704",
+      "bytes": 3293437
+    },
+    {
+      "path": "originals/drive/dungeon-art/mountain-trail--yolo-01.png",
+      "sha256": "cfae61ef0f56fa249db67234a15887b845f89c58de70fe3efd067c0bb5d9a135",
+      "bytes": 3266136
+    },
+    {
+      "path": "originals/drive/dungeon-art/mine-shaft--yolo-01.png",
+      "sha256": "c4c3c9f933be7f6cca4ffeafab885c4e60e792351dd455362ab4c37d898ef45a",
+      "bytes": 2902163
+    },
+    {
+      "path": "originals/drive/dungeon-art/mine-shaft--yolo-02.png",
+      "sha256": "1700f9fbceb8e0097d0884328d5a529748311b7f2832379952878c17b6544a2b",
+      "bytes": 2781834
+    },
+    {
+      "path": "originals/drive/dungeon-art/mine-entrance--yolo-02.png",
+      "sha256": "f105bc17bbbc9d76393d0d05ca93bca5dd8731e88481db285f677f940e68293d",
+      "bytes": 3407274
+    }
+  ]
+}
