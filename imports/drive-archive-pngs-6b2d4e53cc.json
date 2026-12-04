@@ -1,0 +1,124 @@
+{
+  "images": [
+    {
+      "path": "archive-art/drive/9fec173b7dec/publication/creatures/originals/satyr/04.png",
+      "sha256": "e0391adfd9456cb96e569f494c336144a2a45257cb9041c909fbb66d1e318cb5",
+      "bytes": 3081295
+    },
+    {
+      "path": "archive-art/drive/f8d734c80c08/originals/castle-exterior/normal-01.png",
+      "sha256": "3976e96b3f301f7129ee45e4b67ea01731b16ac0af946a60c8c0ed0ffd456458",
+      "bytes": 3069455
+    },
+    {
+      "path": "archive-art/drive/0ff2ca700f46/originals/canyon/normal-01.png",
+      "sha256": "e556089c953f847bd63b05eb572a45a3ccb94dc7b650029e102a75f8726394c4",
+      "bytes": 3063926
+    },
+    {
+      "path": "archive-art/drive/c0f765244dba/originals/shoreline-scrapper/02.png",
+      "sha256": "9ab3ad7ed311ede170279413e55a2a10b15da2f191896472231010438b13ac78",
+      "bytes": 3065800
+    },
+    {
+      "path": "archive-art/drive/5179ad62ee27/originals/pier/normal-01.png",
+      "sha256": "dd73a2715410b1b331dbff449e51981ebced955196cba7ddd89acf15587410eb",
+      "bytes": 3096177
+    },
+    {
+      "path": "archive-art/drive/e0ddbac9cbc9/originals/cliff-ledge/normal-01.png",
+      "sha256": "389f521ad9bd86073116f9f139089f9e58f7613618445af5d28431bd873b91d8",
+      "bytes": 3085738
+    },
+    {
+      "path": "archive-art/drive/88e79ec34d63/publication/creatures/originals/octopus/04.png",
+      "sha256": "85cbcb1a2c039bc35e55d2d01b27f168a78f18007a0722e0311e60762f692d3a",
+      "bytes": 3086240
+    },
+    {
+      "path": "archive-art/drive/6102f7360fdc/publication/creatures/originals/tyrannosaurus-rex/03.png",
+      "sha256": "a26adbd48e37bb2d6c817a8347f4d7fad06d0bd37276b15fa6a567792b492b2f",
+      "bytes": 3090292
+    },
+    {
+      "path": "archive-art/drive/a83ea626808a/publication/creatures/originals/poisonous-snake/03.png",
+      "sha256": "c4ac79a3609b66df7581f0dda78b8813f239f07c5bdeaa9d47ac16d750054c66",
+      "bytes": 3096485
+    },
+    {
+      "path": "archive-art/drive/eaf37efc8cdc/publication/creatures/originals/rhinoceros/01.png",
+      "sha256": "8676863ab762aa850412325c92b7a384d2e8f9f03669a1cbe728b77bfcd4c24e",
+      "bytes": 3121277
+    },
+    {
+      "path": "archive-art/drive/1f407fbf0070/publication/creatures/originals/troll/03.png",
+      "sha256": "f06e6221d71dc9749e1a53fb7867b73e7853f62dc7bab42bb894e65fe05f86f5",
+      "bytes": 3102525
+    },
+    {
+      "path": "archive-art/drive/d40df942d2cf/originals/town-street/normal-01.png",
+      "sha256": "641c9c7910d26e72469981feebc18f3f587ea370cc7cc3ee14ac48dd362ba74d",
+      "bytes": 3097403
+    },
+    {
+      "path": "archive-art/drive/0ba4e45018ef/publication/creatures/originals/worg/03.png",
+      "sha256": "6a1ebdbde55ee71222339b5372fc93f3ca191de6a2b5bd0ca712464b73f9d7eb",
+      "bytes": 3135430
+    },
+    {
+      "path": "archive-art/drive/c7932c9aa1d6/publication/creatures/originals/rhinoceros/02.png",
+      "sha256": "21e4f0e0a97c8d4b52f9956af86598f2c48e948ec4137a3abbe75090a01dde0c",
+      "bytes": 3123518
+    },
+    {
+      "path": "archive-art/drive/a60a0eb36ffa/publication/creatures/originals/worg/01.png",
+      "sha256": "e4e4151c2979d116c98ae05b02ae9b2fbf4d23672858e94949986caf305efa8a",
+      "bytes": 3126159
+    },
+    {
+      "path": "archive-art/drive/b660b76cbd9f/publication/creatures/originals/troll/02.png",
+      "sha256": "2d02d212e8334cb26177fa0221bc7098eab08d1392cea762c96c9521ecef9bd5",
+      "bytes": 3127546
+    },
+    {
+      "path": "archive-art/drive/afbd00e78cc1/publication/creatures/originals/water-elemental/04.png",
+      "sha256": "7af35f8ce818d9c485628eb1636ca860590009d1f5d483adceb4da1de7a91805",
+      "bytes": 3135784
+    },
+    {
+      "path": "archive-art/drive/c4923119612c/originals/jungle-path/normal-01.png",
+      "sha256": "180ca28d6a08a841c3c39d13ce5b63f6fbc1fe79294a1c37edfd0baa18911675",
+      "bytes": 3148558
+    },
+    {
+      "path": "archive-art/drive/c8b0c6b165fc/originals/pirate-cove/normal-01.png",
+      "sha256": "189f1635df80002394b4e487f2b14c30081ad3ec6953af377c9d850fb47f6cb6",
+      "bytes": 3151188
+    },
+    {
+      "path": "archive-art/drive/877675325f96/originals/crystal-cavern/normal-01.png",
+      "sha256": "a8cd4b2f2b2ebe1866a67ed21bac5813cb2aa8f86f13e7d371ff354632f60403",
+      "bytes": 3150314
+    },
+    {
+      "path": "archive-art/drive/5e88952503ab/originals/dwarven-mine/normal-01.png",
+      "sha256": "6790fc150fc36ac9314c52f2111f435b8ed7b51783d5a3f97546ec52a6719abb",
+      "bytes": 3157756
+    },
+    {
+      "path": "archive-art/drive/e87daff61640/publication/creatures/originals/triceratops/04.png",
+      "sha256": "627b1474f0edaf9df0637e028c8d49c5f1569ce59ca701fa8f53b77053680a04",
+      "bytes": 3164278
+    },
+    {
+      "path": "archive-art/drive/eedb83b9f153/publication/creatures/corrections/triceratops/04/04-original-rejected.png",
+      "sha256": "924e6c2f71c6ceb4c7580f1b4418191fabe5bb1768ba8e4f284453563b209162",
+      "bytes": 3172984
+    },
+    {
+      "path": "archive-art/drive/ebe9b74e3e95/originals/castle-courtyard/normal-01.png",
+      "sha256": "f7bae8551681db350b092e3d449f957905a9763dfa104831ed1a15c18d7c043f",
+      "bytes": 3175115
+    }
+  ]
+}
