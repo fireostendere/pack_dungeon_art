@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/catacombs--yolo-03.png",
+      "sha256": "279b99e188a3ff3d96ac56148a9f226744901b8690dc0558764888b2fbac2427",
+      "bytes": 2669763
+    },
+    {
+      "path": "originals/drive/dungeon-art/catacombs--yolo-02.png",
+      "sha256": "32531d96a4797eaf3b87c9e8d72aefb7fb1ba8c3858952500134291bf7c8ef72",
+      "bytes": 2394593
+    },
+    {
+      "path": "originals/drive/dungeon-art/catacombs--yolo-01.png",
+      "sha256": "4b994ade52621e103b28f9a03e8d22bed644bbe761418b0ef2f9f497e90a09ed",
+      "bytes": 2510747
+    },
+    {
+      "path": "originals/drive/dungeon-art/castle-exterior--yolo-03.png",
+      "sha256": "f273423d6c2c2a86a727e91f6c2d54ebc0404efc4f560a553c8dfd66fc623772",
+      "bytes": 3046211
+    },
+    {
+      "path": "originals/drive/dungeon-art/castle-exterior--yolo-02.png",
+      "sha256": "424c79beff20205daa9a2b22b67495339f23ddc83f29255f3b3a61bf3be789b7",
+      "bytes": 3119162
+    },
+    {
+      "path": "originals/drive/dungeon-art/castle-exterior--yolo-01.png",
+      "sha256": "39d7ba8d54cf280056e7bebb0a2712029279295e4158aba8c54004ed07085f80",
+      "bytes": 3192712
+    },
+    {
+      "path": "originals/drive/dungeon-art/boss-chamber--yolo-03.png",
+      "sha256": "13cff6f12f2e9cbac877a87668e748be9748c4a8ea06596ba690955f1450836a",
+      "bytes": 3024996
+    },
+    {
+      "path": "originals/drive/dungeon-art/boss-chamber--yolo-02.png",
+      "sha256": "46dde2afdb8584d1b655c13b4cae4b9c352cb9ebd3a748a23c6b30ed8694e479",
+      "bytes": 2435551
+    },
+    {
+      "path": "originals/drive/dungeon-art/boss-chamber--yolo-01.png",
+      "sha256": "3fb8a18b4435399874a04061ea91dee77360a2b9097b9809d91119633781476e",
+      "bytes": 2287728
+    },
+    {
+      "path": "originals/drive/dungeon-art/blacksmith--yolo-03.png",
+      "sha256": "0459b19d016ed48f2067a5da754dfc1b76a1ccefbfe5fb58f8fa92056b14d033",
+      "bytes": 2825619
+    },
+    {
+      "path": "originals/drive/dungeon-art/back-alley--yolo-03.png",
+      "sha256": "dbe937fadad8c28f14beae23e3661c5fc11b3a81a8f73adc84aef28278fd1517",
+      "bytes": 2860181
+    },
+    {
+      "path": "originals/drive/dungeon-art/blacksmith--yolo-01.png",
+      "sha256": "4b0efa22b06c893755544630b39508e327a8d231c359bff09cef7dcf0a009080",
+      "bytes": 2355119
+    }
+  ]
+}
