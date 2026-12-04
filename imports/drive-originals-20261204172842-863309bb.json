@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/cellar--normal-04.png",
+      "sha256": "3a6b65a2b5ff6a7528cdd488552996fbe822ea77ebbae656de893d31a5d71575",
+      "bytes": 2409543
+    },
+    {
+      "path": "originals/drive/dungeon-art/cemetery--normal-04.png",
+      "sha256": "3360ad640cb5c0fc31b21b57fd59e2caca5725a31d5b8e0368c40401342ed406",
+      "bytes": 3019441
+    },
+    {
+      "path": "originals/drive/dungeon-art/chapel--normal-02.png",
+      "sha256": "4b65edc32a063261d96b87362fb77d78174608cc4f0a10f8ae0864cc80136d29",
+      "bytes": 2308016
+    },
+    {
+      "path": "originals/drive/dungeon-art/cellar--normal-03.png",
+      "sha256": "6d41f86872935eccc1d2368cf3c95c614ea48eeff69bca3de056b214bfac79f0",
+      "bytes": 2606166
+    },
+    {
+      "path": "originals/drive/dungeon-art/castle-courtyard--normal-04.png",
+      "sha256": "5939298746acc32314613dd046d95ee7fbb1dfe1fa65046f9d97edca95f97c0a",
+      "bytes": 2834559
+    },
+    {
+      "path": "originals/drive/dungeon-art/cellar--normal-02.png",
+      "sha256": "44f7db9b107b49b6f08fa5feea09f702e4f61392f4753fcd39856dd88d24408d",
+      "bytes": 2563085
+    },
+    {
+      "path": "originals/drive/dungeon-art/canyon--normal-04.png",
+      "sha256": "cf843434cd00b548af60827255a4c9b79e78deff061c38ae19cbd567f8d1d3cc",
+      "bytes": 3193745
+    },
+    {
+      "path": "originals/drive/dungeon-art/castle-courtyard--normal-03.png",
+      "sha256": "94080faa249ca120a8cbedc151dd34210ca55986a8d2a9b81aed46a974e34066",
+      "bytes": 3263665
+    },
+    {
+      "path": "originals/drive/dungeon-art/castle-courtyard--normal-02.png",
+      "sha256": "22f3655804be2a80a7045a3c242c3d2baa190532b1d76f3bb6504cca829aaf49",
+      "bytes": 3115971
+    },
+    {
+      "path": "originals/drive/dungeon-art/canyon--normal-03.png",
+      "sha256": "235911d44af967fd6366a16ff16626613bfaf3e7996cddbd54d671d4c43e753f",
+      "bytes": 2976661
+    },
+    {
+      "path": "originals/drive/dungeon-art/canyon--normal-02.png",
+      "sha256": "4bfe3402b84163413213365ae856639e696726055ea05db20a44ed74e109dfee",
+      "bytes": 3063362
+    },
+    {
+      "path": "originals/drive/dungeon-art/beached-shipwreck--normal-03.png",
+      "sha256": "c3ddb8980d788cbba9a03a8b3b4d8ecc78c2bbf915e80e0e98505f83ca512dae",
+      "bytes": 2925747
+    }
+  ]
+}
