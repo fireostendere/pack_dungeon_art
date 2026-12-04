@@ -1,0 +1,79 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-river-dragon-wyrmling-a5e-02.png",
+      "sha256": "d221c1fae8fa6c594daa3e3c448108ebce4565d9e2933b4e0b172d98edbdbb7d",
+      "bytes": 2628601
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rotting-wind-01.png",
+      "sha256": "d71cccd4894a9f1925509901c0615bdc2e623885512485f22e597f64de220440",
+      "bytes": 2716562
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-roc-02.png",
+      "sha256": "c78467e65c264d00fc86644cde978046ca99c512364e9ff063505cde356466d8",
+      "bytes": 2939668
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-river-dragon-wyrmling-a5e-01.png",
+      "sha256": "4b666768debf2fde2f0de26535fc54d8aa2cd2446036729461a5cbff5501cc8b",
+      "bytes": 2949661
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-repository-03.png",
+      "sha256": "25457705d3799607c83321240148977cb877fe5e76433c94c9917be0ea31420c",
+      "bytes": 2956862
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rotsam-04.png",
+      "sha256": "33b1c9941a993192ee5a14306311490a7e1d5bf51f2f7597a54e7efc98a98606",
+      "bytes": 2373474
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-roc-01.png",
+      "sha256": "b250da768a6642da28363b272a3db147d49c64a887f5b145cfe45825ee3198e0",
+      "bytes": 2827105
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ring-servant-04.png",
+      "sha256": "377fec07911e2a74e2ef17a5f67934a19b7eeaf9acf819e06f05e7cf50ade993",
+      "bytes": 2272295
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-repository-02.png",
+      "sha256": "83d96277c0da19219c72fdd2d2cb51934404ffca6c3d9c872dd3b3c3c063dad6",
+      "bytes": 2777563
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-roc-juvenile-a5e-04.png",
+      "sha256": "39232de42dce7adcc0ce065c64871aa101258c1ecc8270daa68e883366a10b36",
+      "bytes": 2654279
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rotsam-03.png",
+      "sha256": "34b8527ba8f50705204a146bed99855dbe7d425d9fff4e7b3c11e7e9d0800380",
+      "bytes": 2375746
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-repository-01.png",
+      "sha256": "13035adf309bc03958bad8d71ca707e418aa839f7f2436316b84b7a615f3d86e",
+      "bytes": 2838426
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ring-servant-03.png",
+      "sha256": "ef8655e720db1315f32f0369ec949ce2a581f08596842eb79cbf9ff0c70cd9d6",
+      "bytes": 2127720
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rotsam-02.png",
+      "sha256": "dd997d4899a7461c830cc54f26cbb3a7055c3bc7b776440a5c32bb88cbb580d1",
+      "bytes": 2415652
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-roc-juvenile-a5e-03.png",
+      "sha256": "4d572faeb023e0840a68d1ceb0c88d6be2ca13dbf91673bb7ed8937bc79df615",
+      "bytes": 2780611
+    }
+  ]
+}
