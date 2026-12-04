@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/portal-nexus--normal-03.png",
+      "sha256": "4b3187f7041cbfbafae6200d2be37f461ba6162acb31307266f690224c6e2dc1",
+      "bytes": 2618721
+    },
+    {
+      "path": "originals/drive/dungeon-art/pirate-cove--normal-04.png",
+      "sha256": "54d7bdaee267d3135b2dd400bd4d0b54f488f44291657035e0bba207c7baccb8",
+      "bytes": 3184715
+    },
+    {
+      "path": "originals/drive/dungeon-art/pirate-cove--normal-03.png",
+      "sha256": "8cca051f12059e42e7df4b17d6f772f908c095404ecabe9a6b11ae8959e7f1e5",
+      "bytes": 3311541
+    },
+    {
+      "path": "originals/drive/dungeon-art/pirate-cove--normal-02.png",
+      "sha256": "614ec73fddae014ae674908e43f3a1b17d8fa4d77bae0aebbe5d75a7f424896f",
+      "bytes": 3429495
+    },
+    {
+      "path": "originals/drive/dungeon-art/pine-forest--normal-04.png",
+      "sha256": "f677b3a0a065edb4354c3bc1ef57bdede966cad38f980eb4714f2a3a88861eb6",
+      "bytes": 3339455
+    },
+    {
+      "path": "originals/drive/dungeon-art/pine-forest--normal-03.png",
+      "sha256": "043be6ae8434ef813315a594808750c3f8ac7029b1b0ca77aa2da558a46cd38f",
+      "bytes": 3691041
+    },
+    {
+      "path": "originals/drive/dungeon-art/pine-forest--normal-02.png",
+      "sha256": "a5c6250207a4065ba113328a76da42741f0f488c91c04ecbf4b7e32b55ee6024",
+      "bytes": 3433103
+    },
+    {
+      "path": "originals/drive/dungeon-art/pier--normal-04.png",
+      "sha256": "d7f0ff03ad385846fe114d3b687fb5ea64500d5c0b2aa309216e316ea30f7e20",
+      "bytes": 2777767
+    },
+    {
+      "path": "originals/drive/dungeon-art/pier--normal-03.png",
+      "sha256": "784fcf38ee7dd6fdb344b339be749a176a6ed2dc66bd6d72ab76870d75716ca1",
+      "bytes": 2835090
+    },
+    {
+      "path": "originals/drive/dungeon-art/pier--normal-02.png",
+      "sha256": "8760e0e6100f42a7c303a8c71c627f3c919172c42f8d8efbfe4176af0a6ae466",
+      "bytes": 2946184
+    },
+    {
+      "path": "originals/drive/dungeon-art/overgrown-ruins--normal-04.png",
+      "sha256": "4af9686a802d3e746c972c218f6155ca220c6b21b1a703b8224e8bb501e8f700",
+      "bytes": 3300723
+    },
+    {
+      "path": "originals/drive/dungeon-art/overgrown-ruins--normal-03.png",
+      "sha256": "0cbadc5851c45d5fab2e4b5e195078b5ea26086e4b0e4eb916d2d9484f728f73",
+      "bytes": 3423614
+    }
+  ]
+}
