@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-salt-golem-01.png",
+      "sha256": "bd6de5a33b75e1e4a0d36506ef414c226d62d62a5a31f527adc519bca4ed0d9f",
+      "bytes": 2514193
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sand-worm-a5e-02.png",
+      "sha256": "b6a65b236080249d7a8834602cd25612135048788f2c43cbc248a8edc3db265c",
+      "bytes": 3072643
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-salt-devil-04.png",
+      "sha256": "328962a2210b274113d277c440a0d30584a9325b14a94ac330661a65e475d615",
+      "bytes": 2490113
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ruby-ooze-02.png",
+      "sha256": "ae62c8554cc3d3fe0dedd5e6e1de3acf4abe8f245e9989620987458dea6eb73a",
+      "bytes": 2857047
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rust-monster-03.png",
+      "sha256": "fc78b4339ea9a50edbfa4bb7bea0ce7ea1d2e365842955120751ac264d3e9dc9",
+      "bytes": 2616064
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rust-monster-02-correction.png",
+      "sha256": "ee40091d10f80d0f3a377575f40f6e8ec30f647e5d2b41a033f51a8caf1cfff0",
+      "bytes": 2704301
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sand-worm-a5e-01.png",
+      "sha256": "66830e5f8814f21f719d860a594f4735817d113bd5aecf4ced380fdaf7aee679",
+      "bytes": 2770682
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-salt-devil-03.png",
+      "sha256": "bcf0f0552c9810dd17132d3ac23dd76f61739f1d192f9bac4a0f6db5e9e68a15",
+      "bytes": 2454726
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ruby-ooze-01-correction.png",
+      "sha256": "176344dc595e1579a6a9e2335df78c2fef7d5dda6272caee830990f64a185518",
+      "bytes": 2676951
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sand-spider-03.png",
+      "sha256": "a440bee6dfa11e83fc3cbcf4c1dabf7adbf69bbf24af0bddb05d5384c68f1282",
+      "bytes": 3293446
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rust-monster-01.png",
+      "sha256": "53cf4fc03049b9ce698497c7625dcdb63043f4281fa27560e4faed6c0f07cd4f",
+      "bytes": 2769635
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rubezahl-04.png",
+      "sha256": "544276061eb9d5c321169b3abd034ef4b9bef467efb4df7cf5663c8e79d29246",
+      "bytes": 2662572
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-salt-devil-02.png",
+      "sha256": "6a81de4bc3f5aad1036841ac9a500ee654bdc934f04143846f27859718768317",
+      "bytes": 2843120
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rust-drake-04.png",
+      "sha256": "5d6d91e37be2c284d49121f81d139f3f48bd9cbc08956a859ff2c2e86056c31e",
+      "bytes": 3018927
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-salt-devil-01.png",
+      "sha256": "abd7e655ccbd4fcaaf879f24c33f8a1cb7e45f204adad5557f2afe75a791f8e5",
+      "bytes": 2580725
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rubezahl-03.png",
+      "sha256": "1d9d82657180927f55234b95e99372908e3de635cf653a54218a1599d029ea40",
+      "bytes": 2606061
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sand-spider-02-correction.png",
+      "sha256": "e7510ef2d483b64ea3ac924aeb9603b996c7e917d60123edc0f6871d051e0d4c",
+      "bytes": 3270051
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rust-drake-03-correction.png",
+      "sha256": "a8820552899180e5a746179515116b9a61ac90a3f1d9d4a9d4107e23936d15b2",
+      "bytes": 2750633
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sand-spider-01.png",
+      "sha256": "2101cf5a33f66a0554d6effa0f04e0a355d2454acb61ecf441d937096b70a469",
+      "bytes": 2805644
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-salamander-nymph-a5e-04.png",
+      "sha256": "6d9504a86e8b2d124e2dbfff40fed4833657f0c491abcf1945aea7c9e39d6c5d",
+      "bytes": 2461253
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rubezahl-02.png",
+      "sha256": "7b9b476825c6c0b660309eed10efc4f16c792c303f3d7941c8b8398206d4e5d4",
+      "bytes": 2482911
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rochade-03.png",
+      "sha256": "48ce6a165d08518219ff9fd58eeb08782322eb985a22181e8e761b6a7b11fb2f",
+      "bytes": 2475895
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rochade-01.png",
+      "sha256": "dac0c7dc28680eb17b8cab38984c163c0fcb64121c468d9d74daf2916f7189f7",
+      "bytes": 2313621
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-revilock-a5e-03.png",
+      "sha256": "05f74c6f8cadc8c57a8d220a9c0036e4b2602e7e47bb40380986c0828d5be400",
+      "bytes": 2523052
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-riverking-tob1-2023-01.png",
+      "sha256": "dc5682f29fafb4cb273f874d95a8590d1a6e65c1c2154bd5d04fd5f23ac8d405",
+      "bytes": 2653097
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-river-dragon-wyrmling-a5e-04.png",
+      "sha256": "2a7f088a95fca5ee4fb34bcaeab865ead5de13a2c5a46cc4c3aebe0675362412",
+      "bytes": 2675829
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-revilock-a5e-02.png",
+      "sha256": "9d91b90782653b04998a26887ce696f39fbcb37ca68ffb86163fb7670148b656",
+      "bytes": 2423146
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rubezahl-01-correction.png",
+      "sha256": "3664b518560d5c8907d130b7b7f6ef6450f5371400a0fffe70554d94787ec8c8",
+      "bytes": 2512320
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rotting-wind-04.png",
+      "sha256": "a56df337e116e44ece7c82b6039f99aa27302b67845ec3fd9df2fd2dd4c36f96",
+      "bytes": 2538903
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-river-dragon-wyrmling-a5e-03.png",
+      "sha256": "1e5b41f2bdd062c679efbb2b258ab6ba1e6e8b77343573c430ca5203c57cd22d",
+      "bytes": 2439189
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-roc-04.png",
+      "sha256": "48e9a81908418fe4906ea50c4092e9a3f919f5f20c90416b0accff8a5f8025b0",
+      "bytes": 2965137
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-revilock-a5e-01.png",
+      "sha256": "2063c128462710a3f268e4be736daa7dd8ccd14c662eb49dd2fca36ee73d0a4d",
+      "bytes": 2726707
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-roc-03.png",
+      "sha256": "491b718f645dcd7e0486be7bef91d8f80b5ae09a9916bbd24e68520e36faa656",
+      "bytes": 2695313
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rotting-wind-02.png",
+      "sha256": "b9c73bdba8c35b58d0f793fcb9c0ca4c89244b24a2273ef2e2efeacac50b8123",
+      "bytes": 2961755
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-repository-04-correction.png",
+      "sha256": "0f1f3efa38c9675cc3703f9983b6418c9f733fbbc2ad8a52e70935a602c4250b",
+      "bytes": 2468244
+    }
+  ]
+}
