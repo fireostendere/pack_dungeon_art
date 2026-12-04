@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/dragon-lair--normal-04.png",
+      "sha256": "d1bdc3cc807a7b43ec3492cf17a609a1c806a900711a5d48c443e0d89845e666",
+      "bytes": 2513088
+    },
+    {
+      "path": "originals/drive/dungeon-art/desert-dunes--normal-04.png",
+      "sha256": "53612f30ee2c12bdb45a1ceb74a85da5a7dbdee255eed866037c4b21590d1714",
+      "bytes": 2015488
+    },
+    {
+      "path": "originals/drive/dungeon-art/dragon-lair--normal-03.png",
+      "sha256": "9b30f4005a18b11944a4ab95cef3c1c422edfd4e8ab6fe6cba9421fb85ccc197",
+      "bytes": 2988687
+    },
+    {
+      "path": "originals/drive/dungeon-art/desert-dunes--normal-03.png",
+      "sha256": "17a015645f3ab7e14ec89c9e157ed588937191614dba6a056b1dd8e840bb82e8",
+      "bytes": 2068992
+    },
+    {
+      "path": "originals/drive/dungeon-art/desert-dunes--normal-02.png",
+      "sha256": "22af66f3a02f0b9df67ea7a3ad1ff2bd2e306cc5dfb52989960235a5d74929fa",
+      "bytes": 2332448
+    },
+    {
+      "path": "originals/drive/dungeon-art/dark-forest--normal-04.png",
+      "sha256": "0f9c554ed31b7c7c1c05e1afe7723a4c55048f2f3a1783d27859aaf1d6a84789",
+      "bytes": 2638926
+    },
+    {
+      "path": "originals/drive/dungeon-art/dark-forest--normal-03.png",
+      "sha256": "0ab4d08da69f2073fe415c3d45153d87bccb5b13680fbd64be7b92bd70e42f0f",
+      "bytes": 2800268
+    },
+    {
+      "path": "originals/drive/dungeon-art/dark-forest--normal-02.png",
+      "sha256": "f43374d894fd7a7bed77fecc506293c7ea422aa86be0884215f2eb616eca8878",
+      "bytes": 2883102
+    },
+    {
+      "path": "originals/drive/dungeon-art/cult-altar--normal-04.png",
+      "sha256": "4e125d2299551eadebd35e14de8a86f64dab548c597884b707555e8417778fdd",
+      "bytes": 2359344
+    },
+    {
+      "path": "originals/drive/dungeon-art/cult-altar--normal-03.png",
+      "sha256": "f5fecabd0fc03d3d877d29fc584fc9303b9c12f838230d37534280cc00113b90",
+      "bytes": 2612376
+    },
+    {
+      "path": "originals/drive/dungeon-art/cult-altar--normal-02.png",
+      "sha256": "d634804a4714692aec71d721279a56e147c29b986157ee792e9d157bafd5ea02",
+      "bytes": 2523440
+    },
+    {
+      "path": "originals/drive/dungeon-art/crystal-cavern--normal-04.png",
+      "sha256": "eb5110470fb0837d7ff89c267902cbbe1c16251fa96fcd7cbf6e6c99f0496b2d",
+      "bytes": 2719525
+    }
+  ]
+}
