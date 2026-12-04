@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/cursed-burial-ground--normal-01.png",
+      "sha256": "0dd3db7d39691a0dd5d9c6d0cc8da8098076bceee5f0fd03a87b5e936a7cfa55",
+      "bytes": 3172342
+    },
+    {
+      "path": "originals/drive/dungeon-art/courthouse--normal-01.png",
+      "sha256": "7f6a98d8f0d93ac90fd6fe33fc23f65302bda1b496e7b2d448781631d1dafdb9",
+      "bytes": 2288242
+    },
+    {
+      "path": "originals/drive/dungeon-art/circus-ground--normal-01.png",
+      "sha256": "eecb939fbd9d49079b3e120deef5868ca16852fd7048395f03ec506b466cc5ba",
+      "bytes": 3195407
+    },
+    {
+      "path": "originals/drive/dungeon-art/city-canal--normal-01.png",
+      "sha256": "0c4af0d7cf99ed963eaebe73843cc93bf0afd756e19464e3d7fba25f4c9d2911",
+      "bytes": 3212597
+    },
+    {
+      "path": "originals/drive/dungeon-art/cathedral--normal-01.png",
+      "sha256": "353a3a722049b00175e65f1cf2f62c1b55af1a173a25208630355afc29791183",
+      "bytes": 2832016
+    },
+    {
+      "path": "originals/drive/dungeon-art/carpenter--normal-01.png",
+      "sha256": "f96dee8eed5a9efed4d6368a5cb2548b8adaccef61dbfd59e27a790046681045",
+      "bytes": 2740066
+    },
+    {
+      "path": "originals/drive/dungeon-art/chasm-lift--normal-01.png",
+      "sha256": "efdaa08402c2e27214f52e03d648ab4f518d7e7f8ba9fce1bf3cdcfb679d7b8b",
+      "bytes": 2580550
+    },
+    {
+      "path": "originals/drive/dungeon-art/caravanserai--normal-01.png",
+      "sha256": "90b3579ff897d5d24b569e8f27d94f4bc21688fda1dd0421bfe2bb1f88e7911a",
+      "bytes": 2779572
+    },
+    {
+      "path": "originals/drive/dungeon-art/butcher--normal-01.png",
+      "sha256": "940234ded4c859727b7940c11cd6588a97a3d84e1b7b1e689fa149ed9dbcaf79",
+      "bytes": 2703184
+    },
+    {
+      "path": "originals/drive/dungeon-art/brewery--normal-01.png",
+      "sha256": "e29767cd94e55e055860fd27dcc4c95b2f23e71b0227584caa05f923ceccb983",
+      "bytes": 2842369
+    },
+    {
+      "path": "originals/drive/dungeon-art/burned-forest--normal-01.png",
+      "sha256": "78c932de52ca0391f0e4386284d18564e00decd2bcd8772f5c5f0c58071139d8",
+      "bytes": 3166719
+    },
+    {
+      "path": "originals/drive/dungeon-art/bathhouse--normal-01.png",
+      "sha256": "7d767de6e3a50e5baf2611646a5a57fda7bf8f2a8c1df2a63fbefc7481054f2e",
+      "bytes": 2723158
+    }
+  ]
+}
