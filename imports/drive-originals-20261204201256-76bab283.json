@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/bog--normal-01.png",
+      "sha256": "962be39c90a9818df0289cf1330bd0e913775e5738d47d55b27760da28f55ee0",
+      "bytes": 2881408
+    },
+    {
+      "path": "originals/drive/dungeon-art/bank-vault--normal-01.png",
+      "sha256": "9fb74123c4926c6249da7635641256ac20db54bace463afd99f5120b425e2de6",
+      "bytes": 2780486
+    },
+    {
+      "path": "originals/drive/dungeon-art/ballroom--normal-01.png",
+      "sha256": "76fb27b0c16f8e92f1034f8b4512367d71af1e870432f5ee8f0535a22d51204f",
+      "bytes": 2901298
+    },
+    {
+      "path": "originals/drive/dungeon-art/bakery--normal-01.png",
+      "sha256": "cb74bca24cd6446c40c453a1c6d3cccaaaf86d50e49227c2c3894d4e7a79c55a",
+      "bytes": 2831012
+    },
+    {
+      "path": "originals/drive/dungeon-art/attic--normal-01.png",
+      "sha256": "9ba4adcdd9f9de83273a9642956dc014fddef062d4e8a199ee902503beac62db",
+      "bytes": 2762286
+    },
+    {
+      "path": "originals/drive/dungeon-art/archive--normal-01.png",
+      "sha256": "41129bb62c561665846f410fed5ae34492929a3d1b55d9ece437b5cb15a2b184",
+      "bytes": 2597438
+    },
+    {
+      "path": "originals/drive/dungeon-art/astral-sea--normal-01.png",
+      "sha256": "1a27ccdad547db97e26bfb30eff1451d8382c5ddae46873fb5b373c5416bd103",
+      "bytes": 3167764
+    },
+    {
+      "path": "originals/drive/dungeon-art/ancient-pyramid--normal-01.png",
+      "sha256": "9ba0281b1b54558a74a990d7787382730c46d294456618d01467357dfcdb4f11",
+      "bytes": 3026403
+    },
+    {
+      "path": "originals/drive/dungeon-art/ancient-library--normal-01.png",
+      "sha256": "0a59d3bbc5fa89c4b7874cb99cd97be55378086d08cec8d949a2d5980d8d6fa9",
+      "bytes": 2682930
+    },
+    {
+      "path": "originals/drive/dungeon-art/wizard-tower--normal-01.png",
+      "sha256": "85373a6850c7d4b4f9c465b13d504ee4d2cac324a97204eeb66293023e3cae65",
+      "bytes": 2945449
+    },
+    {
+      "path": "originals/drive/dungeon-art/academy--normal-01.png",
+      "sha256": "81c3a19014ddf474ed031678b8f1969af38b48901964903778c85a4ce868e09d",
+      "bytes": 2434261
+    },
+    {
+      "path": "originals/drive/dungeon-art/witch-hut--normal-01.png",
+      "sha256": "45c0adf42451c4ca88bd3fc389316787f995659df51b18e5a9c2e681310f3129",
+      "bytes": 3018359
+    }
+  ]
+}
