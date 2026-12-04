@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/cottage-interior--normal-05.png",
+      "sha256": "9c74cce5e82d1c766f185fdcae30961f7716e1c5d02a56f6508a871f942dc0ee",
+      "bytes": 2837191
+    },
+    {
+      "path": "originals/drive/dungeon-art/cottage-interior--normal-04.png",
+      "sha256": "1e2cefd72d98f91e4536396523f084b9c8ad79376e7c914ce356d76553174e30",
+      "bytes": 2643392
+    },
+    {
+      "path": "originals/drive/dungeon-art/cottage-interior--normal-02.png",
+      "sha256": "3e7da5e0b9ebf78829303149c2f9efdbfb04a15a68c07536da448f5c384db5b5",
+      "bytes": 2693600
+    },
+    {
+      "path": "originals/drive/dungeon-art/cottage-interior--normal-03.png",
+      "sha256": "8efa9865874a6b2c8bd25d9ffb3c98d68df3cf47ce29f73f45e3ad00a06226b0",
+      "bytes": 2640425
+    },
+    {
+      "path": "originals/drive/dungeon-art/city-gate--normal-04.png",
+      "sha256": "7b52aa316799316912104334be3d15bf26210b32545675adcfbfa7ade06f938a",
+      "bytes": 3070023
+    },
+    {
+      "path": "originals/drive/dungeon-art/city-gate--normal-05.png",
+      "sha256": "d068ee5ffc08fe66161d5f28c58ffe88dd24a9c06f07e21bebd2f79179658f06",
+      "bytes": 3204267
+    },
+    {
+      "path": "originals/drive/dungeon-art/city-gate--normal-06.png",
+      "sha256": "b180337aa76ce392187b379c47d9607c55eb9bdad70e74f53acbe229f92e53ce",
+      "bytes": 3156515
+    },
+    {
+      "path": "originals/drive/dungeon-art/city-gate--normal-03.png",
+      "sha256": "85edc63e0b408264582a417bb7d339c266cbfb8a08bf4c7a247f1ab8d2d8f24c",
+      "bytes": 3186554
+    },
+    {
+      "path": "originals/drive/dungeon-art/city-gate--normal-02.png",
+      "sha256": "2fce975b9dd524090ffe09e94d5a4bfa3d467d6cbca55b39a09f2ffdcb67facd",
+      "bytes": 3014870
+    },
+    {
+      "path": "originals/drive/dungeon-art/cave-entrance--normal-06.png",
+      "sha256": "f9330026e30f61f32183bea82a7918713829bfe7f7c599eb31a95533b2498a43",
+      "bytes": 3413684
+    },
+    {
+      "path": "originals/drive/dungeon-art/cave-entrance--normal-05.png",
+      "sha256": "144b02a4ea453a89a6adfd5e914a01417e9d29c9f900bc2cff7b91df6c944837",
+      "bytes": 3317700
+    },
+    {
+      "path": "originals/drive/dungeon-art/cave-entrance--normal-03.png",
+      "sha256": "6e834a4d46755926d95d8c0dc7539b4072e5e2ffeff2ec20ef9cae323305aadf",
+      "bytes": 3146525
+    }
+  ]
+}
