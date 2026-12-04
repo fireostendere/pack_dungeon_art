@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/campsite--yolo-03.png",
+      "sha256": "a8b8a234afcd9dd1248873ecc6bc54ff4f614392573b985369d98baf70be92ce",
+      "bytes": 2766780
+    },
+    {
+      "path": "originals/drive/dungeon-art/campsite--yolo-01.png",
+      "sha256": "455cba3d992cdf7e958de0d93c62d66e509cf7200c793514067480522c9add79",
+      "bytes": 2535217
+    },
+    {
+      "path": "originals/drive/dungeon-art/wildflower-glade--normal-02.png",
+      "sha256": "c1124ac1a91ae48f3a39ebf9c47d1769e2cd4cb31748daaa8535963ce96290c2",
+      "bytes": 3646876
+    },
+    {
+      "path": "originals/drive/dungeon-art/campsite--yolo-02.png",
+      "sha256": "e6b786243d83eb05b1934ec8204ede4e6999f2d1bb850e2ebf49076ed36d17be",
+      "bytes": 2987048
+    },
+    {
+      "path": "originals/drive/dungeon-art/worm-tunnel--normal-02.png",
+      "sha256": "97d3a546eb42833f58403c873d8d007a85e7af896cb4a862d829ab732678ae73",
+      "bytes": 3113320
+    },
+    {
+      "path": "originals/drive/dungeon-art/underwater-city--normal-02.png",
+      "sha256": "992728f677acb6f31ae702ddd0fac40bfacfa1ec5ee18f8efc48f744abad0eec",
+      "bytes": 2867078
+    },
+    {
+      "path": "originals/drive/dungeon-art/watermill--normal-02.png",
+      "sha256": "0ad4f5975ef4ca8dd364f84a0ac8bd76fa8798cc7dab4138981cbfd6b0a55377",
+      "bytes": 3438096
+    },
+    {
+      "path": "originals/drive/dungeon-art/volcanic-wasteland--normal-02.png",
+      "sha256": "2ecacb2b29e0c5d78a9d9479a2a59ef68bb0b55c47c149a99780b48d60e1f990",
+      "bytes": 2945260
+    },
+    {
+      "path": "originals/drive/dungeon-art/underground-sea--normal-02.png",
+      "sha256": "c3c4e8686e95416d4825ffb47f0b26bfe506ca75cd18c49b9e0f2d2d6c048726",
+      "bytes": 2688572
+    },
+    {
+      "path": "originals/drive/dungeon-art/underdark-settlement--normal-02.png",
+      "sha256": "b5629194c6589e926a2cbe1674c36aa9b1a826bdcf85b5fc130b40283d02b5cc",
+      "bytes": 2267198
+    },
+    {
+      "path": "originals/drive/dungeon-art/underground-river--normal-02.png",
+      "sha256": "7e35895b2119be76b48f427c7e08ad6911bc2eec798bdafdfb4e8f7f3cacf410",
+      "bytes": 3188946
+    },
+    {
+      "path": "originals/drive/dungeon-art/tundra--normal-02.png",
+      "sha256": "094c6651613769bd3a122d5e8a391befbe1620f7e32231b17442981169c9152f",
+      "bytes": 2991372
+    }
+  ]
+}
