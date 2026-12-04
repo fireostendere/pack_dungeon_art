@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-voidling-03-b5ca329acc61.png",
+      "sha256": "b5ca329acc619f4ceb76b104a86f0a8acc038dbe3625a4cda8fee6bd27752ef9",
+      "bytes": 2019435
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-fast-lizardfolk-zombie-01.png",
+      "sha256": "eb95f806a7b1cea80735e1cd633a3221a4f2dded1cd00cfea5f6b34cc23495ba",
+      "bytes": 2769650
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-wakwak-02-f43633d1001f.png",
+      "sha256": "f43633d1001fae8887c8aea426478b1d7fbdf90b0bba0f5eb7e8c4aa2082e76a",
+      "bytes": 2221980
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-gnoll-officer-04.png",
+      "sha256": "040c45de73c57683380a2a5a106b5abf88f03e97eedfa1bbe2683a77086f5a44",
+      "bytes": 3377815
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-gnoll-officer-03.png",
+      "sha256": "a6929cdbcdcd3d051f318e8b6d0c26184528a44ea85d539abc81f213b24fa16b",
+      "bytes": 2933198
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-wakwak-01-de512a355f75.png",
+      "sha256": "de512a355f75d70a48cb57c7dd63ec57f991b14a01098b43c7b73ab43b755602",
+      "bytes": 2612745
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-gnoll-officer-01.png",
+      "sha256": "41cb9e1e92982d4824136ac00f8f09595100ae8e32fece2fa290f35337f7d044",
+      "bytes": 2796544
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-voidling-02-3e40ea841257.png",
+      "sha256": "3e40ea8412573bcd16b6d9d64e2173aa20e39b4406ca167c627d8cc494134b41",
+      "bytes": 2138171
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-voidling-01-3de5582e12ea.png",
+      "sha256": "3de5582e12ea8fda8403d12de19d3dc2acd1dbaca9bfe51b570db0abf98929a8",
+      "bytes": 2090367
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-gnoll-officer-02.png",
+      "sha256": "ca2f6079cc0470f158d2f117e8f4b2c9cfb1348a7363b08e8ded37fa57923a71",
+      "bytes": 2909574
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-nuglub-gremlin-03.png",
+      "sha256": "24a0b27d78c2baa03fa1d438befca556c09ea159ecb508037a08202edc19a154",
+      "bytes": 2982046
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-shukankor-03-b24d4f14986d.png",
+      "sha256": "b24d4f14986d8ef7e6f23764b8694dd8f709f3f5f9c640c2e311f9634afcc0c0",
+      "bytes": 2194054
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-shukankor-04-ed9cb8004b24.png",
+      "sha256": "ed9cb8004b244bafd06b31a6b72ef35961ab2f6c7adabc442594c81fa7446e0e",
+      "bytes": 2486299
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-nuglub-gremlin-04.png",
+      "sha256": "2cced23152455e417aefc1a18b087a67938b0f581f630b1d7acd0ddce92427f9",
+      "bytes": 2681235
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-shukankor-02-7bf0eb40d127.png",
+      "sha256": "7bf0eb40d127fd394226f1905f2f2a3187f43c5c8e25e72e5d060a6bbbd821b9",
+      "bytes": 2543047
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-nuglub-gremlin-02.png",
+      "sha256": "470d9c5e9193d5c536c23be97787aadd4b0415a43ceec09e360429bfe23f5f2c",
+      "bytes": 2784424
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-shukankor-01-97965ef72a1d.png",
+      "sha256": "97965ef72a1d3f14bf766777f8df7238a854d7168b0fbe262e467875fa00573e",
+      "bytes": 2793159
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-priest-of-cheshimox-03.png",
+      "sha256": "f6dc014243916f2f056e11a63c6004541255fa70b3553ee1d7b8ee1a9d5a50dd",
+      "bytes": 2907798
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-nuglub-gremlin-01.png",
+      "sha256": "2fffbcb796f0d017a50fe4eb0b0c902b9558fa9061f92c7cffa848870fed0a97",
+      "bytes": 2907534
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sodwose-03-5f376990ec7b.png",
+      "sha256": "5f376990ec7b61a8df6e24c498eb571af4eaa982acaa2768bf51bc00b3b7b497",
+      "bytes": 2611606
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sodwose-04-dfe1ce345b90.png",
+      "sha256": "dfe1ce345b90a940055edf4500572201ca2afe4fb42ddf240fed00073b42eeab",
+      "bytes": 3048838
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-priest-of-cheshimox-04.png",
+      "sha256": "2a6fbaf282269d15d8a80aedaf89c086ca4daf52e835c74fb3224ebac7f9d09a",
+      "bytes": 3269289
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sodwose-02-12e6fc3ce988.png",
+      "sha256": "12e6fc3ce9881b95677d7eb4c8d0470b92f8eb4cdb9fd478f2a6db911034a1fd",
+      "bytes": 2759001
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-priest-of-cheshimox-02.png",
+      "sha256": "1cd51fa168b5bf772dbcaa220c3a56db8c35625aa97f8ff1e9f1b44b89ff714b",
+      "bytes": 2818404
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-stargazer-03-6a7d5d555b46.png",
+      "sha256": "6a7d5d555b46a934257f89c68fa3f57b4d4075dc5e043af4802bcf301ef11aef",
+      "bytes": 2510735
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-priest-of-cheshimox-01.png",
+      "sha256": "b2a371485f31463183d5dc07116ac99b2be281405e7422d77340b9d02b1189e8",
+      "bytes": 3046869
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vorthropod-01-5a54243985a2.png",
+      "sha256": "5a54243985a2079cfa61cc4ea441ed70c999897b2486176a54a6ff7e2b77ae8b",
+      "bytes": 2503909
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-duplicant-swarmer-03.png",
+      "sha256": "32ca0adb1dfdbf8eb1334dc3f05c2e5e3f39d39a18c2d82d1ce8591b6178236e",
+      "bytes": 2543465
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-duplicant-swarmer-01.png",
+      "sha256": "10d02ab0b2bf1be59ed88bfab4090d3ec5be9ad2f86126198c6c66adaacb19f4",
+      "bytes": 2398295
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-duplicant-swarmer-04.png",
+      "sha256": "3df7beaf79de9015c46f660cf8c645fdeeff42c74ff12763ccc1d9a565d5336f",
+      "bytes": 2483108
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-trapsmith-tob1-2023-02-ad6d4a496d38.png",
+      "sha256": "ad6d4a496d38e809be39e5a59b55ec95cf9e6d41beab4622cf4cf47f29e90105",
+      "bytes": 2492176
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sodwose-01-2d47256efc15.png",
+      "sha256": "2d47256efc15f3d1c2e344da2f00c8b5e2bbf4e1cce775aa18bc3b2148112fd6",
+      "bytes": 2892135
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-savior-lumen-02-b81254187342.png",
+      "sha256": "b81254187342a4e921159d3dd149d1b44526ae5d8497d8e83a278df091c09a46",
+      "bytes": 2594366
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-duplicant-swarmer-02.png",
+      "sha256": "de5179797e6bb31fd84e423fb2f91ce6650196f0575a58d6cfbf3bd901c05a19",
+      "bytes": 2721911
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-savior-lumen-03-a4fa65d6e253.png",
+      "sha256": "a4fa65d6e253df67deca319f1ab95bff5e52cd96fa4e5fac8edb0e463c5d1ff6",
+      "bytes": 2666925
+    }
+  ]
+}
