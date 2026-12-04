@@ -1,0 +1,54 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-orniraptor-04-e0cbda4929c7.png",
+      "sha256": "e0cbda4929c7f42a597c34d387d6296a6ca699ac09e9e021d963e0fd2a926260",
+      "bytes": 2642699
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-shadowlisk-02.png",
+      "sha256": "5c25fbd4885dcc8b37becfbac71a12d55f0c46f7b193c4a5003ccf5136bc1530",
+      "bytes": 3468091
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-wereshark-04-2dd49730f56d.png",
+      "sha256": "2dd49730f56d12da52f14d368be81bae8af08884f49ee3648d855a7cc01bc778",
+      "bytes": 2557919
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-copperhat-the-headless-04.png",
+      "sha256": "01233ddae060b46c6aa7dc0cbcd9e0d9f2e6eea1fd4fbede84bbbdff476d352a",
+      "bytes": 3214049
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-valkruung-04-85f7ae3037a2.png",
+      "sha256": "85f7ae3037a2a0d720b477a606a7e989ab81f851938c00efbd52d043dac539fa",
+      "bytes": 2681258
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-copperhat-the-headless-03.png",
+      "sha256": "b7f5c9f7fba257575b4ab83f9c3aa9b6fab298aaad4e07e31fa455082de15a2c",
+      "bytes": 2454007
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tzepharion-01-30541a08ec91.png",
+      "sha256": "30541a08ec91b6e1694a7fcd2a31f1c37a658bee696caab8823c17091a2d47f0",
+      "bytes": 2644398
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-copperhat-the-headless-02.png",
+      "sha256": "854c271c44a2d67494a17f35cef75d634462f4baed895783762b7a00bc1ef265",
+      "bytes": 2308749
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tzepharion-04-debcff1eff5c.png",
+      "sha256": "debcff1eff5c14227d361838a228669116dc6ef6d344eb883be8f07ebdd932c5",
+      "bytes": 2548692
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-copperhat-the-headless-01.png",
+      "sha256": "449c509cc7d3895d9711dce2f8f3d47ca905574c91e0b187ebea8aaf18305a60",
+      "bytes": 2183267
+    }
+  ]
+}
