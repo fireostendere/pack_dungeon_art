@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/ogre-rainforest-03.png",
+      "sha256": "f374f076de37fbc817ad1118df484b86ad384b5e4b473b671b2e81dc30409d26",
+      "bytes": 3073996
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-kadag-02.png",
+      "sha256": "fb6de53ebbe4273e57435ccabe773bf28a07955a05e02c074b1baf0b070a0c31",
+      "bytes": 2656490
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-cunning-artisan-04.png",
+      "sha256": "82afbb03eb94b76f1a24e910cb6b95f2edf754a7df9b687215dea77c953b5996",
+      "bytes": 2580618
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-cunning-artisan-02.png",
+      "sha256": "141eb528dcbb6eb5887e6fddd7e793245fc96e280daabf32a2d6ff1fd360eb51",
+      "bytes": 2550510
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-cunning-artisan-01.png",
+      "sha256": "84235daba7ed238dc1dbbbf53213d67a007db727d6faddf707ef1ab7ed7f31d3",
+      "bytes": 2440121
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-kadag-01.png",
+      "sha256": "24bb5dd1ee84b66f8e1c2a0463affa57ec484e5a4858cd200b27bf8fb93ab9bc",
+      "bytes": 3003413
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-cunning-artisan-03.png",
+      "sha256": "351d797d5d758b0adb42336f88b7518ada6ddeaf4e2d354a2787fed6ef4cac7d",
+      "bytes": 2299508
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-black-sun-04.png",
+      "sha256": "2e8b63097afa65e7013a387159d6fa47b7298ba6922f8213537ed29a20be221b",
+      "bytes": 2508683
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-black-sun-03.png",
+      "sha256": "93750b715b70bd0cab83cb337e401eac1c1c31a867c4b2269878d7f82f66b559",
+      "bytes": 2532243
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-alleybasher-04.png",
+      "sha256": "6a6de50d07b883a01d96474fbb55d4ff0621557c81885f83bbc12335f8670a37",
+      "bytes": 2677210
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-black-sun-01.png",
+      "sha256": "0ac711890f74344d32b1f5b241ae981eb3addf939a2a318e2848b3ba86b87cfa",
+      "bytes": 2809543
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-black-sun-02.png",
+      "sha256": "3dfb215b8480e7326d6561e8fecd550ce77d9955742a7569a5e3f90a847c89ae",
+      "bytes": 2689315
+    }
+  ]
+}
