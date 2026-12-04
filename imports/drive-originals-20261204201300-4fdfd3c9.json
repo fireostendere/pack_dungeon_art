@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/wizard-laboratory--normal-01.png",
+      "sha256": "5192c27ea55f29592366ff8de67436849383f44f61578c06c116b3c92935cb17",
+      "bytes": 2708882
+    },
+    {
+      "path": "originals/drive/dungeon-art/wealthy-district--normal-01.png",
+      "sha256": "dc7696d59007b4e9a684552d2e77907df29563e22dea46c574c62af416f2e7a5",
+      "bytes": 3144959
+    },
+    {
+      "path": "originals/drive/dungeon-art/watchtower--normal-01.png",
+      "sha256": "23aa72b1d5a56bdd23c6a3f15503ec3d86d14a7c87ad25fde23bb99cdf1c8a55",
+      "bytes": 2668647
+    },
+    {
+      "path": "originals/drive/dungeon-art/wayside-shrine--normal-01.png",
+      "sha256": "b442b1b49f8265ceff9f7f286ac60e7661ff115bf3ec1dc5deedea304fd72e0f",
+      "bytes": 3072404
+    },
+    {
+      "path": "originals/drive/dungeon-art/waterfall--normal-01.png",
+      "sha256": "575887a8a9cbba47027122ada947ed1628fdb635be92ef86edc0aa31917cce03",
+      "bytes": 3331664
+    },
+    {
+      "path": "originals/drive/dungeon-art/underground-lake--normal-01.png",
+      "sha256": "5a47bd4060b837f942e49f3d744e451c4a7a894804ed05d2cadcf8db33dfcc20",
+      "bytes": 2730376
+    },
+    {
+      "path": "originals/drive/dungeon-art/warehouse-district--normal-01.png",
+      "sha256": "ca8203d30938625c2fa1040be04687e8291f967bc88be4588520ed7c73da7bda",
+      "bytes": 3155144
+    },
+    {
+      "path": "originals/drive/dungeon-art/underdark-fungal-forest--normal-01.png",
+      "sha256": "4b63d1d000061645088e13e45219e4f24ea96788b5c023e6d15e3dd893cb5f4e",
+      "bytes": 2973831
+    },
+    {
+      "path": "originals/drive/dungeon-art/trap-corridor--normal-01.png",
+      "sha256": "78351f1e18e479f3955672d96b83af907bb6fcba1a6645da3461bcf36eaf9967",
+      "bytes": 2698032
+    },
+    {
+      "path": "originals/drive/dungeon-art/treasure-vault--normal-01.png",
+      "sha256": "ade8c363eb3e7f0259daf403fdff983d306e485822891dc2e88f3353dbb613d4",
+      "bytes": 2754821
+    },
+    {
+      "path": "originals/drive/dungeon-art/throne-room--normal-01.png",
+      "sha256": "b0e9aa0a31e5462eed0dd7d9b34752bbfd146f26ac8b635f02fc99cc8cacd1de",
+      "bytes": 2550817
+    },
+    {
+      "path": "originals/drive/dungeon-art/thieves-guild--normal-01.png",
+      "sha256": "a905a10fb153ca1361b4c7427450fad48406084e27b919329242963f6085a02f",
+      "bytes": 2444517
+    }
+  ]
+}
