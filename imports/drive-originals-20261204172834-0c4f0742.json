@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/crystal-cavern--normal-03.png",
+      "sha256": "08ea2b56fe9486a3367e1445b15cb73cb7eaf052257835914fe00ad411493562",
+      "bytes": 3378934
+    },
+    {
+      "path": "originals/drive/dungeon-art/crystal-cavern--normal-02.png",
+      "sha256": "ad152e907089c4d99fcd37d08096450502be35e0fb0209981518acf6d3aab586",
+      "bytes": 3182889
+    },
+    {
+      "path": "originals/drive/dungeon-art/crumbling-stairway--normal-03.png",
+      "sha256": "b6983b6ec1501d4602e16288c1506885eb91865b8bbe851b2bc262eb9a678f5c",
+      "bytes": 2813737
+    },
+    {
+      "path": "originals/drive/dungeon-art/crumbling-stairway--normal-04.png",
+      "sha256": "049fe94f1e71725e99e439adf5dcf5bb564ff4673edc2adbea6f5fbb38b07022",
+      "bytes": 2504684
+    },
+    {
+      "path": "originals/drive/dungeon-art/crumbling-stairway--normal-02.png",
+      "sha256": "0c190a4b896f0fc3ebbc07a363c10b1f85215036b881d81a4a61cfac45ba8ae5",
+      "bytes": 2664999
+    },
+    {
+      "path": "originals/drive/dungeon-art/crossroads--normal-04.png",
+      "sha256": "ec1397e0bfeb67690b20529e279df87f5cf12476b9da47260bb585aecc20fa6d",
+      "bytes": 3190766
+    },
+    {
+      "path": "originals/drive/dungeon-art/council-chamber--normal-04.png",
+      "sha256": "1b7b364e8872a3a2675939fff3445466dfcfbc56ea86e5a403250983e21e6e60",
+      "bytes": 2437462
+    },
+    {
+      "path": "originals/drive/dungeon-art/crossroads--normal-03.png",
+      "sha256": "83d72bae65a94bc00d9d8ca7ce404355beacdd5730b7a298673e20c39862a6ab",
+      "bytes": 3355239
+    },
+    {
+      "path": "originals/drive/dungeon-art/council-chamber--normal-02.png",
+      "sha256": "b852255585418f1b45c58cb9aaad399a2242379e8cd6cd28c048a322ee5de604",
+      "bytes": 2392486
+    },
+    {
+      "path": "originals/drive/dungeon-art/council-chamber--normal-03.png",
+      "sha256": "9a25cd5d46ac2a4fde58c29e8983ab48e7ef85a721ea5555d54d1a663b0d45b0",
+      "bytes": 2642876
+    },
+    {
+      "path": "originals/drive/dungeon-art/crossroads--normal-02.png",
+      "sha256": "5ec92609cefde56f57fb5b741d35725bba05b166d66072e987f5df96d33f16b8",
+      "bytes": 3223920
+    },
+    {
+      "path": "originals/drive/dungeon-art/collapsed-tower--normal-03.png",
+      "sha256": "31111619b7b05965bc2e80719c8b83d7bc4e78f73beb558e3eca4164d1be7cac",
+      "bytes": 2870369
+    }
+  ]
+}
