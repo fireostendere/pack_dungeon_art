@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/ravine--normal-01.png",
+      "sha256": "f35039ecc1d0a09dd72ad0930b57ea1e13b7e3d4854d01128cb7f0be360e07ac",
+      "bytes": 3486965
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-rockchewer-03.png",
+      "sha256": "e255c5fc4486c84e436d940867c242538e546bb129e2b7ac6176ac0c5fffcba3",
+      "bytes": 2988499
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogrekin-a5e-02.png",
+      "sha256": "a2e89e796b85ea57b2dc7e87517cf15197e09fd66c534bbf3993f4a1d0bc332f",
+      "bytes": 2479871
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-rockchewer-01.png",
+      "sha256": "1e5dd5ca4dd6b3ee5f784ffc737dfe5dfbc9e294711271c5431828c8c4ac3cc1",
+      "bytes": 3187602
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogrekin-a5e-01.png",
+      "sha256": "9b7b777a2d4b8be3b460e5bf25b1203bfe8c3417a51ba42d25cdf3bdf6dcb707",
+      "bytes": 2753843
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-rockchewer-02.png",
+      "sha256": "37960b9d8e2f663f8300955e1bda473b7d512f356ef5591cfa6255f9d668d194",
+      "bytes": 3080225
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-rockchewer-04.png",
+      "sha256": "3d04155b7d4eae34dd142fc6ddd6dd844896ec1b4b5d7a8a813f44b711f61405",
+      "bytes": 2955103
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-rainforest-01.png",
+      "sha256": "382bfe14f6f123e3fa57745e11ce5d8ab240d5254d5818383e315531f79ad90f",
+      "bytes": 3100043
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-kadag-03.png",
+      "sha256": "036cb6dde3677c4a1d4bc556de72a95fa6ad0c150d659be46e60399a587cfce1",
+      "bytes": 2808876
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-kadag-04.png",
+      "sha256": "b6083385ab6951c331713c94d0b622a9182588a87262e1fd261145d20f0db688",
+      "bytes": 2467651
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-rainforest-02.png",
+      "sha256": "feabffebbe945a802473cc5050473f0a85d57d791f584e8660d785989d08b08c",
+      "bytes": 3030556
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-rainforest-04.png",
+      "sha256": "efb4bf5c92f61edeacef3c4221ceaeb277c3d00f3ea65980bccb84ffdf857199",
+      "bytes": 3206615
+    }
+  ]
+}
