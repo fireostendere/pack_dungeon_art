@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-rat-king-02-c002e2490531.png",
+      "sha256": "c002e2490531032efd0981bd6743976323d5562a8c104fb84789cf9a4d04f018",
+      "bytes": 3016865
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-senior-ghost-councilor-04.png",
+      "sha256": "8dd92cea7441b2d24fbc03bbef9516a941ff3a1b695af888cae89d4f229a25ed",
+      "bytes": 2433693
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-senior-ghost-councilor-02.png",
+      "sha256": "804115078d5bba4bb16926ddcd27f83b2c9701b2090fb10972ba15b868d5a3ab",
+      "bytes": 2378872
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-orniraptor-03-136799a670ef.png",
+      "sha256": "136799a670ef1cc678abf68ed29f2312ba51fef45e0343fcbdd93ead31c34c59",
+      "bytes": 2440933
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-slithy-tove-03-57579d5f61a4.png",
+      "sha256": "57579d5f61a4e4816ba82f2a501f50c448faaf53c1b97bfb9b364d4f2b9d20ca",
+      "bytes": 2743425
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-ghost-council-swarm-01.png",
+      "sha256": "e40dc44b0fdd45517119dc0f6bdba4b6059ea26eaf6b39b9b6265ffd334860ba",
+      "bytes": 2609130
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-moderate-malleable-04-6c56ec425626.png",
+      "sha256": "6c56ec425626f8f502d7fb035bd370d30ad98408abb52144520e7f777854170c",
+      "bytes": 2286294
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-ghost-council-swarm-04.png",
+      "sha256": "0ef1781c138b0ce882656853850c7b64e8d4fd2794c7e2c1c115b7b9de14fb83",
+      "bytes": 3045188
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-swarmofsluaghs-tob1-2023-02-a20508ef9382.png",
+      "sha256": "a20508ef9382aa8472a7d3377e1d19823f47fcb113ee6e18250d5015b14b58db",
+      "bytes": 2197167
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-robert-the-black-03.png",
+      "sha256": "ac7f71aa2aa417c393af23790bfff951c34acc526c21d9a718aae322ed3f5aff",
+      "bytes": 2590829
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-uridimmu-02-cc73c10b5477.png",
+      "sha256": "cc73c10b5477c6b6d5c4af8d428e507517a23cb2859c9329def32571fd77de80",
+      "bytes": 3007275
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-allied-fey-03.png",
+      "sha256": "47a4c2f93429cf5da420514b6841243cd09b569ffad5d69c8aa6ba75b52c2934",
+      "bytes": 2988321
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-allied-fey-04.png",
+      "sha256": "3e0271cd81640ba653922e079ea81dd9a0b1dd32b53a7772eaeca318ea5a2531",
+      "bytes": 3150324
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-moderate-malleable-03-1472c3131b0b.png",
+      "sha256": "1472c3131b0b96018e43f078a96b39279fa839520da972c5238d5ac32d3fc770",
+      "bytes": 2735966
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-minor-malleable-04-c66f255cb907.png",
+      "sha256": "c66f255cb907ff06c8f3a3b6663d93bd1b58bc19a5f6c2c48eb34055da1813fa",
+      "bytes": 2350841
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-allied-fey-01.png",
+      "sha256": "aa433bc499789b541f856902f634e8cc8183b1bda013d0d51c433b6ef92386da",
+      "bytes": 3293526
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-moderate-malleable-01-9fc30bb1fcc0.png",
+      "sha256": "9fc30bb1fcc0bfd029c5d0953b6fb4dcae87c9dd5d2531b5c3ea14076245f15b",
+      "bytes": 2638283
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-robert-the-black-04.png",
+      "sha256": "bcabfd7d2dec9093a8f70f6efa24609df51f5514d922db88ab5068ab7e56495a",
+      "bytes": 3206180
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-allied-fey-02.png",
+      "sha256": "819c6708c7de21c67d29d3092a900ab715c2a2c3c308f2101f2b5647823fa659",
+      "bytes": 3229923
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-moderate-malleable-02-e93c00e8c797.png",
+      "sha256": "e93c00e8c797bfc68c312d5452a2ee55eb698b62a7f51df1ce10f697ec2c00e9",
+      "bytes": 2448990
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ortifex-02-a4b1cfa52545.png",
+      "sha256": "a4b1cfa52545ff66a684ffec4ee1fa2527c9ec6c379e0786d7fcb493596fe440",
+      "bytes": 2449573
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-robert-the-black-01.png",
+      "sha256": "356cb59c70bee6e8e816ff04b61b0f14d3cb861b0edc31a01ea45c8d8c0e59b7",
+      "bytes": 2388465
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-minor-malleable-02-c42a3d1c6c34.png",
+      "sha256": "c42a3d1c6c348dd9b8bd5cae6d87db2a8877dbbe371c701ea3c44a986b511e0c",
+      "bytes": 2447326
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-robert-the-black-02.png",
+      "sha256": "492d157648d0feda967e9c668cc098fd56aa32bb5068e4b44b4efc373d30a10e",
+      "bytes": 2568203
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-shadow-troll-03.png",
+      "sha256": "5f5cedf31b52d44c5e8bd694b69889a9c90c59a2cbe54b7098b87be76cdfdd63",
+      "bytes": 2804760
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-minor-malleable-01-db93e40a87d1.png",
+      "sha256": "db93e40a87d11273b1f4337696d765f54eddb88d0124884559e489559cb04ce3",
+      "bytes": 2700132
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-shadow-troll-04.png",
+      "sha256": "6cf3db9d978448f13a569eccbc1cb644afd67ccc88b3cf3f9ed758b45b6e517f",
+      "bytes": 3428759
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rat-king-03-a629f23bba94.png",
+      "sha256": "a629f23bba9422fb98f7bd290df6c2b8c60c8d357e65df076deecc0e6e793921",
+      "bytes": 2581158
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-starving-specter-02-9664af8681bb.png",
+      "sha256": "9664af8681bb1e265fba6177f458b9e92c95226f43c46e3aed2d03bef70f1d18",
+      "bytes": 2343966
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-shadow-troll-02.png",
+      "sha256": "0b35b775401ea521463ab88d22a9ef2d16c959a46d487fe103ac6dad5225a398",
+      "bytes": 3056778
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-shadow-troll-01.png",
+      "sha256": "d9a93b23f884ff276a59b02db26945795a2663f64fc4c33ee25a1616f5256b48",
+      "bytes": 2896929
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ortifex-01-8ff23c73d86e.png",
+      "sha256": "8ff23c73d86e82c841a6c93cef006c44aeb86a0c1bdd91b67e199958eb42971d",
+      "bytes": 2408218
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ortifex-04-9a025f134eea.png",
+      "sha256": "9a025f134eeaca929c75f19c3bd5125a68e87a4f872d0b68a0132dae5683f7da",
+      "bytes": 2322994
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-cantabrilla-guards-04.png",
+      "sha256": "dd47387d8aa4709ee5ad7085c64537bf0e49a1c34b29f401bf5ca967b86502b1",
+      "bytes": 3431724
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ortifex-03-db3d03d827c8.png",
+      "sha256": "db3d03d827c81b7ef2c01b84b9c4fbdfeca719038e7e57230a16928898aca381",
+      "bytes": 2257835
+    }
+  ]
+}
