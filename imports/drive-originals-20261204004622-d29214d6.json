@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-warrior-band-a5e-04-c2074569b477.png",
+      "sha256": "c2074569b4770d7422d8dd7f6730b857974c2818eec5e699a99e005e15de7e13",
+      "bytes": 2858381
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-soul-eater-02-a00fc084c1fe.png",
+      "sha256": "a00fc084c1fe4637898fd152c698b2601c0c67b8558ce0b6762c5a59297ad1cb",
+      "bytes": 2110112
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-veteran-gnoll-captain-01.png",
+      "sha256": "ebeaef560a12fb407f390059726103f10f2788a63f4b5220bc9a4df650badc18",
+      "bytes": 2963106
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-water-leaper-03-2d5b52ef8614.png",
+      "sha256": "2d5b52ef861461449aaee23621c1daddec60e30e3e101df8db4d31f4d1a7a05d",
+      "bytes": 2711431
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-fuego-tribe-goblin-04.png",
+      "sha256": "00835fabe36b6b52ca3a0a71e9ad1b91e7c2a53c40439fd1dec22642b8649b59",
+      "bytes": 3011408
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-veteran-gnoll-captain-02.png",
+      "sha256": "1c809f75e49245c775ce927bd2d5148bb2c33172a4b3b5afc1c886e48333fb1f",
+      "bytes": 2646722
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-water-leaper-04-bbe4373a9bbe.png",
+      "sha256": "bbe4373a9bbe680c7c0f2586df70a992fa0790fdd628056e259d597b02e9d4b2",
+      "bytes": 2557924
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-water-leaper-02-aa767a5cc7ab.png",
+      "sha256": "aa767a5cc7aba88ba2e2edf8934d8488dfc633b396be6554e47fea3577c7d6e9",
+      "bytes": 2395991
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-fuego-tribe-goblin-03.png",
+      "sha256": "9d369231cc9601534e004b06bb2c25ed9177fcd04e17e1e6f5166d58e4546ddf",
+      "bytes": 2888696
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-thuellai-01-33de27d5db26.png",
+      "sha256": "33de27d5db26e1503d875f4539dc3417ddd818c7a06111db17b02a298976148d",
+      "bytes": 2325465
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-fuego-tribe-goblin-01.png",
+      "sha256": "e6871422d2e714a79a9a50d6123c2c7e19cffdfc57567dcc2410676fe2c8d15b",
+      "bytes": 2873794
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-thuellai-04-09ea327396ff.png",
+      "sha256": "09ea327396ffc9c170e75602a86da6d23d4e9b22d3859a276aa4e95ec5151a74",
+      "bytes": 2084431
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-fuego-tribe-goblin-02.png",
+      "sha256": "3c177bb17ec164f5fb2ff026cdeb1abfb5814431730fb56ac4f81f74fbb68e47",
+      "bytes": 2359866
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-thuellai-03-91c2459c74cc.png",
+      "sha256": "91c2459c74ccc8a933da573033bac4c4385281ec0df68882cfa0e58b49eca8f0",
+      "bytes": 2219270
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-fuego-tribe-warrior-03.png",
+      "sha256": "e24d03959b8dcf2950a27581e68817a41f48cf3dd04152e0fd3d950f8643d5db",
+      "bytes": 2401924
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-water-leaper-01-0c52378a165b.png",
+      "sha256": "0c52378a165b7e5e4af86a1f4692e9119f4690037f5ea4b3b28af063a7154909",
+      "bytes": 1984936
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-fuego-tribe-warrior-04.png",
+      "sha256": "ba22067b023f8c267f9e58f2fee79be65091961b7397c3c6f83bfaad36bea069",
+      "bytes": 2822381
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-soul-eater-04-023573522ef7.png",
+      "sha256": "023573522ef769a6d71b83be86de366fbc31d70030f47e710e95d75334dcd78f",
+      "bytes": 2277979
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sinstar-thrall-04-834edd5c9c39.png",
+      "sha256": "834edd5c9c391889ca5ea41df90c3d6ad94983b1203b8eeee799013a708518e8",
+      "bytes": 2185678
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-fuego-tribe-warrior-01.png",
+      "sha256": "b284aff5a71be88a046b0c0de56b497f87d32385e4dce5a65cf7ba05adcc9a91",
+      "bytes": 2242988
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-fuego-tribe-warrior-02.png",
+      "sha256": "e8f3ddcb4e1e20d873fba5bcdfd399daa05e83afc57e48823d7f233e4b941ed8",
+      "bytes": 2648695
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sinstar-thrall-03-aacb2a814455.png",
+      "sha256": "aacb2a81445540ebe11e177201db6ab3206a1ed205f84ffc0f621918df2b73be",
+      "bytes": 2274304
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-soul-eater-03-bd9132e03320.png",
+      "sha256": "bd9132e033202f15e263e7d2e9b3374cb8725f7fd7e048acf4665981db882704",
+      "bytes": 2106801
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-duplicant-terminator-04.png",
+      "sha256": "4350d520dc99ce1d0a967b17f9962283280a71894d17f643c3cf45918b0d5aca",
+      "bytes": 2493443
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-duplicant-terminator-03.png",
+      "sha256": "34e774537770a86b93a4bdacae4b21fb0e17cb5fe31339d1866a8920bb6a9859",
+      "bytes": 2463755
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-wakwak-04-875341ee6e40.png",
+      "sha256": "875341ee6e40ca93d5bc2343ffba705b9b57feaf6f94443af5cd64af1d615cc7",
+      "bytes": 2740675
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-duplicant-terminator-02.png",
+      "sha256": "4461bc669c6746aa6502af4824f808bd66552aa324f0a075ab0047072d7333a3",
+      "bytes": 2259459
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sinstar-thrall-02-cd03d610b340.png",
+      "sha256": "cd03d610b340a540496d6427f89b3075e5fe9764f3c38723aeecc8a0b16a21a0",
+      "bytes": 2194183
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sinstar-thrall-01-f13f00793ea6.png",
+      "sha256": "f13f00793ea65cd8cc3220bf610c886b5f288978aedfc8eabc7280481e632b42",
+      "bytes": 2305112
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-fast-lizardfolk-zombie-03.png",
+      "sha256": "13897ec476be190084ef0f9501d2faa1ba171a6d0ccdc7bb9391ef8e28ab434c",
+      "bytes": 2685818
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-duplicant-terminator-01.png",
+      "sha256": "05d95af2ce9129425c7f39e44400ca28dcd1c40ecf337f27f30915dd4fd0fd7c",
+      "bytes": 2456003
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-wakwak-03-8735652ab194.png",
+      "sha256": "8735652ab1941b43c9d2643236bc39010367a39065e25ce9cd589587fee36914",
+      "bytes": 2775089
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-fast-lizardfolk-zombie-04.png",
+      "sha256": "b640e9f958902adcb581371f182cb0900f009f2c0b3ea136f9fbf6e96f0c44da",
+      "bytes": 2917256
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-voidling-04-c4bf9aee4a72.png",
+      "sha256": "c4bf9aee4a726d0aa357e139b80039380a54cd47419bb17caa86ebc66d5231b4",
+      "bytes": 2163507
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-fast-lizardfolk-zombie-02.png",
+      "sha256": "0e2422592a17390449b039ea1f08dc84eebda53329f6ac991ab339836858b2d4",
+      "bytes": 2654854
+    }
+  ]
+}
