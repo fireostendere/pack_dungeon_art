@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-obscurati-counter-spy-04.png",
+      "sha256": "548dd033e7b2004850ebaa4657ebf1757eccb4de9875faf7efc5ef4d370eb72c",
+      "bytes": 2679461
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-stirge-01-1300a1879da0.png",
+      "sha256": "1300a1879da07621ce79b5dbc671180e9fd0c087f5a4b8f3362a0fbf2dd2953e",
+      "bytes": 2252692
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-obscurati-counter-spy-03.png",
+      "sha256": "5f624dff9150e3ae4d9b1199434c6af6375a172e433450946c417c39d79ca11b",
+      "bytes": 2265510
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-minor-malleable-03-2749ce495ff4.png",
+      "sha256": "2749ce495ff475e27b5ce15945a03d6b3e8e6e00c11c1ea8008fd2ee6d8f3929",
+      "bytes": 2630636
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-obscurati-counter-spy-01.png",
+      "sha256": "45c1cbdffcb982541ae028f178629631005fd152a5fc30a879077174100f94be",
+      "bytes": 2444144
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-savager-04-7a5b1fd37625.png",
+      "sha256": "7a5b1fd37625d3918747efab9928da165a0fa49217bda14c2722f10220fc3703",
+      "bytes": 2979025
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-obscurati-dark-slayer-03.png",
+      "sha256": "14408ba802736d6ffdbb7c4c8950b6cb5c8ff3a78869800165e406b1908f6652",
+      "bytes": 2527588
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-hippocampus_bf-01-6f524086126e.png",
+      "sha256": "6f524086126edd151f236dad04ccdb13fed1a7104e7ca52c838fa9308b6b040b",
+      "bytes": 2656766
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-obscurati-dark-slayer-01.png",
+      "sha256": "3ccd1cfda3c98bbde1066acb37bd917085c3f8ffbee15bd35e332be9cbd2865c",
+      "bytes": 2734735
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-savager-02-1d1609536bb7.png",
+      "sha256": "1d1609536bb73defa465aa6784e3586816fc1e57e59485060c66bdc8a9ffcd11",
+      "bytes": 2908697
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-savager-03-416c3ed3859b.png",
+      "sha256": "416c3ed3859be0caa6fe90645ff7467cc5529d53a1ebd8abf11e5408cfef75f9",
+      "bytes": 2945210
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-savager-01-2bf50cde7589.png",
+      "sha256": "2bf50cde7589bae72a63a6df7154955e6237e3282f2e269a6de6ab23fc98b120",
+      "bytes": 2952862
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-obscurati-sniper-assassin-04.png",
+      "sha256": "31713fcb4fa72c6a2bc00596d4fc70da2f77c75cf0ae477fb4bbb34f07a8d78f",
+      "bytes": 2824393
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-obscurati-dark-slayer-02.png",
+      "sha256": "38abae586c3d682137179c7af6dc958c42bca5609c18fde911e975b56f3620bb",
+      "bytes": 2553160
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-senior-ghost-councilor-01.png",
+      "sha256": "37cacd55bbad43137a975908a06f4d7a0429b0c4ad6fc1de86741a8c1ff954eb",
+      "bytes": 2143690
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-speaker-to-the-darkness-04-17141bf86308.png",
+      "sha256": "17141bf863089e737621616aefe6ef28db550759530820358c684140826ac195",
+      "bytes": 2236810
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-ghost-council-swarm-03.png",
+      "sha256": "0bd425004878592c2bfbcc4933059dcb87f31fe8a96a267e22976ffb32c44454",
+      "bytes": 2588432
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-ghost-council-swarm-02.png",
+      "sha256": "dd8141b0d71edf448a3e0e1c2f2d1c3141db101bcd9e304d4c2b8464d8e0a1a8",
+      "bytes": 2863312
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-risen-reaver-04-a3eb5c7cab0d.png",
+      "sha256": "a3eb5c7cab0df9a2e64864d1f6d0273464726c0f8770f10c229cff656654acfd",
+      "bytes": 2374966
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-risen-reaver-01-4efd882f5569.png",
+      "sha256": "4efd882f55699de6b3105d62c600c71ad9ea5bba726afb8cfbb6029af68333b1",
+      "bytes": 2491550
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-obscurati-sniper-assassin-03.png",
+      "sha256": "bcbbbe5a0e522c32a7f69fd96ba09c9fef3712d15e188cb66da72de69f898040",
+      "bytes": 2588257
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-speaker-to-the-darkness-01-ee79b90a47fe.png",
+      "sha256": "ee79b90a47feaea5a3e743ea0d7e151103269f631ff9311cb6c39d4e894ca66c",
+      "bytes": 2504432
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-major-malleable-04-75f86541cdfd.png",
+      "sha256": "75f86541cdfd83c30d89b96541a0e73f9b758aeb5b713602d16c060a6e5e320f",
+      "bytes": 2401622
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-massive-malleable-01-f9e871a4888f.png",
+      "sha256": "f9e871a4888f390f08c8597e9fe62ea380e50d06eaaf2094a8b6f46266129108",
+      "bytes": 2775487
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-obscurati-sniper-assassin-02.png",
+      "sha256": "63d084261216fd3393a73208d5255ab734758c87c62e1ead6da822c5e2c8fd47",
+      "bytes": 2560007
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-obscurati-sniper-assassin-01.png",
+      "sha256": "408a3f51d82209a8a89417ce003693220ec9e04bab5bdbcd1f5c19c08afa8067",
+      "bytes": 2365966
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-obscurati-dark-creeper-03.png",
+      "sha256": "18c87c06a9b78f33ae508575d0bd6917d9ca7a9935e7fd04f00f35b803b5b51d",
+      "bytes": 2887127
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-massive-malleable-04-7cf98dedf27f.png",
+      "sha256": "7cf98dedf27f964dd972d02e559f7d96dcf60f97bb53cdd76354d29454e37249",
+      "bytes": 2367509
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-major-malleable-03-c020e0b1c607.png",
+      "sha256": "c020e0b1c607edf61fb4698b9251e069b18561313fc32227892b59e7b21384cb",
+      "bytes": 2717840
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-obscurati-dark-creeper-04.png",
+      "sha256": "8ee17464aaf135d85a3fabecaf47cf354dce1538f72a42af245a90df258fff97",
+      "bytes": 2880177
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-obscurati-dark-creeper-02.png",
+      "sha256": "6ab2cc5117c710eae8206c0de4e3390562daff5312c7ab4d37c098106f2a318b",
+      "bytes": 2893550
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-obscurati-dark-creeper-01.png",
+      "sha256": "bc0b7c8f4bdc7245afd5d1def615789a60c293a5f326b2c79210b0760e5cb29a",
+      "bytes": 2659881
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-major-malleable-02-41c859c1a99c.png",
+      "sha256": "41c859c1a99c67a84f80d77ba41ddeacaa2b5c4a578d2305a3d29130711719d7",
+      "bytes": 2400158
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-major-malleable-01-3ef1d9984fef.png",
+      "sha256": "3ef1d9984fef0801ae00c9610b1e4cf7d056df3f8725d87cb6a89c4f8f9670db",
+      "bytes": 2914290
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-senior-ghost-councilor-03.png",
+      "sha256": "4fc1331c655471fec46ae3a77244b575ff1fff9b1f86b07a56def18abada3819",
+      "bytes": 2105712
+    }
+  ]
+}
