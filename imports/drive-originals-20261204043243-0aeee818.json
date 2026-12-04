@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-shadow-beast-01.png",
+      "sha256": "3d4b9544f957c7d3f7ce380aade42360abb2241c1686d7844263f8426865f36d",
+      "bytes": 2358844
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-servant-of-the-unsated-god-04.png",
+      "sha256": "434fa800e1eefc856d20065ed118f3155a12a3ec314b22d21d2ea3193388172f",
+      "bytes": 2271468
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-shadow-elf-high-priest-a5e-03.png",
+      "sha256": "8cc54230dbe424fcb62f1e8443223021ba71c3822b784bd00e1e4ff721ab95b0",
+      "bytes": 2220629
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-shadow-elf-high-priest-a5e-04.png",
+      "sha256": "75ec900009588c36aff0dbc5ca0d5483dc57c305c705c97e969b7931fcda73e7",
+      "bytes": 2248594
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-shadow-beast-02.png",
+      "sha256": "d89132f27a2ba7a0fe48ab2d689b47815c1ea95536efd4e6437a1d4bae58d980",
+      "bytes": 2353464
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-shadow-fey-enchantress-04.png",
+      "sha256": "77b9a743beb82556ab21d8a43791914cb0a8db25137387c79409740b0dea0f6e",
+      "bytes": 2197170
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-shadow-fey-enchantress-03-correction.png",
+      "sha256": "718fa70fec826cc9fbb4f075348d61edd949fca263f39abb9ad3381b1331e66b",
+      "bytes": 2773903
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scarecrow-a5e-01.png",
+      "sha256": "3ad3b5d6652449ec970cb6dfa2854bc4029432bd260c62be7ad440e8921c5b31",
+      "bytes": 2370985
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-servant-of-the-unsated-god-03.png",
+      "sha256": "e47be2dfef09310796bc421c89110896ff0bbf3a70f8f7388859876413634a80",
+      "bytes": 2328757
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-shadowantipaladin-tob1-2023-04.png",
+      "sha256": "a260fc1b26908c9bbcef50b51721f2b0202596ab28ea48efde17da427abd3e3f",
+      "bytes": 2626686
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-servant-of-the-unsated-god-02.png",
+      "sha256": "80440ea4bdbcc814b386b32393f572396575dd45edbbb267b3be74364e52d482",
+      "bytes": 2876341
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-shadow-fey-enchantress-02.png",
+      "sha256": "cd8fee3ebc36ec61ad642bf679bfe098de3bf954bcc2d834d42d9a57fd375c96",
+      "bytes": 2537484
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-shadow-elf-high-priest-a5e-02.png",
+      "sha256": "86501109fec1c1b5529a27f97664f4813eff7eecb8be20e39546b3fea6c8e1f4",
+      "bytes": 2703212
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scorchrunner-jackal-02.png",
+      "sha256": "b3101b269a035d65cc28c4eb5c29f934a0b02d999292ba2bcce7d8b214882e26",
+      "bytes": 3075292
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scorchrunner-jackal-01.png",
+      "sha256": "9949d1e08daac105aa21c7a8b104b96c44fca1672ca4b32a874b9d0eb22ba000",
+      "bytes": 2810508
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-servant-of-the-unsated-god-01.png",
+      "sha256": "48967b1d6a646fa7c256b0dd40bfb5c5145506794aca11d78c4297ebc89bee4e",
+      "bytes": 2472681
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sea-serpent-a5e-04.png",
+      "sha256": "83d9f366eb8d2d481c5eff5d65d028eb8819b04a8780a14a2c53851b3299d4a4",
+      "bytes": 2842787
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scarab-suncatcher-04.png",
+      "sha256": "9e5be2504c321e9da7432ec5e7fc9d7dd4f04305602520cba12bb171f06efd28",
+      "bytes": 3953268
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-seahorse_bf-01.png",
+      "sha256": "3d911846ba1f3150e8bed6f469805bcc328345aedb5fe3c16a6d327901f2ce61",
+      "bytes": 2413591
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scarab-suncatcher-02.png",
+      "sha256": "0caae71d3169ac568ce3dbdaf6cce30908b1de556916e20cefdb399ef1058c6d",
+      "bytes": 3067374
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-serpentine-lamia-04-correction.png",
+      "sha256": "9f326318fa58f92597bc8b4aa608d3a4b18c92d17a6d4365e88388b622ea3259",
+      "bytes": 2998384
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scorch_drake_bf-04.png",
+      "sha256": "2a840467194ef10f69113f241b365b7801d09da246fa775d981611c8a4250838",
+      "bytes": 2980946
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sea-serpent-a5e-03.png",
+      "sha256": "14e0d6d2dbcbd3607cf26fcf32ada1633a6b5c17db412e4a0dece71ab08c6b4b",
+      "bytes": 2648132
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sea-serpent-a5e-02.png",
+      "sha256": "9e791d4fdb18f3e5768433b85848ddf9f69765ade523f394bc84520ed7882eae",
+      "bytes": 2638099
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scorch_drake_bf-02.png",
+      "sha256": "aa0fdcd25b97c9d5de408ba06d9456211d43c0976dec7c0bde36042bcf2cd38e",
+      "bytes": 2718132
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scarab-suncatcher-01.png",
+      "sha256": "83aefe2a1541010e4c1cbc1616ccab9d406e486416a5cbc7d3db67205450f3b5",
+      "bytes": 4073043
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scorch_drake_bf-03.png",
+      "sha256": "92a87b2cc25524e6295143aadd114755e0fd6a7b10df6476426a195ba3f78073",
+      "bytes": 2479667
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-serpentine-lamia-02.png",
+      "sha256": "cf4cd89fcd2d1d1cc5b51f06806e348555875e86ed10b363afabfb7dd7a815f8",
+      "bytes": 2634960
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-serpentine-lamia-03.png",
+      "sha256": "fbb68fc70160e3a36be709cd07977fc1b647f705519a3d583bb69e64cfb6127d",
+      "bytes": 2706227
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sea-serpent-a5e-01.png",
+      "sha256": "361fd8073b8851c28938cb2ee279ef03e6956022ca253ef7ec2c2724eafa9cfc",
+      "bytes": 2778937
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scorch_drake_bf-01.png",
+      "sha256": "2d42c218c3707fe6879415cb9504284988e53dc6c16bff4332dfb54a26ad5590",
+      "bytes": 3111677
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scarab-ruin-04.png",
+      "sha256": "aed299c8064e530a0a0854a4b2872bc9dce2284787b4b4ddc6e47f21714e2fcb",
+      "bytes": 3181474
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-serpentine-lamia-01.png",
+      "sha256": "a4221a40eebf9f7a69b1b35938ecd44d9e894fe7df215db569c3434ede1e83c1",
+      "bytes": 2465417
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sea-hag-04.png",
+      "sha256": "cdb13c5423338f044f53611b000cf034ee40112da5e3cddfa6e9ed545310f1b4",
+      "bytes": 2640101
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scarab-ruin-03.png",
+      "sha256": "ad5018ac44c5307e8101e3b104597c63f4703d5d56f5292bb3916559da148153",
+      "bytes": 3349234
+    }
+  ]
+}
