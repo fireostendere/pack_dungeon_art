@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/inn-common-room--normal-03.png",
+      "sha256": "a9d8e263448c37979d28bd0d6a4009a9dfd52e8cdefb8965ddfd0769eead0bba",
+      "bytes": 2777384
+    },
+    {
+      "path": "originals/drive/dungeon-art/harbor--normal-06.png",
+      "sha256": "5b172c72e8f0db2d2b11a2084fde6da7773a7ced1ca841dd4a81d68a540cbedc",
+      "bytes": 2957373
+    },
+    {
+      "path": "originals/drive/dungeon-art/harbor--normal-04.png",
+      "sha256": "197810296843c4556d10da87817b85091195e40f0267f990928588663091da88",
+      "bytes": 2849055
+    },
+    {
+      "path": "originals/drive/dungeon-art/harbor--normal-05.png",
+      "sha256": "a77ff82b2f31e1ebde77af2b8f8c9e59675a33622e9773a943d0a253f06b429d",
+      "bytes": 2963985
+    },
+    {
+      "path": "originals/drive/dungeon-art/harbor--normal-02.png",
+      "sha256": "0cc14f754556c404fad5fb5fde8cf0ac0e34670cf12e5fb31660fb0da909b9a6",
+      "bytes": 2984583
+    },
+    {
+      "path": "originals/drive/dungeon-art/general-store--normal-06.png",
+      "sha256": "8f6e535342a9fe09c50c6db7f0cc5416ada8c7ea4c8dbb1d6047818ee244486c",
+      "bytes": 2796158
+    },
+    {
+      "path": "originals/drive/dungeon-art/harbor--normal-03.png",
+      "sha256": "4b9158284815f09607100c1e101b154fc6d494a95fced2de9610005a27e09b0a",
+      "bytes": 3049500
+    },
+    {
+      "path": "originals/drive/dungeon-art/general-store--normal-05.png",
+      "sha256": "cd661c764e6956483495315552f6ede871b37123381c810c8cce3d61f2545693",
+      "bytes": 2961854
+    },
+    {
+      "path": "originals/drive/dungeon-art/general-store--normal-03.png",
+      "sha256": "7fb0e2c20975da8e6b5d354b7cafcfa9f9113dce83971f32833ab3a710e7c60b",
+      "bytes": 2907142
+    },
+    {
+      "path": "originals/drive/dungeon-art/general-store--normal-04.png",
+      "sha256": "8d95340faf0bbeeb1c3e6e9a7a625a4be3cf41a6f81203da9935d8943656eefc",
+      "bytes": 2794950
+    },
+    {
+      "path": "originals/drive/dungeon-art/forest-clearing--normal-05.png",
+      "sha256": "606884ba76ee5ffbf718a5ad5f026b1936e15462c1863d4182b19ea08c196843",
+      "bytes": 3418333
+    },
+    {
+      "path": "originals/drive/dungeon-art/general-store--normal-02.png",
+      "sha256": "d5d8c81a77711d7ec951a863d00d07af63fb1ad4ccfa6646c665fd490975372c",
+      "bytes": 2853137
+    }
+  ]
+}
