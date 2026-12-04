@@ -1,0 +1,79 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-willigu-fuego-tribe-shaman-04.png",
+      "sha256": "d0a21611f14ef10fd472c9ce9e3f1a22c4db272f7d2cc09ce21b02b9f6d8f1c0",
+      "bytes": 2924066
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-willigu-fuego-tribe-shaman-03.png",
+      "sha256": "e9adea431331d29634fc0ad86c417493c2c8f721c37f43bf748acf5bd8e3431a",
+      "bytes": 2793437
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-savior-lumen-04-773af24c9b0f.png",
+      "sha256": "773af24c9b0fe6cf97b32dfcb71ccdc2e50d20d8e3adddccea95206ebcddbfc0",
+      "bytes": 2694167
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vorthropod-02-be3e6ca9e7fa.png",
+      "sha256": "be3e6ca9e7fa326161b2ab84feca9d0a8157f4a7e3e6b5d0d40e295a79a65693",
+      "bytes": 2826833
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-willigu-fuego-tribe-shaman-02.png",
+      "sha256": "c7980da13da8d619e5161f279f250b82861f654bded262bde42232253101e96a",
+      "bytes": 2894863
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vorthropod-03-103e8335b73b.png",
+      "sha256": "103e8335b73b4e5125aaf2853259926cb89cd8d9e89f7d82ab82cc8726579428",
+      "bytes": 2435398
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-willigu-fuego-tribe-shaman-01.png",
+      "sha256": "c747bbbda7dccb9700a7bbcf7889f5a3219086990345876512de419038f11184",
+      "bytes": 2575506
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-weeping-treant-04-53a6c668bf8d.png",
+      "sha256": "53a6c668bf8d7705c9879e99679475638100f4bc732e894b5f58e12a0095f864",
+      "bytes": 2727564
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-pugwampi-gremlin-03.png",
+      "sha256": "385f8f7990d5a3c8af70afaab6378d8a3011c8f166dfe699add299038c840935",
+      "bytes": 2689985
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-savior-lumen-01-9f0cb9df5a56.png",
+      "sha256": "9f0cb9df5a5616cc39c590ad2a14080e8b6043212f08e273792b197ea6a59243",
+      "bytes": 2165569
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-pugwampi-gremlin-04.png",
+      "sha256": "44318e1198000dc8e355a0cb18c203b89c30e7a04dc68c0ae999b1c3f5641dd9",
+      "bytes": 2797495
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-pugwampi-gremlin-02.png",
+      "sha256": "a270c42780645c7333f97b31354bc667d60fb2036f75c671da0f5edaac4652ba",
+      "bytes": 2551541
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-weeping-treant-01-0d4fd834b853.png",
+      "sha256": "0d4fd834b853dbdf0e39e889d8e3a34f988b936837e3dee1f0b80f8bd02fb57e",
+      "bytes": 2727864
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-weeping-treant-02-b6ee14d6bd2b.png",
+      "sha256": "b6ee14d6bd2b586e90ad5fb27351721596a697f51f5e9b8ea1f6513127a8cbb2",
+      "bytes": 2555290
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-pugwampi-gremlin-01.png",
+      "sha256": "db7885c8e3bf2143335b62b43e659062dee8075cdc40b8fcf7176f43b4d05d2d",
+      "bytes": 2314174
+    }
+  ]
+}
