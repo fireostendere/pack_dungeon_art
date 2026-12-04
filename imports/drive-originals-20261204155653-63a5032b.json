@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/sea-cave--normal-02.png",
+      "sha256": "4e72f3a6b9ef30d1dc0a7f94227f64f1ea415edbcfd1470375162f774a49daf0",
+      "bytes": 3325092
+    },
+    {
+      "path": "originals/drive/dungeon-art/sea-cave--normal-03.png",
+      "sha256": "e2d7272665d4521f74156dd49557287eef43b182065d434307c49f4208efcaa2",
+      "bytes": 3273670
+    },
+    {
+      "path": "originals/drive/dungeon-art/ruined-village--normal-04.png",
+      "sha256": "6405c549286a48c57ef4f84c7b6ab812e1ad98de540474778a8bb4d9bafc7304",
+      "bytes": 3120457
+    },
+    {
+      "path": "originals/drive/dungeon-art/ruined-village--normal-02.png",
+      "sha256": "70f12961a6b8a26c390c49df6b0002c8a07544c5186c0d38c6588758ca41f4db",
+      "bytes": 3327743
+    },
+    {
+      "path": "originals/drive/dungeon-art/ruined-temple--normal-04.png",
+      "sha256": "8930be47979b14c0360faf62d00f1381933445d7178f8c2707f83a03804d4ed8",
+      "bytes": 2999435
+    },
+    {
+      "path": "originals/drive/dungeon-art/ruined-village--normal-03.png",
+      "sha256": "95bc505fd73c5bd9a5ac73d708325d6bcf6e3d9097208d754435f59f82e6a866",
+      "bytes": 3278974
+    },
+    {
+      "path": "originals/drive/dungeon-art/ruined-temple--normal-03.png",
+      "sha256": "7e6cb000129c9111538f29bb254b979950e71f759be86e09216dadc280766218",
+      "bytes": 3255308
+    },
+    {
+      "path": "originals/drive/dungeon-art/ruined-fortress--normal-04.png",
+      "sha256": "ea43f1ae63043c5de6f03b5187951624753a693eebcc8f352256c1fa748b41d0",
+      "bytes": 3115400
+    },
+    {
+      "path": "originals/drive/dungeon-art/ruined-fortress--normal-03.png",
+      "sha256": "395aea1684706f0768dd662f3bfba46f9ddd3284bce58b711411feaa041183a9",
+      "bytes": 3426958
+    },
+    {
+      "path": "originals/drive/dungeon-art/ruined-fortress--normal-02.png",
+      "sha256": "a3eaf254be003308b475d72a6cb46ba8c4e403e2f6d505344a137b30d05a75ec",
+      "bytes": 3558247
+    },
+    {
+      "path": "originals/drive/dungeon-art/ruined-city--normal-04.png",
+      "sha256": "a533b6d16b534ab5b75cb8b68196a35bf9d1bf820b454b31c1271bdfded6129b",
+      "bytes": 3049686
+    },
+    {
+      "path": "originals/drive/dungeon-art/ruined-city--normal-03.png",
+      "sha256": "74397850479309222967486729353575a85a7f24fb9695d555c6ce9264aa69a9",
+      "bytes": 3352160
+    }
+  ]
+}
