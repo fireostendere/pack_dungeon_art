@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/forest-clearing--normal-06.png",
+      "sha256": "e16d80997c8a6297141f8857d941f2473ba6ebb887128b107a27324e73c24564",
+      "bytes": 3450368
+    },
+    {
+      "path": "originals/drive/dungeon-art/forest-clearing--normal-03.png",
+      "sha256": "45d4c6063bca9977daea1633adb606ed0b1b7c582691b92fc54c2b1099577600",
+      "bytes": 3433853
+    },
+    {
+      "path": "originals/drive/dungeon-art/forest-clearing--normal-04.png",
+      "sha256": "7a140028d0e6c9ecea300ecce3a067b45ba3376c0908378e710c6c8020f2e710",
+      "bytes": 3266878
+    },
+    {
+      "path": "originals/drive/dungeon-art/farming-village--normal-06.png",
+      "sha256": "ecdce8fb1cbf66d9ac650cef52f7bfdde7ed9f5de4bff5e9271701c19f443e0a",
+      "bytes": 3618482
+    },
+    {
+      "path": "originals/drive/dungeon-art/farming-village--normal-05.png",
+      "sha256": "4531619291a1cc8ea66b4d5156971a2bf0fc70d845612f5aa65427a4493448ce",
+      "bytes": 3598169
+    },
+    {
+      "path": "originals/drive/dungeon-art/farming-village--normal-04.png",
+      "sha256": "4994fdb0ecc8c4ad700a95de78db3b5d8d42637e28f2bc0c5d7593267be2bf33",
+      "bytes": 3149173
+    },
+    {
+      "path": "originals/drive/dungeon-art/forest-clearing--normal-02.png",
+      "sha256": "730883672c1bc23b2f24ebda022843c29d84d0e1f2b35b238997b184bc48db6a",
+      "bytes": 3617150
+    },
+    {
+      "path": "originals/drive/dungeon-art/farming-village--normal-03.png",
+      "sha256": "5d2b60658255f30f4ff9d2c028a11df14bfda00f6e433e71ec6c6de9e6d87f18",
+      "bytes": 3494346
+    },
+    {
+      "path": "originals/drive/dungeon-art/farming-village--normal-02.png",
+      "sha256": "d9e6c9001611d06d2adbbdbc34761236d190f224df12692eb98666fb36d132f3",
+      "bytes": 3720723
+    },
+    {
+      "path": "originals/drive/dungeon-art/dwarven-mine--normal-06.png",
+      "sha256": "0099ddde9c4e36b1e446f680d98b553fe963b544806c45573ee3d611826e206a",
+      "bytes": 3084123
+    },
+    {
+      "path": "originals/drive/dungeon-art/dwarven-mine--normal-03.png",
+      "sha256": "5df30d7e2c5376177da17b07453532c5dfa45ef096786036ad6af0af3468666c",
+      "bytes": 3067766
+    },
+    {
+      "path": "originals/drive/dungeon-art/dwarven-mine--normal-05.png",
+      "sha256": "ad068a73b29448c597ad8e939999818f1b8a4cebb4a45e7eaae1f75c67f80fd3",
+      "bytes": 2819066
+    }
+  ]
+}
