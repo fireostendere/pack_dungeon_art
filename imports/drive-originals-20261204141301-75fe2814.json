@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/ship-cabin--normal-02.png",
+      "sha256": "66317d6287267dfdb3c16c19c6c2f84da3988e6aa96a173a1f38b6a66000c630",
+      "bytes": 2286624
+    },
+    {
+      "path": "originals/drive/dungeon-art/shadow-forest--normal-02.png",
+      "sha256": "5a2571722fb4ddc80a2f6e42d5446485ef648e2f6b5b7d7542fa4566868fc03b",
+      "bytes": 2851391
+    },
+    {
+      "path": "originals/drive/dungeon-art/ruined-amphitheater--normal-02.png",
+      "sha256": "17bccec0e6b78971d699e1d546d672f758719abebdc50bf4aa4a3d004234ba81",
+      "bytes": 3034816
+    },
+    {
+      "path": "originals/drive/dungeon-art/scribe--normal-02.png",
+      "sha256": "e413b327bff248ba1b749a1d6b668405bd4073963b753d4592f4bf2f54ba7c74",
+      "bytes": 2537655
+    },
+    {
+      "path": "originals/drive/dungeon-art/ruined-aqueduct--normal-02.png",
+      "sha256": "827eea78b0533f8276ca6f5368deb7ee1de700439a997e5f0b558c9dfec8e4ab",
+      "bytes": 3480579
+    },
+    {
+      "path": "originals/drive/dungeon-art/ranger-outpost--normal-02.png",
+      "sha256": "203687786625dda84b3c2b64124d44c30eed313c7e682fd521335ff0f7c8143b",
+      "bytes": 3579531
+    },
+    {
+      "path": "originals/drive/dungeon-art/remote-hamlet--normal-02.png",
+      "sha256": "cd03e6765ab36f9c71064dd91c9c5e0784b5367546297af23f77b9f2c62e1f1a",
+      "bytes": 3528903
+    },
+    {
+      "path": "originals/drive/dungeon-art/quarry--normal-02.png",
+      "sha256": "dc58b8cdc3a782a03e5ceb0c860a85876ba239cccca915c1c74038c847032326",
+      "bytes": 3317546
+    },
+    {
+      "path": "originals/drive/dungeon-art/pilgrimage-site--normal-02.png",
+      "sha256": "927073578c25dab918be487ca1075dc8a55c5a998ee2130b7ad1b37622a0dd73",
+      "bytes": 3318030
+    },
+    {
+      "path": "originals/drive/dungeon-art/observatory--normal-02.png",
+      "sha256": "a72d370f4ed955239ea31b9972c9047b51aeccdefb6be2e0a7fa027a6530434f",
+      "bytes": 2576241
+    },
+    {
+      "path": "originals/drive/dungeon-art/orc-settlement--normal-02.png",
+      "sha256": "c79b726dfd61f9964878ea2d47eb262fb7e1c4452f54a74a65dd00659ed12a4c",
+      "bytes": 3585413
+    },
+    {
+      "path": "originals/drive/dungeon-art/nomad-camp--normal-02.png",
+      "sha256": "df89811e6d705d42ea76e3ae38321374a5ed56cef5602a436b0a21df4a4c7bb5",
+      "bytes": 3204343
+    }
+  ]
+}
