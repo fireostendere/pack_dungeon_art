@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/scribe-devil--01.png",
+      "sha256": "14e77085081c4d61e36df78d2bb1abe717a59b6d0022709b1f7397610f5997ee",
+      "bytes": 2320801
+    },
+    {
+      "path": "originals/drive/dungeon-art/royal-tomb--normal-01.png",
+      "sha256": "42d10635dfa05c9826e46792a8d287fb5ec78d8f4c85a6a117d8e1f0fe11247d",
+      "bytes": 2568981
+    },
+    {
+      "path": "originals/drive/dungeon-art/ruined-village--normal-01.png",
+      "sha256": "fcf622a507bc1d8cfb617122718e69dd9ce23189b78175bb60b64c2a635acb7d",
+      "bytes": 3535723
+    },
+    {
+      "path": "originals/drive/dungeon-art/ruined-temple--normal-01.png",
+      "sha256": "7b618fae7b3703cf4801a98cbbf3d6c11d6be7cde5dc49914db5dabd325b2234",
+      "bytes": 3518513
+    },
+    {
+      "path": "originals/drive/dungeon-art/ruined-city--normal-01.png",
+      "sha256": "b709e5acd9be87c53b0662738be8585b2733267917bfca7344d4fe97a621c678",
+      "bytes": 3310632
+    },
+    {
+      "path": "originals/drive/dungeon-art/ruined-fortress--normal-01.png",
+      "sha256": "b5a85d4c15cc291c1824f5559917a64a27f8669d5ead89c07a85060348d0f31a",
+      "bytes": 3259192
+    },
+    {
+      "path": "originals/drive/dungeon-art/river-ford--normal-01.png",
+      "sha256": "a4afbe856c51d3f71078d71a5e3409e3e1f405a3cd748a58cc865b49b87fe872",
+      "bytes": 3659625
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogrekin-a5e-03.png",
+      "sha256": "15b8c5e7f39fbd2550bbe8bfd53059619aeedd43413151a74f6ec168023b7928",
+      "bytes": 2726208
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogrekin-a5e-04.png",
+      "sha256": "b9e98f68563b2f1bf8542d0025d2fad1f57137af6d884ce54d7252641e26565d",
+      "bytes": 2751907
+    },
+    {
+      "path": "originals/drive/dungeon-art/ritual-chamber--normal-01.png",
+      "sha256": "62ce15092a8d93f3b84880aa40de82126b6e10b0a0cc012b0607ae2a62f1d3f6",
+      "bytes": 2657840
+    },
+    {
+      "path": "originals/drive/dungeon-art/roadside-waystation--normal-01.png",
+      "sha256": "648a55f5c12deae92039e2acd25256bbf34326a67dafc78a7737759075e4d0f1",
+      "bytes": 3397356
+    },
+    {
+      "path": "originals/drive/dungeon-art/puzzle-chamber--normal-01.png",
+      "sha256": "f9447170eaee11178e31f9675f727ee9ce91d19eb549d6f199feaa8ca88e42d6",
+      "bytes": 2895033
+    }
+  ]
+}
