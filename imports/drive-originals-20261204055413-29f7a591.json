@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-rotsam-01.png",
+      "sha256": "58ce619269cc26d3a43e88fb1536d0a458a924dbbdf5a87b311c876fcd48b609",
+      "bytes": 2409633
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-roc-juvenile-a5e-01.png",
+      "sha256": "b6430a31d3306b00ac204037a54a0a2cef97da643e14898dffa1f39c9d53b2c3",
+      "bytes": 2721974
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-remorhaz-spawn-a5e-04.png",
+      "sha256": "697b9c757c6b7066dfbd547f23d569e86343cee3e2ccbdcc38fe380c94a71a5c",
+      "bytes": 2738449
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-roper-04-correction.png",
+      "sha256": "cc2428d0800aae0f27af6bec383611ba3459f71367c23e78fd32228054f5f5c4",
+      "bytes": 2597408
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ring-servant-02-correction.png",
+      "sha256": "7bf2548b826c9efe23de9763f2cea870dbf9352dbf278f83eefb816aad99603d",
+      "bytes": 2708285
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-ring-servant-01.png",
+      "sha256": "4595b7ebf3e98ce80ceec5d5f684aa1171d29d6e4b58cae0f21c06b4526cf42a",
+      "bytes": 2234778
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-roc-juvenile-a5e-02.png",
+      "sha256": "060989d00471c40983909c9429283678c85cebbf5b526a58277abed06ef968d2",
+      "bytes": 2798105
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-roachling-skirmisher-04.png",
+      "sha256": "e13fc4a1634f7f5656523893f8fd438dd234249ed930e1eb7771cb1750fcd5ae",
+      "bytes": 2206507
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rimewing-04.png",
+      "sha256": "e4847b0764ebdcecbe0f3e926d508ae3dc95074ef337cf8aa73746170936df27",
+      "bytes": 2713062
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-remorhaz-spawn-a5e-03.png",
+      "sha256": "f033b47bc2d23897ae9a77c13e651df9288242ec758e0a4ee981d71f087af67a",
+      "bytes": 3053490
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-remorhaz-spawn-a5e-02.png",
+      "sha256": "191b60885692439ad6094be3d560c8547e48edf19b6008641f29d2a96ffb5799",
+      "bytes": 3103883
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-roper-03.png",
+      "sha256": "87e0eae484faf06fa9e74245d6b7836980ed62f11973ee80720bfa45c436914a",
+      "bytes": 2794929
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-roachling-skirmisher-03.png",
+      "sha256": "7c877d594c853eabb26090a2680bf323fcf1fc1301ddc32ac1c089422309f2a6",
+      "bytes": 2232684
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-roper-02.png",
+      "sha256": "192ea773c94fb223a8352d9c26e41637838e99b6be86cd4b50dc649853e2c6f5",
+      "bytes": 3564447
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-roper-01.png",
+      "sha256": "0cb30667db27797b7333a143e25a00d22a8f40c10b7a402551caf930af64a67a",
+      "bytes": 2817483
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-remorhaz-spawn-a5e-01.png",
+      "sha256": "fad80968ef6b1b53c00034be46d62e9ab30be650662c5b1e16a2a6c383db9082",
+      "bytes": 3006101
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rimewing-03.png",
+      "sha256": "cb1cd7600198567de5c98257080b85793405095e7725627a1db058871c3bd457",
+      "bytes": 2559016
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-roachling-skirmisher-02-correction.png",
+      "sha256": "f94fe2dc35983cda2aff38d59170f5c7da6a9e44d9fdb4e546d1b347dbf3a6c6",
+      "bytes": 2534736
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rimewing-02.png",
+      "sha256": "2c15e77b23b16bbccbd8820f83fe2436671f2e740042d1832fb1c6c9541362b2",
+      "bytes": 3131722
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-remorhaz-04-correction.png",
+      "sha256": "69c94b895b315d3c719de5aad4e09ebb63208db2c45d7bc8a8eef65ed50fe961",
+      "bytes": 3221164
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-roggenwolf-04.png",
+      "sha256": "93f6ae2c14078ba7a79efe7d327a481860ab2be0128a09325feb2df8524f9ee9",
+      "bytes": 2753715
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rime-worm-grub-04.png",
+      "sha256": "27381f469f77b629dc9daff772b8252c32891ec3add6855ceaaba925193ce4c0",
+      "bytes": 2132709
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-remorhaz-03.png",
+      "sha256": "34e08e0f2f98d6f3b8d66f68ff593c90c68aa0f2c67d235761c27278e72a09ae",
+      "bytes": 2648206
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-roachling-skirmisher-01.png",
+      "sha256": "e4373c0deb90cb232981528e4cfd9ac96da4c8f5d38f58d29ba3954085ca70dd",
+      "bytes": 2133453
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-remorhaz-02.png",
+      "sha256": "84fc8e2691f03d5399c10a409d8867a3912d39f24333fcdaa3d9d77d0c847d7f",
+      "bytes": 3143789
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-roggenwolf-03.png",
+      "sha256": "62b59c205bb8bf3ae36e9cb71d508d8ab9f0cde3f21728c2ab12c12f6a63fea2",
+      "bytes": 2569777
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rime-worm-grub-03.png",
+      "sha256": "0eb6020b4fa71bd2ef2e1e251b0692cea8f5aa43d259d35074f12c0998358ae4",
+      "bytes": 2378948
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-roggenwolf-02.png",
+      "sha256": "86ea6b4dd10bfb977275bb474e849de869ac4e0b7ad45e2828ff222e2a9bacc8",
+      "bytes": 3003727
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-roachling-scout-04.png",
+      "sha256": "452adf744152dd8fe8903b8575331d53e1f678c1e77c68542afb34d3a38e1592",
+      "bytes": 2272077
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-remorhaz-01.png",
+      "sha256": "052efdee27d6be71142b7a7977ce7e432c3514f346dbbc5694fdf0727e3fdfc0",
+      "bytes": 3091065
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-roachling-scout-03.png",
+      "sha256": "5a979754158386479aa206355c92d0fc0ebd2755c27da9f56229a3ccda21dafe",
+      "bytes": 2623322
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-roggenwolf-01.png",
+      "sha256": "88f2b7a6095a63cb8c76764746c6587b13a68d96b77bf30f32bf796c146efc6d",
+      "bytes": 2733306
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rime-worm-grub-02.png",
+      "sha256": "4c4a5fd943440b395a2d3bf4bbd2d2814c57f11d0f0995d302f74fbfcaf638ce",
+      "bytes": 2837857
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-relentless-hound-04.png",
+      "sha256": "17d6bd8ea830904af6b4f32f2185a03ab2b0dfcc533f27275446f9104c233d5d",
+      "bytes": 2461474
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-rockwood-04.png",
+      "sha256": "107af2ae23c490d2e3640e7395e7e8cede6d49a876bd367cf0cc7508c6ecc499",
+      "bytes": 2856612
+    }
+  ]
+}
