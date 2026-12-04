@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/inn-bedroom--normal-04.png",
+      "sha256": "d81525091af925997e4370a319ee4a69d9b5467dab02ec22d60318d6e719ab44",
+      "bytes": 2277405
+    },
+    {
+      "path": "originals/drive/dungeon-art/inn-bedroom--normal-03.png",
+      "sha256": "98195db37e9f740d60a982dd5781450eb038bf8e401ff64ef1ca7c9e7bee0df3",
+      "bytes": 2370224
+    },
+    {
+      "path": "originals/drive/dungeon-art/inn-bedroom--normal-02.png",
+      "sha256": "57bdc5a0a772fe64cb3b30d67c3df3579aefa58c5f39188b33e5fee15b72b829",
+      "bytes": 2357903
+    },
+    {
+      "path": "originals/drive/dungeon-art/hill-country--normal-04.png",
+      "sha256": "08df47fa825b20bb741034be8b5a91dfafc6bbf4e843d18cc048c6fc91bc736f",
+      "bytes": 3318148
+    },
+    {
+      "path": "originals/drive/dungeon-art/hill-country--normal-03.png",
+      "sha256": "806bd90b78808c3345c917d344d6abed31904cb44c87ef08755416948f12e684",
+      "bytes": 3275058
+    },
+    {
+      "path": "originals/drive/dungeon-art/haunted-manor--normal-04.png",
+      "sha256": "b6b045f7c7327a453a73559ccc6ce0e676ef8b31fa78eca389bab18db73f81aa",
+      "bytes": 2050541
+    },
+    {
+      "path": "originals/drive/dungeon-art/haunted-manor--normal-02.png",
+      "sha256": "c3714021ef1788a4452c26b687eed2f926b69a10cb847282ef712742012d4995",
+      "bytes": 2372223
+    },
+    {
+      "path": "originals/drive/dungeon-art/hill-country--normal-02.png",
+      "sha256": "4b00debcdc46129e82412f208456aacdc7010eae3bae836c17d0fbc76ad9ceb1",
+      "bytes": 3186611
+    },
+    {
+      "path": "originals/drive/dungeon-art/haunted-manor--normal-03.png",
+      "sha256": "5dcec58647d2366415af651a54d13d3bded60bc758a7fec58d0cac2f9d1ec5bc",
+      "bytes": 2343901
+    },
+    {
+      "path": "originals/drive/dungeon-art/guildhall--normal-03.png",
+      "sha256": "b7d0fc1dfa5e55d18aca9ce0136ce97b3d374e275f99597c9eddb48b2bfb1bcb",
+      "bytes": 2400952
+    },
+    {
+      "path": "originals/drive/dungeon-art/guildhall--normal-04.png",
+      "sha256": "1951e1a526e3d8d36e1cd6ab12809699aad95d14b3608b4eff5d2e132db20594",
+      "bytes": 2306657
+    },
+    {
+      "path": "originals/drive/dungeon-art/guildhall--normal-02.png",
+      "sha256": "697d3f02749025f1dda74a4fc1a029a4d8af5f19e339ea83ba8d546d654705b6",
+      "bytes": 2552197
+    }
+  ]
+}
