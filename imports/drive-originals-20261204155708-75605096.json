@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/open-sea--normal-03.png",
+      "sha256": "7eab14fc7d49fd3f453e47f9a5d5ecdfcc734eb5f4b0432110d827002863af6a",
+      "bytes": 2709639
+    },
+    {
+      "path": "originals/drive/dungeon-art/overgrown-ruins--normal-02.png",
+      "sha256": "7f5f7930360e2ce3ed1a361d4a56c5d195d58a4c319b6ffd6f20feeec0347af6",
+      "bytes": 3745079
+    },
+    {
+      "path": "originals/drive/dungeon-art/open-sea--normal-04.png",
+      "sha256": "f4a462f3cbe00776adc8118b8d51cf250afbf8754cf782f500872fcce23cc578",
+      "bytes": 2457777
+    },
+    {
+      "path": "originals/drive/dungeon-art/open-sea--normal-02.png",
+      "sha256": "e7c2407274d53f67eb4d4867fcb4f79680c78b23e374ec3705369209e771a047",
+      "bytes": 2696352
+    },
+    {
+      "path": "originals/drive/dungeon-art/oasis--normal-04.png",
+      "sha256": "8972033806973d77573502d8a0c41f4cc4c2d83c7cec48568861ac7fb31eabd6",
+      "bytes": 3312977
+    },
+    {
+      "path": "originals/drive/dungeon-art/oasis--normal-02.png",
+      "sha256": "c92c382f31bb619cd568f7e18b6c14bdc7557c9670000b121cad5a9a9e4d8f84",
+      "bytes": 3045460
+    },
+    {
+      "path": "originals/drive/dungeon-art/oasis--normal-03.png",
+      "sha256": "5a5f88c5ef3c6c06be0522b19c148db7d0be8c31af96e44914f575bd9cd74f75",
+      "bytes": 3417221
+    },
+    {
+      "path": "originals/drive/dungeon-art/necromancer-lair--normal-04.png",
+      "sha256": "64df92a186a0a392adf8d3a1e184184517f74e9f5e5b58f4172600667fcba07a",
+      "bytes": 2318017
+    },
+    {
+      "path": "originals/drive/dungeon-art/necromancer-lair--normal-02.png",
+      "sha256": "fd3fc345f61da130f5d0bc8a8acefdc681809ba983ef4b8f797045e8a2dbc382",
+      "bytes": 2276144
+    },
+    {
+      "path": "originals/drive/dungeon-art/necromancer-lair--normal-03.png",
+      "sha256": "c8c84a6cde44a1553953e67b24257c9332c686036014b3c03c335e0e9cd770b6",
+      "bytes": 2703048
+    },
+    {
+      "path": "originals/drive/dungeon-art/mushroom-grove--normal-04.png",
+      "sha256": "81afc03f1f71aa2708c8b10aab7398ad6cf949f1497bea33dead8a1873cb15f6",
+      "bytes": 3323711
+    },
+    {
+      "path": "originals/drive/dungeon-art/mushroom-grove--normal-03.png",
+      "sha256": "8ea9efad3b06c8727e66db571e6c767d793a9143709056bfbdf0e5fb99ff89b9",
+      "bytes": 3341405
+    }
+  ]
+}
