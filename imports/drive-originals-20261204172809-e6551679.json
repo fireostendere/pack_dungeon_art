@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/grassland--normal-02.png",
+      "sha256": "625f3be9714f5d4f29b91b94b4e483a5f722bd13328f8293f0455d20a0e822d6",
+      "bytes": 2800840
+    },
+    {
+      "path": "originals/drive/dungeon-art/guardhouse--normal-03.png",
+      "sha256": "c5aabbe12cb681512e7ed8b14999c820f3f5e3a6da19724567c595e206c952f9",
+      "bytes": 2676872
+    },
+    {
+      "path": "originals/drive/dungeon-art/guardhouse--normal-04.png",
+      "sha256": "616015eefd566aa788ced9722f80da3d5bf34851547279ce3495b23ca785c17e",
+      "bytes": 2371820
+    },
+    {
+      "path": "originals/drive/dungeon-art/ghost-town--normal-04.png",
+      "sha256": "e255381cb68a828e69076e1c6001665b3f310455ff9bdae89d44a262864e27d2",
+      "bytes": 2877725
+    },
+    {
+      "path": "originals/drive/dungeon-art/grassland--normal-04.png",
+      "sha256": "a64b210092dc313912f6c677ec46ab03267d67c8d396ac89d9dc6a58393da083",
+      "bytes": 2571506
+    },
+    {
+      "path": "originals/drive/dungeon-art/grassland--normal-03.png",
+      "sha256": "9dfc35b6c3173fa1f0bf722a7d83455aced4c9df7f551bcd2e29ee40c0cf91dc",
+      "bytes": 2933002
+    },
+    {
+      "path": "originals/drive/dungeon-art/guardhouse--normal-02.png",
+      "sha256": "0049b47480ca6b0fdd4b58d33129ee100197ab63347a147813aa1a1298eb8110",
+      "bytes": 2527412
+    },
+    {
+      "path": "originals/drive/dungeon-art/ghost-town--normal-02.png",
+      "sha256": "b688d345fbc9bd147a2defd26e62e3868a9fc3eb246d28d1fc3f5b7cf51616b6",
+      "bytes": 3156773
+    },
+    {
+      "path": "originals/drive/dungeon-art/fortress-wall--normal-04.png",
+      "sha256": "3fa3d13bf04421e5381ca13817cfd1e8168c07df5359d44f245bdb3df667a186",
+      "bytes": 2857419
+    },
+    {
+      "path": "originals/drive/dungeon-art/gambling-den--normal-02.png",
+      "sha256": "c5f61b35e50394e8a99b89c9d7dc9269681ee8104978263d0c6e13bf3c914bd6",
+      "bytes": 2104920
+    },
+    {
+      "path": "originals/drive/dungeon-art/fortress-wall--normal-03.png",
+      "sha256": "64b0b6c2c192d8154e5470f8d42e24584404d273ccb68829129fb8ec9ac5b34e",
+      "bytes": 3032129
+    },
+    {
+      "path": "originals/drive/dungeon-art/ghost-town--normal-03.png",
+      "sha256": "798243f5d6055be930481c3db1053f00818108050029ed8cc4443c45e3d53ec1",
+      "bytes": 3084454
+    }
+  ]
+}
