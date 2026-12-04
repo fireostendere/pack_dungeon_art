@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/barracks--normal-02.png",
+      "sha256": "aaa3b32e2eb379c79ddad4c35c2d05a6ad8866c74d1f3f8707320389ef53aac4",
+      "bytes": 2668203
+    },
+    {
+      "path": "originals/drive/dungeon-art/barn--normal-04.png",
+      "sha256": "0df10bccf039fae9527dd4cb5dfa191915e16068f9fddb06b3dc5e2f9e0c086b",
+      "bytes": 2862101
+    },
+    {
+      "path": "originals/drive/dungeon-art/barracks--normal-03.png",
+      "sha256": "57d7454c4999eb642303b076d3d2a6e1d97587d06f5cb432eb4ebdf207b64318",
+      "bytes": 2525789
+    },
+    {
+      "path": "originals/drive/dungeon-art/barn--normal-02.png",
+      "sha256": "c69cdab7b4bdc077062f871c1fac7759b128528235c58bc45c7388f91a029a79",
+      "bytes": 2832044
+    },
+    {
+      "path": "originals/drive/dungeon-art/bandit-hideout--normal-04.png",
+      "sha256": "036840accc7867579b8c8c1d84786ba7291fbceb8c57ff69719434c3687cdcd0",
+      "bytes": 2399413
+    },
+    {
+      "path": "originals/drive/dungeon-art/bandit-hideout--normal-03.png",
+      "sha256": "ebaed466bc9bdb3adf31cbedc735ad751c4c3dc77d195c794d95055dad69e57e",
+      "bytes": 2808707
+    },
+    {
+      "path": "originals/drive/dungeon-art/bandit-hideout--normal-02.png",
+      "sha256": "ef3418c9e8f7d3dc957ba2cbd5583f8fce5722d44e0917ad57cbc40b5da4f377",
+      "bytes": 2549956
+    },
+    {
+      "path": "originals/drive/dungeon-art/bandit-camp--normal-04.png",
+      "sha256": "06f22d3416ed03ced04d98210bf9cc51a094a4f581f3ab9d0acac05e8b8182fa",
+      "bytes": 3288955
+    },
+    {
+      "path": "originals/drive/dungeon-art/bandit-camp--normal-03.png",
+      "sha256": "4625fe2962e86e39274de98840332723dd99b92f4d5a88d1e7b1dc51af88c780",
+      "bytes": 3237792
+    },
+    {
+      "path": "originals/drive/dungeon-art/army-camp--normal-04.png",
+      "sha256": "f6f9e94f06ede3e18fc6a9bfdc8ac06849291947f6550adffb74cffd8575e072",
+      "bytes": 2969939
+    },
+    {
+      "path": "originals/drive/dungeon-art/bandit-camp--normal-02.png",
+      "sha256": "12491c057f4ec338a800ce772e602604e6f29e3113e7aa874a7ac432db454dd2",
+      "bytes": 3145659
+    },
+    {
+      "path": "originals/drive/dungeon-art/army-camp--normal-03.png",
+      "sha256": "9d1e7ce38871cf207c3dbc0611ce1b3902e42364b8cd4f54e0f4a359f2579034",
+      "bytes": 3075331
+    }
+  ]
+}
