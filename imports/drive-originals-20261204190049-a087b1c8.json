@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/boss-chamber--normal-05.png",
+      "sha256": "474c70237025c7e5f1d9ada92647a53aef3551f1abea7f5e1f2d43cbdb59cec5",
+      "bytes": 2703029
+    },
+    {
+      "path": "originals/drive/dungeon-art/boss-chamber--normal-03.png",
+      "sha256": "0d47500f59e1dbda82f69385c7b54fdc7929e39757aab05ab5fa3a7c0f5812d6",
+      "bytes": 2589802
+    },
+    {
+      "path": "originals/drive/dungeon-art/boss-chamber--normal-02.png",
+      "sha256": "ddca6a4ddaf131c69f937c7ba76376b51c83c07065fe9ec69913f7d5c65acd20",
+      "bytes": 2682540
+    },
+    {
+      "path": "originals/drive/dungeon-art/boss-chamber--normal-04.png",
+      "sha256": "70893850587c8d843e2271dc5addc3701b4bbff45ebc9d48fd1dcb46bb70cd3b",
+      "bytes": 2452157
+    },
+    {
+      "path": "originals/drive/dungeon-art/boss-chamber--normal-06.png",
+      "sha256": "c223c42a0348ec21843c19aad4399d3b255bfaa5fc90d0a1c2b581b1e2245f71",
+      "bytes": 2674393
+    },
+    {
+      "path": "originals/drive/dungeon-art/blacksmith--normal-06.png",
+      "sha256": "5f4f1eeb97d730873f1eaaa133234a794f74cece6aa8ef9fc94c4de41b9375e7",
+      "bytes": 2657960
+    },
+    {
+      "path": "originals/drive/dungeon-art/blacksmith--normal-05.png",
+      "sha256": "2250d7215986283d362ffb06b6586752c3e1235ccb56048a8bc7911235fb6d06",
+      "bytes": 2784858
+    },
+    {
+      "path": "originals/drive/dungeon-art/blacksmith--normal-03.png",
+      "sha256": "62fbf2c046915dbbf4591f92e9e4ea4b76711f4a2576f6447440ed6eac87dbb4",
+      "bytes": 2657774
+    },
+    {
+      "path": "originals/drive/dungeon-art/blacksmith--normal-04.png",
+      "sha256": "f5a18d1128e822429727549cde7e5e46665db00b23f61f02d358181d4bc542f9",
+      "bytes": 2629331
+    },
+    {
+      "path": "originals/drive/dungeon-art/back-alley--normal-06.png",
+      "sha256": "11efd194e903d5b2c7712e10e5a6e35197a6382c6205cc6190f982ae3d4c0089",
+      "bytes": 2945682
+    },
+    {
+      "path": "originals/drive/dungeon-art/blacksmith--normal-02.png",
+      "sha256": "b3a4d04198b30f009c536f1c91512687bbc428b4ee7dbd5e86e6921d5ba52220",
+      "bytes": 2886559
+    },
+    {
+      "path": "originals/drive/dungeon-art/back-alley--normal-04.png",
+      "sha256": "82ff98afe86d75443de0237d8fa2e90ce1556c7750d069af746367dc34d4394f",
+      "bytes": 2709104
+    }
+  ]
+}
