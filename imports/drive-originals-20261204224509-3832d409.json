@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/uridimmu-03.png",
+      "sha256": "4e45b8e1b3e76c85bdd45590db79df545abcf083b56b591d2e14444074374604",
+      "bytes": 2460555
+    },
+    {
+      "path": "originals/drive/dungeon-art/uridimmu-02.png",
+      "sha256": "752b270cb10298913c34ece8540da6dc3abc3d9511a4028df044a6cb3b694569",
+      "bytes": 3300955
+    },
+    {
+      "path": "originals/drive/dungeon-art/scarlet-ibis-03.png",
+      "sha256": "4e3d2165b9bab0d237ce3b183ff9b72ba0b6c1092aebe0841a8d106592269d08",
+      "bytes": 2467766
+    },
+    {
+      "path": "originals/drive/dungeon-art/scarlet-ibis-04.png",
+      "sha256": "8a39a868a84816747172acee5c65114c8abe5529442153b05699f387fc9dd4ee",
+      "bytes": 2505482
+    },
+    {
+      "path": "originals/drive/dungeon-art/uridimmu-01.png",
+      "sha256": "c51e117d6f1a17acddc132972080dbc1672f28f8310c46829770f8b8cc07ccb0",
+      "bytes": 2704573
+    },
+    {
+      "path": "originals/drive/dungeon-art/scarlet-ibis-02.png",
+      "sha256": "0ce4eff39f16ef5cb4c575bbf49642ba269af0bee2d74a8471414057c7443fc2",
+      "bytes": 2574547
+    },
+    {
+      "path": "originals/drive/dungeon-art/scarlet-ibis-01.png",
+      "sha256": "b7e0774a5cec1a70959c02fb26d0647a1e63e464845f0292aecd11d6f08a169a",
+      "bytes": 2291578
+    },
+    {
+      "path": "originals/drive/dungeon-art/sanddrift-drake-04.png",
+      "sha256": "17da728da074c73920ded9bd64854a97f19ef4718278dbea4124067f32296bda",
+      "bytes": 2755710
+    },
+    {
+      "path": "originals/drive/dungeon-art/sanddrift-drake-01.png",
+      "sha256": "8e118c18fdb8e5eab997456624f5bb4693e93d767f3bc6ee4b16ab729d5720c0",
+      "bytes": 2809091
+    },
+    {
+      "path": "originals/drive/dungeon-art/sanddrift-drake-03.png",
+      "sha256": "a1373a566b08c60fb86e6bf38e9e9822bdd3e29ac436175c11c973a30a87859c",
+      "bytes": 3090758
+    },
+    {
+      "path": "originals/drive/dungeon-art/righteous-sentinel-04.png",
+      "sha256": "caf7173264de1f91b87cc9794cce8b2c1f5ace1088373e4b00fe84eeeca1f91a",
+      "bytes": 2754489
+    },
+    {
+      "path": "originals/drive/dungeon-art/sanddrift-drake-02.png",
+      "sha256": "86c189b8f7c72b61530a7b86fb7eff4d2f45b38bfe5d96862c12be21f9f14405",
+      "bytes": 2847087
+    }
+  ]
+}
