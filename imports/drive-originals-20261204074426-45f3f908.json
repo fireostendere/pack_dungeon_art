@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-pit-fiend-general-a5e-04-correction1.png",
+      "sha256": "b15b3983af687a99aece2fd02027f642171b9cddcede39422d07e62d9a419691",
+      "bytes": 2819554
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pit-fiend-04.png",
+      "sha256": "92be69460c386ca571f5589f886ec79de919e0b4ed0064913aa0f3bea18fbf7d",
+      "bytes": 2613964
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pit-fiend-01.png",
+      "sha256": "7ed2b336b34c8e1e6dba1c7e10cc68b8e2a6a69b5bbc5c47420582c82137feb4",
+      "bytes": 2632321
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pit-fiend-03.png",
+      "sha256": "250634b7c68eade82024e5633d26dafa8f5f954e2768543ae537bece527e1034",
+      "bytes": 2604572
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pit-fiend-general-a5e-02.png",
+      "sha256": "97accb0088cdf9316c9ec9f5dae97f657b7f30685f1407227f7acaae4ed75da0",
+      "bytes": 2757470
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pit-fiend-general-a5e-03-correction1.png",
+      "sha256": "3e2f90a35c8ddaf3bbe29555eb460427b9ce7df322a2664f36ac34915ee5fa19",
+      "bytes": 2660936
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pit-fiend-general-a5e-01-correction1.png",
+      "sha256": "3cd6f2013506ebe4c02c33828146eb83360c16b5047ff35baf8db4dc1220587e",
+      "bytes": 2586571
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pishacha-04.png",
+      "sha256": "3605bb3e8f9a1a6911a8709ba1ebfa29a41c021a2f2465dc3a0aa69c6c8ec7b9",
+      "bytes": 2562806
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pishacha-03.png",
+      "sha256": "d6e1487de21e3820be4f342addd6f2453a757da901f3c9e41efcde23a52e4794",
+      "bytes": 2559760
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pishacha-02.png",
+      "sha256": "b667d16a3e9ee19732626759899cb9d056bd89e7040bc14accfdcaa38f52682e",
+      "bytes": 2663361
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pishacha-01.png",
+      "sha256": "2a4a998a4b2803da9e93792b61d166fa64763920b9c4aceb873462e36d18a8c7",
+      "bytes": 2682207
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-piasa-04-correction1.png",
+      "sha256": "e8a3e8c53f8885327b8a5a93537eab7a9c1e4b6fce9c2893d6f15d9bf8b0583e",
+      "bytes": 3248062
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-piasa-02.png",
+      "sha256": "4c8a93bf67270bd7348df385891266ec5e262ceba30f4409e86bc06c41f521e3",
+      "bytes": 2953892
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-piasa-01.png",
+      "sha256": "2d83f590e53f18052697b4cce480446cfcdea7a4f9f4ada28968418c9408b97c",
+      "bytes": 3014370
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-piasa-03.png",
+      "sha256": "24a2f29a9ebc65ac94d9dd0a0e4eb0dea8648620b4dbbf099e9b63349986d4ba",
+      "bytes": 3067322
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-phoenixborn-04-correction1.png",
+      "sha256": "fc26f5a485d00176c2bf7ac210ea7430f9604648a26f408173b7493706a5937f",
+      "bytes": 2660739
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-phoenixborn-03-correction1.png",
+      "sha256": "50572284dab6a9a2d58ad612d2314c32422864abf916a8d601959fe61377ad6e",
+      "bytes": 2632987
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-phoenixborn-01.png",
+      "sha256": "8784ac242efc9dce52dbd06f0a17dce08f8fd5afbd123bd00c35be08ff647432",
+      "bytes": 2466693
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-phoenixborn-sorcerer-04-correction1.png",
+      "sha256": "fc5da07be25e0f4a23fb003de5578150db7780dd91c1748a5c7e40c9aca7c7d8",
+      "bytes": 2702435
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-phoenixborn-sorcerer-03.png",
+      "sha256": "6e015deaddc809c6f13f6eabe8bbd268727dfa08e551f90ffb92167a5e59f62a",
+      "bytes": 2866292
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-phoenixborn-sorcerer-02.png",
+      "sha256": "68d17851602628321eca6a02c4bf7bab2a0663626b9768384c43c928c2f13a02",
+      "bytes": 2723785
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-phoenixborn-sorcerer-01-correction1.png",
+      "sha256": "710da4c8e034816c090bbf3348fa5aa88a668f272b96033962061b97942538c8",
+      "bytes": 2795956
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-phase-monster-a5e-04-correction1.png",
+      "sha256": "794ed20e13da642e1ed459686c97be64c582bab28530a879e8831caec1eb8440",
+      "bytes": 2672852
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-phase-monster-a5e-03-correction1.png",
+      "sha256": "7c3fb82cc291f7ad1a99370c5c65e1d895e40d9798dc983e87c82c1f2f7cd1c5",
+      "bytes": 3012333
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-phase-monster-a5e-02-correction1.png",
+      "sha256": "f1c9d04ff48ac006d569e19cefa80662ed240f73cf203c22953a3613c9b31df8",
+      "bytes": 3191803
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-peri-04-correction1.png",
+      "sha256": "08d07f206e2b1dff75e16b8551a37487fc42a023e0a21a4a2bf42f0e73c7195c",
+      "bytes": 3091523
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-peri-03.png",
+      "sha256": "315ad34625f2b5c32a52cc24941e1938100d6ac86f8597d8114d3773bc96a741",
+      "bytes": 2598284
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-phase-monster-a5e-01.png",
+      "sha256": "d2d45a631a2a111e95d60b198b798e4a0cff05d43b9a52a34c71494cd10e17e1",
+      "bytes": 2764238
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-peri-01.png",
+      "sha256": "4220b4d7817489b65294e932c97e7b8ba87cc9806f7d62b58adacd15fc79aa5d",
+      "bytes": 3041836
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-peri-02.png",
+      "sha256": "4602290363babf958f9aa907755fd8c6fa45e1b3c02114db2e388763fea80e49",
+      "bytes": 2916672
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-peluda-drake-02-correction1.png",
+      "sha256": "66ee73b4e61fc732fe711e78ee7fc21b1c4e52df9248dbe1ad574fb024e435f6",
+      "bytes": 2631640
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pelagic-blush-worm-03-correction1.png",
+      "sha256": "e19428cd17f0ec25898263500ce9ab1421c603c096ed2c9c91481d4aa01dd05e",
+      "bytes": 2127390
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pelagic-blush-worm-04.png",
+      "sha256": "838d84695a34443d3f1511925d49124733da200467028171e49eb6b306389615",
+      "bytes": 2553934
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pelagic-blush-worm-02.png",
+      "sha256": "2bdfd05faf2fcc4a4183cfa0122195bb5615c3b51ca7e02ef2edbf758172d644",
+      "bytes": 2483969
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-pelagic-blush-worm-01-correction1.png",
+      "sha256": "82a7412ab7ffd556c6dcaec1c2247ddacfcf74747722cd8024f7caefd67211d1",
+      "bytes": 2554429
+    }
+  ]
+}
