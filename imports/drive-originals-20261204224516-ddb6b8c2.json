@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/quickserpent-01.png",
+      "sha256": "0061100142a3e50e0a3a79f665c92078e44af7462fd1d9cf6eb74242478b6998",
+      "bytes": 3120291
+    },
+    {
+      "path": "originals/drive/dungeon-art/psychic-vampire-02.png",
+      "sha256": "87522625d6e43da5551b8e4f95a3da3db0f9cf15108db4b85d109ff2f3677758",
+      "bytes": 2598305
+    },
+    {
+      "path": "originals/drive/dungeon-art/psychic-vampire-01.png",
+      "sha256": "c5057cb0f1cc6178d35ffff5e4e67a5deeea16b251488f4df078c01c0d048b87",
+      "bytes": 2287621
+    },
+    {
+      "path": "originals/drive/dungeon-art/zouyu-01.png",
+      "sha256": "da027a623f61efc26e609ac9ce7562bb0cc3a3898c37c9fe966dc473fe6699a9",
+      "bytes": 3032891
+    },
+    {
+      "path": "originals/drive/dungeon-art/zouyu-03.png",
+      "sha256": "fad24b9b3781a36bbec3f72f2e566f93220f27a48a89c6c92b4159cf8b06ab5c",
+      "bytes": 2649218
+    },
+    {
+      "path": "originals/drive/dungeon-art/zouyu-04.png",
+      "sha256": "1dc12fde1380e316f72bc9200a60db439389f18b10c479a8f026b766100a6c4d",
+      "bytes": 2629706
+    },
+    {
+      "path": "originals/drive/dungeon-art/zouyu-02.png",
+      "sha256": "f5633a2b272cd59d2991fd218bea7b81fc9cb48024a824bd1d2cae0e3e40d621",
+      "bytes": 2798081
+    },
+    {
+      "path": "originals/drive/dungeon-art/zalikum-04.png",
+      "sha256": "846da0f359ee55fa7acaaaa98c187de5dd9c5d78e2e770146635d6b0df43e552",
+      "bytes": 2754128
+    },
+    {
+      "path": "originals/drive/dungeon-art/zalikum-03.png",
+      "sha256": "8b17826378e3f21b1083852a1dd41dd9b33fa3883f496e16f67457b20725a020",
+      "bytes": 2866306
+    },
+    {
+      "path": "originals/drive/dungeon-art/zalikum-01.png",
+      "sha256": "116e532d531da736cbc38a6a9876189eefbc9b636de0ebfe1d00ed498892cbf7",
+      "bytes": 3078001
+    },
+    {
+      "path": "originals/drive/dungeon-art/zalikum-02.png",
+      "sha256": "58c1613bcfdedd3f375e73b55bbdef0b93a2eb9568fb1f08e00e0b47ce171278",
+      "bytes": 3107436
+    },
+    {
+      "path": "originals/drive/dungeon-art/yumerai-03.png",
+      "sha256": "40b98beaa7ef27fa424f2d90f2afde153ccb49e613744d2d57641a05ed3a5832",
+      "bytes": 2518690
+    }
+  ]
+}
