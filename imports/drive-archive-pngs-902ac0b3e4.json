@@ -1,0 +1,124 @@
+{
+  "images": [
+    {
+      "path": "archive-art/drive/bc44597f8442/publication/creatures/originals/salamander/01.png",
+      "sha256": "1e21160d7718b997b466db30571b12ab49fa16f5f156b240bf519228689f0e2b",
+      "bytes": 2798462
+    },
+    {
+      "path": "archive-art/drive/c5895d4cfa0f/publication/creatures/originals/purple-worm/02.png",
+      "sha256": "722a9ad95e721ae1c0caa34e5639792f86437eedc163b633fec7c9420a2ebf44",
+      "bytes": 2797702
+    },
+    {
+      "path": "archive-art/drive/bb1ba110ed74/publication/creatures/originals/ochre-jelly/01.png",
+      "sha256": "690952b283865c1b5c8fa6c6ef5e65aeb0d17394cc5bc0722629c8fa9ef854de",
+      "bytes": 2798835
+    },
+    {
+      "path": "archive-art/drive/c72cd9a4e648/originals/03.png",
+      "sha256": "b1bc3fa56dcd2d475809bd195c1b5bbbc95faab061963c58904d797dc797591b",
+      "bytes": 2797881
+    },
+    {
+      "path": "archive-art/drive/20d9d5a82c2e/publication/creatures/originals/riding-horse/01.png",
+      "sha256": "63042bbf702b671a6044808cd19f354bbef1856754f96bee2008e25dc7be1b84",
+      "bytes": 2804878
+    },
+    {
+      "path": "archive-art/drive/f39440d56bf0/publication/creatures/originals/salamander/03.png",
+      "sha256": "eae1b59ded4c748ee65a00d57a8862c9dd18b809e1209295ce2d404fe33b6350",
+      "bytes": 2804920
+    },
+    {
+      "path": "archive-art/drive/160ddacfcb5c/publication/creatures/originals/rust-monster/03.png",
+      "sha256": "45e809e754c683fe6946b66d5febe43ad99eb91b18b072debd74146e0a967d97",
+      "bytes": 2800429
+    },
+    {
+      "path": "archive-art/drive/a0546c7eaf32/publication/creatures/originals/shrieker/03.png",
+      "sha256": "4115ec4124157fbf3b0d51a20de851e816728b749b8455d88e137b872b3475ab",
+      "bytes": 2804218
+    },
+    {
+      "path": "archive-art/drive/0f4e8d3b601f/publication/creatures/originals/quipper/03.png",
+      "sha256": "acaf436e3ffe39bcadc85f1f92ec7e070cccd5d0936fe22bf4d8eaba98329233",
+      "bytes": 2807640
+    },
+    {
+      "path": "archive-art/drive/16852d042727/originals/03.png",
+      "sha256": "0fc0bad9ca330edb4f96c71662fdb2252361533dd8ec27c7622a4b61114fb721",
+      "bytes": 2818137
+    },
+    {
+      "path": "archive-art/drive/061603f4b69d/publication/creatures/originals/steam-mephit/02.png",
+      "sha256": "2841b59f93932e0113aff465b1f78b2a75f28f3a5fee7f6e4c9aa9e318dd2265",
+      "bytes": 2809115
+    },
+    {
+      "path": "archive-art/drive/be400a9d6263/publication/creatures/originals/ice-mephit/02.png",
+      "sha256": "6c7468ff34f00ec4ad21cad3cf412953052adc89112b2c327aaa419fd794ad71",
+      "bytes": 2812461
+    },
+    {
+      "path": "archive-art/drive/75fffd83e663/publication/creatures/originals/panther/01.png",
+      "sha256": "2e514531760dda1e908c2c5fdcdcc9c67a711a48ddedba53babb7f1e220dd41a",
+      "bytes": 2822875
+    },
+    {
+      "path": "archive-art/drive/b0f77a007852/publication/creatures/corrections/scorpion/03/03-original-rejected.png",
+      "sha256": "9e180f361706156ab2f730de9cbde6902e53ef5c3d45a769e84c23c3d8b04397",
+      "bytes": 2820602
+    },
+    {
+      "path": "archive-art/drive/e667d3ace7e7/publication/creatures/originals/ice-mephit/01.png",
+      "sha256": "23795db722decc02f4edc473695391a651dd0d1cfeadb9f974eb57f004fd01b0",
+      "bytes": 2823940
+    },
+    {
+      "path": "archive-art/drive/2c29bb39022c/publication/creatures/originals/reef-shark/01.png",
+      "sha256": "0d61b924841c4117e1988ffb368287e00a57c120af5d0693668389aaf99aa020",
+      "bytes": 2827307
+    },
+    {
+      "path": "archive-art/drive/47bea48bc9d5/originals/blacksmith/normal-01.png",
+      "sha256": "8613434a7cf35b6061067a267f37f86df1f3639581cf566d05c383f8c998d6a6",
+      "bytes": 2831740
+    },
+    {
+      "path": "archive-art/drive/3f2a6dde6bfc/originals/cottage-interior/normal-01.png",
+      "sha256": "a0d3d7e8d15cb584b4311e8468395e21012f909d5efca8aa771134969ec103c3",
+      "bytes": 2831225
+    },
+    {
+      "path": "archive-art/drive/d4e1dce8d93f/publication/creatures/originals/pony/04.png",
+      "sha256": "4b6ea4b3f971a3dfd59ce2c0112c88337797c4bac304849f242fd87187df73b0",
+      "bytes": 2830886
+    },
+    {
+      "path": "archive-art/drive/b85e30d1fa3a/publication/creatures/originals/wyvern/04.png",
+      "sha256": "6f14fdd2a6769088119da21d958987ca7de535733d515d5c94724617944dd0a6",
+      "bytes": 2835212
+    },
+    {
+      "path": "archive-art/drive/957601670784/originals/army-camp/normal-01.png",
+      "sha256": "8f9afce494dbff75b960f948145079d5b39009603c17c7619773ba8e47222bec",
+      "bytes": 2841246
+    },
+    {
+      "path": "archive-art/drive/59b109775c61/originals/03.png",
+      "sha256": "41b9351a6f713e6e52ba4e0721470a5de70d5d47acdeb8f4f4e4cf0950fa8c3a",
+      "bytes": 2843948
+    },
+    {
+      "path": "archive-art/drive/fe2572a00808/originals/02.png",
+      "sha256": "37782d7a3e8d547a229f689ab3c5f1c917d890875d218f50f551f7a820b134f8",
+      "bytes": 2842134
+    },
+    {
+      "path": "archive-art/drive/7af2a2fdea2a/originals/04.png",
+      "sha256": "344ee5b01a456a915efb914479f461c7e5596aeb2c93a1fa138c15776c4c49e9",
+      "bytes": 2845374
+    }
+  ]
+}
