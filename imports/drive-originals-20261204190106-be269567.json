@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/forest-path--normal-07.png",
+      "sha256": "73590867a41412d090c2ce009709a7c925a9ef12d77049c675d6826be22f90f2",
+      "bytes": 3671872
+    },
+    {
+      "path": "originals/drive/dungeon-art/forest-path--normal-03.png",
+      "sha256": "487d28d583bda4cc19f18193e2fb54170a572e30db9e66662d84957532cd1999",
+      "bytes": 3481719
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-corridor--normal-09.png",
+      "sha256": "096b0f284feb583c0ab94d98a00bdb9036edc393c69ba59353e1778b634430a9",
+      "bytes": 2728279
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-corridor--normal-10.png",
+      "sha256": "351d79e45d1a137434141fbe4b9ea2e427f86dfdd7bab6ea9e74392c976f3747",
+      "bytes": 2672828
+    },
+    {
+      "path": "originals/drive/dungeon-art/forest-path--normal-05.png",
+      "sha256": "b47859926ec177695077aab7e46995acddf23c2072282844fb710a2011e48021",
+      "bytes": 3624079
+    },
+    {
+      "path": "originals/drive/dungeon-art/forest-path--normal-04.png",
+      "sha256": "112e442b4095d1c9cb3cf73af07f92a067efc2ce122e0d2ff34b06200d35d705",
+      "bytes": 3733846
+    },
+    {
+      "path": "originals/drive/dungeon-art/forest-path--normal-02.png",
+      "sha256": "8ab86896505cd635f45f92dbff36568904e529ff5a7762c93a63d500609ff2b4",
+      "bytes": 3648647
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-corridor--normal-08.png",
+      "sha256": "0ad16b219765612bfb7a7bda1bde8c2b450ed12904cc1eae9841d6192d778586",
+      "bytes": 2410378
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-corridor--normal-06.png",
+      "sha256": "05cc5f68aac0b1951c0d53d7625abfab642d76e825389d87ed27ccb75f5f90e0",
+      "bytes": 2805079
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-corridor--normal-07.png",
+      "sha256": "472aa7358fe64c152675b413c24961aef06c622058168b02be59ec09f98eccb6",
+      "bytes": 2909679
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-corridor--normal-05.png",
+      "sha256": "3d68b90cf7bada477a4d09008f42924c0a8fd84e9dc61fcf891a7588d654c7e6",
+      "bytes": 2604728
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-corridor--normal-04.png",
+      "sha256": "1708caffffd6826c35c0680f88a6ed5a57b8ae35e741b540a7994f2ca5671f0b",
+      "bytes": 2581760
+    }
+  ]
+}
