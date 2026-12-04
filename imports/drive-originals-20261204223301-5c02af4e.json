@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/tzepharion-04.png",
+      "sha256": "2e415f96c3011259a6190bae8ced0b729925d9fdd5e8fa503d6dc62acb4fd519",
+      "bytes": 2469366
+    },
+    {
+      "path": "originals/drive/dungeon-art/tzepharion-02.png",
+      "sha256": "c4924c8dd7215ec19fe5cbfe3cc7e3a17947bf6357c0340f674c9438408c8140",
+      "bytes": 2683920
+    },
+    {
+      "path": "originals/drive/dungeon-art/tzepharion-01.png",
+      "sha256": "1f3a5cabb045c5ef3062f54fcf4c8fed38f418a5640036f306558b81aca288dc",
+      "bytes": 2580932
+    },
+    {
+      "path": "originals/drive/dungeon-art/tricenatorus-03.png",
+      "sha256": "012372214dcf2242060e4f1e639ff4ddeee209cd92848599b1e8e8b985b69bab",
+      "bytes": 2802186
+    },
+    {
+      "path": "originals/drive/dungeon-art/tricenatorus-04.png",
+      "sha256": "ff7ec56b2726b026cfcb438e384ac195c724f2455ad59430e9c9e0427e8aeb67",
+      "bytes": 2939169
+    },
+    {
+      "path": "originals/drive/dungeon-art/tricenatorus-02.png",
+      "sha256": "57ae8d6ff863861e2c46b9eea350bd1802e27f93a326c735425a533c15ab4e4a",
+      "bytes": 3128839
+    },
+    {
+      "path": "originals/drive/dungeon-art/tricenatorus-01.png",
+      "sha256": "eeaee502a3fb96fa3eb3e1af8565182072ff1a2358967593cd443efd143d3727",
+      "bytes": 2979007
+    },
+    {
+      "path": "originals/drive/dungeon-art/spawn-of-rhopalocerex-04.png",
+      "sha256": "2f7f232e6b0c81a049035ed480ff4f0b4c3c9c37d737094e3770702a8f01a203",
+      "bytes": 2634057
+    },
+    {
+      "path": "originals/drive/dungeon-art/spawn-of-rhopalocerex-03.png",
+      "sha256": "530d9cf6cb7e409bddf008c636b4e9eba993fb436fb8d8f703b9a87c9dcb5b00",
+      "bytes": 2292258
+    },
+    {
+      "path": "originals/drive/dungeon-art/spawn-of-rhopalocerex-01.png",
+      "sha256": "83bed84200f4c2c2fbec1bf414473edda745142bc20fdf782478f272388f8912",
+      "bytes": 2611738
+    },
+    {
+      "path": "originals/drive/dungeon-art/spawn-of-rhopalocerex-02.png",
+      "sha256": "75f2de3b78800edadf68c36b63d829daffc513dde71adad15efb51495c2bd590",
+      "bytes": 2458959
+    },
+    {
+      "path": "originals/drive/dungeon-art/primal-oozer-03.png",
+      "sha256": "30955a729f1d2dd81feb88a6f221a7957670d89b2e3f315a3d5da857908d483b",
+      "bytes": 2453981
+    }
+  ]
+}
