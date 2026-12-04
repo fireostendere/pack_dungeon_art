@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/border-fort--normal-03.png",
+      "sha256": "e2c860fd3d292b811b88c463530576675d5e8710d08662458994edfe19f02b7c",
+      "bytes": 3227580
+    },
+    {
+      "path": "originals/drive/dungeon-art/border-fort--normal-02.png",
+      "sha256": "20aae78ceb3bc48bc59fab1f3c51cd5751941a04e394540d69980ec18ed16e45",
+      "bytes": 3287523
+    },
+    {
+      "path": "originals/drive/dungeon-art/border-fort--normal-04.png",
+      "sha256": "52509a403b2ee269d9a3ca7395373c11d06ec795cd7eca0ec197f70dbce88a7b",
+      "bytes": 3179785
+    },
+    {
+      "path": "originals/drive/dungeon-art/beached-shipwreck--normal-02.png",
+      "sha256": "13ccedf28445b722432a806dfabd98c76fe3c2189e84cebe5a564266ad9853d7",
+      "bytes": 3043694
+    },
+    {
+      "path": "originals/drive/dungeon-art/beach--normal-04.png",
+      "sha256": "1236365d8e45bb9688f5fb43816ee4c879c237bbd8ec4799489e0a15a2401743",
+      "bytes": 2862971
+    },
+    {
+      "path": "originals/drive/dungeon-art/battlefield--normal-03.png",
+      "sha256": "47c96d9333cf0efb8ea7b8852cc03c32686bc56c4c034833ef445a986c772e97",
+      "bytes": 3190776
+    },
+    {
+      "path": "originals/drive/dungeon-art/beach--normal-03.png",
+      "sha256": "f773124737c7e40afb8e07d45b075704d9570df793f5f52de2d5083aa360cf62",
+      "bytes": 3039476
+    },
+    {
+      "path": "originals/drive/dungeon-art/battlefield--normal-04.png",
+      "sha256": "a97b2be7c69d5d8514e5aa233b43afd5b0d846ec1436c3b211f0af84b653494b",
+      "bytes": 3001867
+    },
+    {
+      "path": "originals/drive/dungeon-art/beach--normal-02.png",
+      "sha256": "5b782025ab37296ac6dc73192108c307957f7acbb0448a02cffab654cd1170f2",
+      "bytes": 2948017
+    },
+    {
+      "path": "originals/drive/dungeon-art/barracks--normal-04.png",
+      "sha256": "901409e8ec0df315543807df64366f22ea610ae269495139134f90f84b1db0a9",
+      "bytes": 2588580
+    },
+    {
+      "path": "originals/drive/dungeon-art/battlefield--normal-02.png",
+      "sha256": "2d310b9a0a9af54b9b3e7dc0e1223ec9de80cdeabab5ed33da7ebcd19446b803",
+      "bytes": 3038823
+    },
+    {
+      "path": "originals/drive/dungeon-art/barn--normal-03.png",
+      "sha256": "a625af246a7c7bf2049d3bb13263a1567342a01065e7f31737178cad47657a1c",
+      "bytes": 3015661
+    }
+  ]
+}
