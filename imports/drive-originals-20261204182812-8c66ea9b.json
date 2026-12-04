@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/stone-bridge--normal-03.png",
+      "sha256": "042fff3505761ada635fcf0201fc8b029bda27372405cf91b9e20bc9b39eb0df",
+      "bytes": 3377324
+    },
+    {
+      "path": "originals/drive/dungeon-art/sewer-tunnels--normal-04.png",
+      "sha256": "27bc260fc508fb9a0c17106e27987341f53bed119d06148b3f1324d96d0e0e9c",
+      "bytes": 2706154
+    },
+    {
+      "path": "originals/drive/dungeon-art/sewer-tunnels--normal-03.png",
+      "sha256": "78316dde59b16ccc163db01096c689d49ee7bee373a955e766486387962e1638",
+      "bytes": 2802475
+    },
+    {
+      "path": "originals/drive/dungeon-art/sewer-tunnels--normal-05.png",
+      "sha256": "d24225390038f9bbd6813cce6adfa2fcdde065b64eb24e8f20226c675d95ecb7",
+      "bytes": 2527091
+    },
+    {
+      "path": "originals/drive/dungeon-art/sewer-tunnels--normal-02.png",
+      "sha256": "8cbe1b45894b0aa95d06cb33b17643772f3bf5aba12f4ea74d5a78d2d011a6d4",
+      "bytes": 2746957
+    },
+    {
+      "path": "originals/drive/dungeon-art/riverbank--normal-05.png",
+      "sha256": "0c36a62c3feb217f95293a89cc038823c2cb9520b63d1a7b3ca7157e1dc3dda9",
+      "bytes": 3501181
+    },
+    {
+      "path": "originals/drive/dungeon-art/riverbank--normal-06.png",
+      "sha256": "073c79391c1c9e8cada2645aeb8b7b1069d7deb047252cb1addbc7c190411940",
+      "bytes": 3602658
+    },
+    {
+      "path": "originals/drive/dungeon-art/riverbank--normal-04.png",
+      "sha256": "a0c9a37100ca783d4529330928853fc7b67f79a1f2818bbde044bfe96bbe5dcc",
+      "bytes": 3482475
+    },
+    {
+      "path": "originals/drive/dungeon-art/riverbank--normal-03.png",
+      "sha256": "e6b1a3d0070043352a1f43954f89b2aea16d1fa888f814fafcc98268ba3db865",
+      "bytes": 3557346
+    },
+    {
+      "path": "originals/drive/dungeon-art/natural-cavern--normal-06.png",
+      "sha256": "69e020f86c80ceb861eeaad86b9bd4a11e7f3d2e3b619e48c1e5bcababc76c0f",
+      "bytes": 2932190
+    },
+    {
+      "path": "originals/drive/dungeon-art/natural-cavern--normal-05.png",
+      "sha256": "af719f43f61590a35e33cfcca8216183c48f242aeb5b67cd821c968b603abdc9",
+      "bytes": 2764653
+    },
+    {
+      "path": "originals/drive/dungeon-art/riverbank--normal-02.png",
+      "sha256": "534d10bab22176d285c98016fca364716caa197f9132a30fd6a5a7aa6cc93206",
+      "bytes": 3656283
+    }
+  ]
+}
