@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/blacksmith--yolo-02.png",
+      "sha256": "4853aebb694ad597ac7bfbd1371549c6ed0d14efafee0dd10bca457c0bef2175",
+      "bytes": 2663354
+    },
+    {
+      "path": "originals/drive/dungeon-art/back-alley--yolo-01.png",
+      "sha256": "c01810c4031ba835faea9efdfdc498b9385bb772e9f5f3df1ede3ebf3e519e0a",
+      "bytes": 2578497
+    },
+    {
+      "path": "originals/drive/dungeon-art/abandoned-mine--yolo-02.png",
+      "sha256": "68bb45e2d0e4143615445b56546866e742ab44edc1dfecc5a9a5b52e6c89e0bf",
+      "bytes": 2728890
+    },
+    {
+      "path": "originals/drive/dungeon-art/back-alley--yolo-02.png",
+      "sha256": "8165857001d71ea67f8f764ab651bc37f29e266d8229448138551cb6ce9b33a6",
+      "bytes": 2686791
+    },
+    {
+      "path": "originals/drive/dungeon-art/town-street--yolo-03.png",
+      "sha256": "4f4f8e355b5412af99bd3cd53babe8e27abb28f0689fc977d18ff96d84bd1178",
+      "bytes": 2998250
+    },
+    {
+      "path": "originals/drive/dungeon-art/town-street--yolo-04.png",
+      "sha256": "b95e64a9b2ff15c09441e67775a54a81d9ae4964bab4addbfed8df2785db824d",
+      "bytes": 2841216
+    },
+    {
+      "path": "originals/drive/dungeon-art/abandoned-mine--yolo-03.png",
+      "sha256": "1064acdbe2292d24d3b4819c2c2a6eb09cda114382516b4bce079ca57555b83e",
+      "bytes": 2740234
+    },
+    {
+      "path": "originals/drive/dungeon-art/town-street--yolo-01.png",
+      "sha256": "d92fd52b0d60d066c6f364f99293c4fc05ad5ef1831cb97f6191a308b7e4bbd7",
+      "bytes": 2874631
+    },
+    {
+      "path": "originals/drive/dungeon-art/tavern--yolo-04.png",
+      "sha256": "448d3d61c9567a61b49d4608a0d5bc0affa44102da58d26b29b798471dbcaf2d",
+      "bytes": 2520418
+    },
+    {
+      "path": "originals/drive/dungeon-art/forest-path--yolo-04.png",
+      "sha256": "c9c8178c9a440bf510ae6d1d397db8cd0ec21c751ce708d69cefa94693821988",
+      "bytes": 3251096
+    },
+    {
+      "path": "originals/drive/dungeon-art/town-street--yolo-02.png",
+      "sha256": "7838238dce0a4d556889b234b168011dbb17729735280cc85acc4436ed8a4a45",
+      "bytes": 3107946
+    },
+    {
+      "path": "originals/drive/dungeon-art/forest-path--yolo-03.png",
+      "sha256": "cb1d623de4da4fb277ff3cef16789f6c1d530f8d54b0bcda12a16e15b5d3328d",
+      "bytes": 3458324
+    }
+  ]
+}
