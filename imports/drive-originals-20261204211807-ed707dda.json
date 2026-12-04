@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/ogre-alleybasher-03.png",
+      "sha256": "922da941c6edb65359c88ab6ba1f6d6fb2ed93ee81010f857ae3cef509b94071",
+      "bytes": 2795817
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-alleybasher-02.png",
+      "sha256": "6cc7251c3ceaaa95f92bab82c9230cc76be0cc19448324a0b89c6edcd068dec0",
+      "bytes": 2668659
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-zombie-04.png",
+      "sha256": "09d1e937cb9469932ac9a55256aff6a13aad51a8ddccf30b1a1ff2b529700c5f",
+      "bytes": 2562038
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-alleybasher-01.png",
+      "sha256": "5f264bb25c7c8da3308cab98770a82add3e25530dbc021b254dcc66180baed38",
+      "bytes": 2911607
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-zombie-03.png",
+      "sha256": "1b41582896584b826f8e452a9a3d3b1701221702170d5f1146d5d4060718b120",
+      "bytes": 2691863
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-zombie-02.png",
+      "sha256": "4d7e4f2ea9da2226bc7ba62cc92efecc6e8759940adedb93c809c27afd0e1f18",
+      "bytes": 2868952
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-zombie-01.png",
+      "sha256": "e0124a3fe611dbf9ddd835a3728068f976c80c4abf744bc03f5f8c9c4a35aa7a",
+      "bytes": 2688376
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-mage-a5e-04.png",
+      "sha256": "6863751e717e205f95258452c48f875dfcc8c0d6854b55f7d6ffbc8bd071e5f9",
+      "bytes": 2550063
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-mage-a5e-03.png",
+      "sha256": "897b9d1ecb0ad765500f98b2315cbd703bcf3e5c3e6995a9d57ff9924a288e93",
+      "bytes": 2578088
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-mage-a5e-02.png",
+      "sha256": "c84250a23bcd3a8cf73fa581c1dcc8b5150c0af12389b99565dc6c98bbd8b981",
+      "bytes": 2747580
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-mage-a5e-01.png",
+      "sha256": "6163b89e5075a711fd97fa72b16c4e6ece1cd7f5af75ac638ddd20c61b8f4bc7",
+      "bytes": 2798362
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogre-flesh-heap-a5e-04.png",
+      "sha256": "090eb424f4f975dce2383363f1e50ac2bb886657a77ae662cb04e8617f5f021f",
+      "bytes": 2519231
+    }
+  ]
+}
