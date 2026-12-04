@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-spider-drake-02-34dc124fdc05.png",
+      "sha256": "34dc124fdc05bbfbc7909f23bdd8017e9091d23ccecc57376af47a0e8220f5b2",
+      "bytes": 2252798
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-succubusincubus-02-ef71709fb2d6.png",
+      "sha256": "ef71709fb2d6c87d0ec270de0310efde68b09059d6348ca33b88d0913f492720",
+      "bytes": 2464281
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-sentry-of-winter-03.png",
+      "sha256": "9c8dc82c6d135c816ab189529dbffbea660ccb0cc7dc3ad7aecd3d3c5ebf68ff",
+      "bytes": 3326550
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-sentry-of-winter-01.png",
+      "sha256": "844d1ba1f99c5333f983041e72326dbdc14cf143117373dd4a79485147942770",
+      "bytes": 3196971
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-sentry-of-winter-02.png",
+      "sha256": "9ca569ebe17d0b934f5c01dce8fbf6df971a99aa0874cc4dda417c1c1c71afa4",
+      "bytes": 3259516
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vine-lords-tendril-puppet-02-b055bf6427a9.png",
+      "sha256": "b055bf6427a9b3e860d571ed3be229cdcd875a481a3cb72a3c34963c0dedc377",
+      "bytes": 2391928
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-succubusincubus-03-7902bc907ccb.png",
+      "sha256": "7902bc907ccb3d33c82e206da7f58a78a2d0c4c041a52b3f23f1749344ad9004",
+      "bytes": 2859378
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-kell-guild-scoundrels-04.png",
+      "sha256": "0a9e7b1e6a583dfe903e18ae633e1271920c532d0b758b8565dedae8c32f76ed",
+      "bytes": 2924728
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-kell-guild-scoundrels-03.png",
+      "sha256": "0203e9dc35287bd2729463a9fdde88b6c04902eb94083dda9b160b270cb1a9aa",
+      "bytes": 2176067
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-kell-guild-scoundrels-02.png",
+      "sha256": "8276be49152c3c0e4fce729d872eb6e5fb76ae6434c38909ad61dfd9676b32e1",
+      "bytes": 1996822
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-succubus_bf-04-17830f1e1406.png",
+      "sha256": "17830f1e14065d1148fb164177a262ad9fb7fecb9c65949ce610b95d847b0307",
+      "bytes": 3078453
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-succubus_bf-03-614d0e1086ef.png",
+      "sha256": "614d0e1086ef16a5c2c73ce29ca0c735f1ac5b608f8599c4a951a49279762e42",
+      "bytes": 2636858
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-succubus_bf-02-d015ce6336b5.png",
+      "sha256": "d015ce6336b5fa51304f9781372c9b377ffe41f7481abafe4a833ab2ec0c8f66",
+      "bytes": 2521106
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-kell-guild-scoundrels-01.png",
+      "sha256": "bd06530196c023ac84514679605a2b0395030e42b94a3926132dda2801f13ef3",
+      "bytes": 2492207
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vine-lords-tendril-puppet-04-62312ef353cb.png",
+      "sha256": "62312ef353cbcf88305b56ea71ef2e29528042148af2fbd3e25aec96797afe90",
+      "bytes": 2551583
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-norm-obscurati-liaison-04.png",
+      "sha256": "e1d92815f0e5763e7785b2e4dda97569dbd06120e3ffc4614f01745ae550d541",
+      "bytes": 2619070
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-succubus_bf-01-e3aaa0d6e6fe.png",
+      "sha256": "e3aaa0d6e6feec1a01c41cf64872a3f1503e136f17c6bc7bf2b9ad03ca76fe57",
+      "bytes": 2750726
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-norm-obscurati-liaison-03.png",
+      "sha256": "09feff6620ef2b14f071b4595188e4303a6f4c10089de5090073a4745e93591b",
+      "bytes": 2460842
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vine-lords-tendril-puppet-01-d82d3b51b7d3.png",
+      "sha256": "d82d3b51b7d37c9edb74c4a30b0a9325d8d2c5d173103da33490dc6040b5a42d",
+      "bytes": 2538207
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-norm-obscurati-liaison-02.png",
+      "sha256": "a44de9f3c31f2bdb09cce48ba31ca0768f24e413c667255280ff0b98f979dbd9",
+      "bytes": 2533757
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vine-lords-tendril-puppet-03-49cecb1155e0.png",
+      "sha256": "49cecb1155e0654989959d17bd97bab929bf998d57f779de4be334860cc5eb25",
+      "bytes": 2763472
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-star_crow_bf-04-861f3338b3f5.png",
+      "sha256": "861f3338b3f5c258930b33dd3591f906923c349cf4b1d0e65b36cbf8d5e280aa",
+      "bytes": 1933979
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-small-ice-elemental-04.png",
+      "sha256": "2535ab5bf7f7f79c6ff9d0f520eafc6a8456c6f5bf4d41e0f8460ab0a3cbd843",
+      "bytes": 2566084
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-norm-obscurati-liaison-01.png",
+      "sha256": "1516fb232125926609a38cd1d6dc54ca56dcccaf1279d89d975dabd5c7e43ea5",
+      "bytes": 2194523
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-star_crow_bf-03-a665b25aad18.png",
+      "sha256": "a665b25aad187f78105e8ace59f7ca664a321f029f2d429476b90e496b72d27b",
+      "bytes": 2168381
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-small-ice-elemental-03.png",
+      "sha256": "d4df8b8969b7ffacc0d3ee4dcd48936a33ef73fb0d09ab4801d0751da546f18f",
+      "bytes": 2808870
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tosculi-warrior-02-0d65cc50a820.png",
+      "sha256": "0d65cc50a820aedb111fa6acf164d8c2addcebe39751dab04a6beb746ab00641",
+      "bytes": 2323486
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-small-ice-elemental-02.png",
+      "sha256": "58bfb11cfef3055ae906c31b8a7a5eaf9fc27b80c2c1d3f7ed7e0883c3877e3e",
+      "bytes": 2445037
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-small-ice-elemental-01.png",
+      "sha256": "eb829751e54e2bca5776be43c62cd3b03738058abbd237a365e33e78d1bc1f83",
+      "bytes": 2503159
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tosculi-warrior-03-8f8276384372.png",
+      "sha256": "8f8276384372e837a89772cc6312bf9066cdddddcb28833d5afea5971db504ff",
+      "bytes": 2351955
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-eschatologist-radical-04.png",
+      "sha256": "cd2a241a8115c82b124ec0286a073d3e2de76ee63aa3621ee221fbf2c8fff58a",
+      "bytes": 3611064
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sluagh-swarm-02-758b8b2c537b.png",
+      "sha256": "758b8b2c537bacefb67d1964ef62d4c876fcded2b9af80135b3b84cc560e537d",
+      "bytes": 2491978
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-star_crow_bf-01-ca391b04bca5.png",
+      "sha256": "ca391b04bca5541d68f8b397665ffed7832b65608e381e89dbb0da4910126693",
+      "bytes": 2011027
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-eschatologist-radical-03.png",
+      "sha256": "ae61abefa475696bbff010a4d555be8930197e997b1de9154ee3231cfa5f0041",
+      "bytes": 2946979
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-eschatologist-radical-02.png",
+      "sha256": "d802b4f5f6efb9ad9eca3f95c304f7244a0eb3ee73a8c694a737e00a59f8a7ea",
+      "bytes": 3025770
+    }
+  ]
+}
