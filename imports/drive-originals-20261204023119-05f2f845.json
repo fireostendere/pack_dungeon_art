@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-sooze-04-ebb9bd040f1e.png",
+      "sha256": "ebb9bd040f1e4a885f68d7637931389e00e235c26b6362074d60b70770b20745",
+      "bytes": 1986768
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-vine-lord-01-69a051460fd0.png",
+      "sha256": "69a051460fd051adebd1e318f10993262927f5eb1ccb322563bd296067bc2f17",
+      "bytes": 2714454
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-obscurati-skulk-01.png",
+      "sha256": "4e244770fb9ae67464331e50d70e201a7cc0676f646f0b3cb32813152f537e91",
+      "bytes": 2346199
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tusked-skyfish-01-8247c0f71d40.png",
+      "sha256": "8247c0f71d40df5c948d58a1c88acc9d17b2f09a076aa8ff60b2d8f2fd920fad",
+      "bytes": 2045456
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-nick-reder-04.png",
+      "sha256": "2d4147fd0e6a51a47c5449cc76234026348a25b0a07ed6686be63ff76fdcec5b",
+      "bytes": 2787974
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tusked-skyfish-02-1fbe221e5c52.png",
+      "sha256": "1fbe221e5c526fb60c992adfab4d7eab22881c77c01630b5b7b2314ca8baf697",
+      "bytes": 2141412
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-tusked-skyfish-03-defbf1bcaa5b.png",
+      "sha256": "defbf1bcaa5b512259461072801ac38d784314a82eb6d5ce233e6e15c7a78c7f",
+      "bytes": 2255071
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-nick-reder-03.png",
+      "sha256": "938a0800eee2418edc719a95fb1a6a661e9533f0b8631926a6dd7a929961d830",
+      "bytes": 2730763
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-nick-reder-02.png",
+      "sha256": "d6e6babf38a3e65d67237fda2865aa0a9c8187f1b4f07f22ad330e1137813e43",
+      "bytes": 2772676
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sooze-01-81ee8051a1ee.png",
+      "sha256": "81ee8051a1ee47738f30726138b2f2cf8c8a6d5f229015e78affc83cd0ba1ce1",
+      "bytes": 2234745
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-nick-reder-01.png",
+      "sha256": "3e65761c734ff91f02daea5a81b78d31e3399d5483b4e884c2f95934d7e341c0",
+      "bytes": 2554376
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sooze-03-5594e0005bae.png",
+      "sha256": "5594e0005bae2eea6204c02e76d1a4518fc1e6ff23f3168dbb77c6de624c57ac",
+      "bytes": 2200452
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-void-knight-04-5fac95f1e369.png",
+      "sha256": "5fac95f1e369cf6aa20e1c9ea54adcb98f401c1595a40ac46c0fd269df95b18b",
+      "bytes": 2314333
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-kate-glenn-04.png",
+      "sha256": "98f8e41fd70a80acf0b3e40635d7412c605ef2d21b5b1247ecc3eeaa39bae496",
+      "bytes": 3026989
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-kate-glenn-03.png",
+      "sha256": "0a25d5fac39e645a6c5af7aa1f8ad27a4081d78055d0da750db8197d1f1c0b54",
+      "bytes": 2448855
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sooze-02-31c2c02f8cfa.png",
+      "sha256": "31c2c02f8cfa88d657b1ecf4853fe2b90125b6e66be58451229644a6f5eaab48",
+      "bytes": 1956395
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-kate-glenn-02.png",
+      "sha256": "abf8c99291699f475b92ce08deea40ff40ee029bb4be6ef0e7847e18d71d0552",
+      "bytes": 2592741
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-kate-glenn-01.png",
+      "sha256": "6232001ad6c818bcca5182b05848fbbe8a58347deafc4f1f5efda3974915539e",
+      "bytes": 2642988
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-warostrich-tob1-2023-04-9c6ac8389ea6.png",
+      "sha256": "9c6ac8389ea68662fc0dd66ef0a3a91211c002675d8ad4db624d724cd5f32a28",
+      "bytes": 2769854
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-void-knight-03-d5a04d88bc0b.png",
+      "sha256": "d5a04d88bc0b539c0c0ee2898a62fbb51a60f59d290ed02d632489dded3df2da",
+      "bytes": 2451917
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-witchoil-monstrosity-03.png",
+      "sha256": "e6f0e2219d4ccfd57a6c8694960c6640302afdc43448b8a66ef8f490909f631c",
+      "bytes": 2781942
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-stargazer-02-8a5996b4bc99.png",
+      "sha256": "8a5996b4bc9956dce2943235d1e6b839c6c1da0a56441e87bc041d3874b6beed",
+      "bytes": 3025309
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-witchoil-monstrosity-04.png",
+      "sha256": "8b93cb44533bbe928be159b6f7c534eecc27bd0d890c8746bdffe377313695dd",
+      "bytes": 2779868
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-witchoil-monstrosity-02.png",
+      "sha256": "f09be98be28b67f6d88b8619ea1a6afe873cc776b08c9e926095066ed7b69570",
+      "bytes": 2564450
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-warostrich-tob1-2023-02-93d999196840.png",
+      "sha256": "93d999196840b8618050d6c26bac031b131983c34e5fdae44b6933112a813d81",
+      "bytes": 2395535
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-warostrich-tob1-2023-01-dbe24e4cff95.png",
+      "sha256": "dbe24e4cff95dfa0a9fe0dcaa1eb3251d42cc2f8e070026325bc98a53a7f5cc1",
+      "bytes": 2761017
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-witchoil-horror-03.png",
+      "sha256": "d5d72067ceaff970b1ee53e3facebdcdf573525e6c050356b4fe289dc21b3cdb",
+      "bytes": 2814363
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-witchoil-horror-04.png",
+      "sha256": "0385d4681ae26cb213c177a04e9271f48953914fe2b4a18dfde47cf55ecb65fc",
+      "bytes": 3089299
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-warostrich-tob1-2023-03-49c878abb14e.png",
+      "sha256": "49c878abb14e15d0505e2c395e784367e7fb84b58be28290a640bab74fa1b2fd",
+      "bytes": 2630717
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-stargazer-04-2045c1750aec.png",
+      "sha256": "2045c1750aeca7f67cbb8b9cdc0096c61a5f582b6940b88711fa113fc5f03d28",
+      "bytes": 3108357
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-witchoil-monstrosity-01.png",
+      "sha256": "be974f526da67d21c5847153e71c8018705112fe47ad754aeaa042a7c1876037",
+      "bytes": 3171958
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sand-spider-01-73830c762a01.png",
+      "sha256": "73830c762a01d8217e883e65d29b3e5b7e03ef0a03eaf65f8b9e5cc3a31c470a",
+      "bytes": 2656190
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-stargazer-01-2cd10cd9cc4c.png",
+      "sha256": "2cd10cd9cc4cb5cba85772969f914851491e5b3885e2424ae990b23d69813de5",
+      "bytes": 3102003
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-witchoil-horror-02.png",
+      "sha256": "7cd95075ab7a317274edfb576adbed10ded007671a3f1d7146ed4b2e17932126",
+      "bytes": 2686626
+    },
+    {
+      "path": "originals/drive/dungeon-art/Zeitgeist/zg-b-e-a-r-04.png",
+      "sha256": "6542331de8fddeaaa62410b2a7e98f246c62f27b60b41906fd90acd3d97ddf85",
+      "bytes": 3084977
+    }
+  ]
+}
