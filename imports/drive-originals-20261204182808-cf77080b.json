@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/underground-bridge--normal-05.png",
+      "sha256": "fa25683577a84352ec20cda0575cc5a9cceba0328d95a8ad8924a267730c70fe",
+      "bytes": 2395924
+    },
+    {
+      "path": "originals/drive/dungeon-art/underground-bridge--normal-02.png",
+      "sha256": "469fe4aa49ba2af23c266dd2e572d8fb584876d89867131877550a70cc3962d5",
+      "bytes": 2434838
+    },
+    {
+      "path": "originals/drive/dungeon-art/temple-sanctum--normal-04.png",
+      "sha256": "8ba8c491704206af7527cde65ca59b5031c0cef8ba1b5f8511770cec721efe3f",
+      "bytes": 2263830
+    },
+    {
+      "path": "originals/drive/dungeon-art/temple-sanctum--normal-05.png",
+      "sha256": "fd22beba7f0ac3848b0686ba1c3d727b40697fa63228b6c9fc70c743aaa45205",
+      "bytes": 2535719
+    },
+    {
+      "path": "originals/drive/dungeon-art/temple-sanctum--normal-02.png",
+      "sha256": "8d2a8928f6e0b9a4f6ec17a23004389a0beba9abbb04706c0f3cddeeb24f38eb",
+      "bytes": 2275119
+    },
+    {
+      "path": "originals/drive/dungeon-art/temple-sanctum--normal-03.png",
+      "sha256": "e2d5ae028f431e3e6eddcd767595a43aa4aea677f273bcdc9bba335e2e661780",
+      "bytes": 2325763
+    },
+    {
+      "path": "originals/drive/dungeon-art/temple-sanctum--normal-06.png",
+      "sha256": "1f4574d794f412dcb7df0d0f76a17c90eafe190e125a38469ddd38590c8a7a00",
+      "bytes": 2462714
+    },
+    {
+      "path": "originals/drive/dungeon-art/stone-bridge--normal-05.png",
+      "sha256": "f904386e24f99deee93b31e7db2cc306dce918bd369c52aea3ed3c744f0fca9d",
+      "bytes": 3241278
+    },
+    {
+      "path": "originals/drive/dungeon-art/stone-bridge--normal-04.png",
+      "sha256": "2b0bc3d8013bfff6f06524a901f8acc8a0035df929f4d891a8092aa2c99d292d",
+      "bytes": 3315188
+    },
+    {
+      "path": "originals/drive/dungeon-art/stone-bridge--normal-06.png",
+      "sha256": "12636ac20a5d26f493aec075badbc73fc40e568867590589e9c71e891ed4f7d5",
+      "bytes": 3307123
+    },
+    {
+      "path": "originals/drive/dungeon-art/stone-bridge--normal-02.png",
+      "sha256": "e2b23ac4cca4bf0b60a758760d9156099f104efe3a8cd0b76f9756143b796704",
+      "bytes": 3372923
+    },
+    {
+      "path": "originals/drive/dungeon-art/sewer-tunnels--normal-06.png",
+      "sha256": "b6827e7b340b933ee0b1173914fa362daabe07bcbccd0ca3a04a38896fba0cd3",
+      "bytes": 2608030
+    }
+  ]
+}
