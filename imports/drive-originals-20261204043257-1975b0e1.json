@@ -1,0 +1,179 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-selang-03.png",
+      "sha256": "37c49d3410c32fd02ae972926ce27bcf485c7be0db181792d4ea68d4fbd3eeed",
+      "bytes": 2501740
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scrag-a5e-02.png",
+      "sha256": "63881598b929c32f917b56c6fbecb1bee505750650d5f66dcdb2d092d3d938dd",
+      "bytes": 2855060
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sathaq-worm-04.png",
+      "sha256": "6cee80c362fd725d2364de320c9857ac9ff6a6325f6957d6238d9550d6bdd54b",
+      "bytes": 3297747
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scarsupial-03.png",
+      "sha256": "8ae467eba9516cf599699e54c2f0c1a5e209702b9cc38653a4f6a8d6f64a8fe7",
+      "bytes": 2531667
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scrag-a5e-01.png",
+      "sha256": "160a031c007d6ffe8aecfe653b809aa245d1047b098ef3d3bdade240264f2fed",
+      "bytes": 2671764
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sathaq-worm-03.png",
+      "sha256": "002dad41641bba8e19807819fdad508fe2ca4e74499744796429c13fa0cd0cc8",
+      "bytes": 3050933
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scorpionfolk-imperator-a5e-02.png",
+      "sha256": "830e4da39d76f584b66ac592af0b2eb868b87a84b191a578eb418fc7909e0178",
+      "bytes": 2590435
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-selang-02.png",
+      "sha256": "b95de9d5d18b605279656f4e47c7e4514d2496452439dd93fbeeacd20b3551c8",
+      "bytes": 2422570
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scarsupial-02.png",
+      "sha256": "14348158d6f644a3fc2a3088eb41e92f5cdc43403e9c68a934f63c33db6b1436",
+      "bytes": 3424000
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sathaq-worm-02.png",
+      "sha256": "decc34229f9b8e3796e0c447f41ce8b4a048b0b060c40b8df1af2f4a35e0f6e4",
+      "bytes": 3059589
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scarsupial-01.png",
+      "sha256": "94dd2f01867d1a8faa6addb2e191a7a0df8dbc58a7c75e5cd4996309242382b9",
+      "bytes": 2847816
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-selang-01.png",
+      "sha256": "bb0de8cd76d654f07047698196124606fe32edc734f9ee83679232066dfdfbfc",
+      "bytes": 2406402
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sathaq-worm-01.png",
+      "sha256": "7769e2175c7408f1a0734760aef2db1fc77c8545a3604d56d73c3496fe7aafdf",
+      "bytes": 3401567
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-seahorse_giant_bf-04.png",
+      "sha256": "b6f8569a41ffcc54ca220d549cb950b2c3007f1e1b016afd189da235383143d1",
+      "bytes": 2553884
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scorpionfolk-imperator-a5e-01-correction.png",
+      "sha256": "961020869071e0cfc8b1a212a8cdf4303db1354f968fe8042a06c009bdc00e05",
+      "bytes": 3316901
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scarecrow-harvester-a5e-04.png",
+      "sha256": "f01a061c5ffaa51a49138ccbd3f279b42b743b498867ad8086820d6636266fe8",
+      "bytes": 2350511
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scorpionfolk-a5e-02.png",
+      "sha256": "a806a05277035cfaa1e041ccf031cb6dd2f028078ddd7aa07598321966593fa3",
+      "bytes": 2466428
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-seahorse_giant_bf-03.png",
+      "sha256": "cb2aba853d88730ea458ddb2c83eff59515f6728098410af0366cf2059d60983",
+      "bytes": 2595284
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sasori-fukurowashi-04.png",
+      "sha256": "12769805acece02cf35e88781b178e5252c1c09dc76955440742e5cfbff9c41a",
+      "bytes": 2881911
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scorpion-cultist-04.png",
+      "sha256": "fc0bb48c4a2dbafbef3d7279cbcc271f4a814a8d8bc150e8c80edbc3d2eff5eb",
+      "bytes": 2212683
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scarecrow-harvester-a5e-03.png",
+      "sha256": "9f57435a890124d3cbabecb98c94e6714d278c3af2661930074202cf3fee91d9",
+      "bytes": 2438607
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-seahorse_giant_bf-02.png",
+      "sha256": "188ce8a5ac3a46e21a7f20247275decea10cb7994ab83a755fa437e604d0e290",
+      "bytes": 2694708
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sasori-fukurowashi-03.png",
+      "sha256": "ab21d84939702a34a1b1ea90c8bbf413b9a9d29ef44b09a93a0a405ed2afed79",
+      "bytes": 2254845
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scarecrow-harvester-a5e-02.png",
+      "sha256": "c58b18cc7ad4f0cf085e2cbd64e9510a0232e8e13b5078fb27d60fc281e2899f",
+      "bytes": 2967451
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-seahorse_giant_bf-01.png",
+      "sha256": "f34d15c96cf3cc34a548c35012d09252939b4ab9e681184d83b64d4d2dbc4a26",
+      "bytes": 2650941
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sasori-fukurowashi-02.png",
+      "sha256": "7cf844856a77c959a420fcf3b9709478dcd60f4894cf0e92a9cc7c5f192025de",
+      "bytes": 2870111
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scorpion-cultist-03.png",
+      "sha256": "9266de9c768c58a6b63c765728025cf3c290bddfd376cb142cc4fb902e22c5b1",
+      "bytes": 2067200
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scarecrow-harvester-a5e-01-correction.png",
+      "sha256": "d846902a679f4eba471a5c96bfb73580af3c2534fa793b8f32bfaf33f3441413",
+      "bytes": 2408916
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-seahorse_bf-04.png",
+      "sha256": "c132da0aebd309cfdd04e633b09df97aff65c00cb706e7c5cb6f37dd16ae51b8",
+      "bytes": 2333451
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scorpion-cultist-02.png",
+      "sha256": "d910bbd0197d14ff8b5babdb7005e1b5ed40023efe74a85089b75df3874a833b",
+      "bytes": 2707096
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scarecrow-a5e-04.png",
+      "sha256": "78c0e3d89a17ad3a51d042e12abaf11a6d9af6f90d4f35eddd6e9967cf96866d",
+      "bytes": 2443365
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scorpion-cultist-01-correction.png",
+      "sha256": "10eb856d95f98f40170dbf2c8d77f957320be8c29abb9df474929224dd614c30",
+      "bytes": 2269408
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-sasori-fukurowashi-01.png",
+      "sha256": "57cef1d4ea082eb2134fc4f0fb882980eb27d897edc78f9b44012d7dafda03c8",
+      "bytes": 2881955
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scorchrunner-jackal-04.png",
+      "sha256": "9c87722dd96e66232d2fd02f8af2a83fca000c824f64b4e2c43d34ad4bfc6b8b",
+      "bytes": 3064868
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-scarecrow-a5e-03.png",
+      "sha256": "1c493c77902c8317d96a95b74e4e54e177c9c29f129420170e9715de672a99f8",
+      "bytes": 2427105
+    }
+  ]
+}
