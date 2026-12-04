@@ -1,0 +1,124 @@
+{
+  "images": [
+    {
+      "path": "archive-art/drive/8ee52c54ffd6/publication/creatures/originals/triceratops/02.png",
+      "sha256": "170f4ba4a5751926418c31b9b7d3cd08ccb8be5ee804ffa19b5dd7ac86479e1e",
+      "bytes": 3187311
+    },
+    {
+      "path": "archive-art/drive/ca54773c4ccb/originals/city-gate/normal-01-attempt-02.png",
+      "sha256": "675e5cc5af64bb9f11425e992bbf7bea110c7948bd4aea392b33055569ddc376",
+      "bytes": 3197852
+    },
+    {
+      "path": "archive-art/drive/dfd250b42758/originals/manor-exterior/normal-01.png",
+      "sha256": "07ec665c55499c537a76ff5861b02e79dde80114b51a49f242d00c583ef0333e",
+      "bytes": 3198998
+    },
+    {
+      "path": "archive-art/drive/1847ff6be26c/originals/dungeon-entrance/normal-01.png",
+      "sha256": "0487709e44d9441d1c53684dedccf7e81b4c0335bdc5f05d2c18d554ecb7284d",
+      "bytes": 3178021
+    },
+    {
+      "path": "archive-art/drive/f5550a4e6131/publication/creatures/originals/satyr/01.png",
+      "sha256": "9e217844462a0db2e4861acc34a74b00b776e1145984465ee739b12f23ee304e",
+      "bytes": 3203417
+    },
+    {
+      "path": "archive-art/drive/7d33fa204233/publication/creatures/corrections/octopus/04/04-original-rejected.png",
+      "sha256": "3311382a242ba918ac25f38a152efd5cb50c0587715ff4e3eed32edda4a7fc44",
+      "bytes": 3221802
+    },
+    {
+      "path": "archive-art/drive/272195bcd413/originals/03.png",
+      "sha256": "eef07f8e10ccc96bda02218faf4893b2fa7f08db40d7c403857b2bc44c2eba33",
+      "bytes": 3210391
+    },
+    {
+      "path": "archive-art/drive/6e57ba69520d/publication/creatures/originals/tiger/03.png",
+      "sha256": "8fa7ae1850e57676b455d51b99d2b7216dff369747af2447143dad377a480d8c",
+      "bytes": 3219633
+    },
+    {
+      "path": "archive-art/drive/9362bed57162/originals/border-fort/normal-01.png",
+      "sha256": "10140b9cbe8e30c9e6e6d52f09fe123080971e36b33ac5f62f156b1c622745cd",
+      "bytes": 3227578
+    },
+    {
+      "path": "archive-art/drive/471fc89542f6/originals/country-road/normal-01.png",
+      "sha256": "07d3b1381610838072a80fe96f185d6ecdf8a7085428b6b60b0be12553079184",
+      "bytes": 3285558
+    },
+    {
+      "path": "archive-art/drive/4731c624efcd/originals/festival-ground/normal-01.png",
+      "sha256": "19b26c9cb8513b09afb5595c1928add8797b95a45d23b645e537d2b7d7d8509c",
+      "bytes": 3277411
+    },
+    {
+      "path": "archive-art/drive/b8be14cd0ddd/publication/creatures/originals/water-elemental/02.png",
+      "sha256": "9e8d7255a433469c277b496d8fa31b4fb48201c49d11125cede66bddf1783fd7",
+      "bytes": 3264371
+    },
+    {
+      "path": "archive-art/drive/dd8812474a1b/originals/formal-garden/normal-01.png",
+      "sha256": "699df8605ff4e816010379602afb0dcee2d1bf4dc8c6030dd514a9c7eb60e16e",
+      "bytes": 3288676
+    },
+    {
+      "path": "archive-art/drive/537bead50f5f/originals/hill-country/normal-01.png",
+      "sha256": "216dd9d2cef76373dd5c984292608c5d6a87e8394402b29390b96be0b3f7df1a",
+      "bytes": 3295660
+    },
+    {
+      "path": "archive-art/drive/e6262d2e93f1/originals/oasis/normal-01.png",
+      "sha256": "6a5eee59209571e6bbff38b1d44e2fc8b527e48fd635e7fb45717ceed1582770",
+      "bytes": 3316089
+    },
+    {
+      "path": "archive-art/drive/c0c9949fc10b/originals/bandit-camp/normal-01.png",
+      "sha256": "0d386c0e0a59862129acb6bbbee89b1dc010ceeb111f812687de6ff1f3fb7617",
+      "bytes": 3298034
+    },
+    {
+      "path": "archive-art/drive/d78d63df7b77/publication/creatures/originals/triceratops/01.png",
+      "sha256": "eb9f8409d0a03e47de336ace1b0aafaaf7f328848ad234f659cf626d71d930c8",
+      "bytes": 3316316
+    },
+    {
+      "path": "archive-art/drive/0b7df9883aea/originals/meadow/normal-01.png",
+      "sha256": "ffc755fac7ecc9a145421fbb74aaec9a706341caef61570af41574721701a814",
+      "bytes": 3319909
+    },
+    {
+      "path": "archive-art/drive/272733bc1c07/publication/creatures/originals/tiger/02.png",
+      "sha256": "f04e14613baaea1ea168d40a32da5cac75b63936880c602a9f66f0e4851a61ea",
+      "bytes": 3324165
+    },
+    {
+      "path": "archive-art/drive/7bd3e83f05cf/originals/cave-entrance/normal-01.png",
+      "sha256": "1ac081513a12a870c96012fd6d97e64054079f53031cd783c05a0e1d6e0a4306",
+      "bytes": 3325199
+    },
+    {
+      "path": "archive-art/drive/575383dbfd1d/publication/creatures/originals/tyrannosaurus-rex/01.png",
+      "sha256": "2359fd5fa3144316fab66e4ece0a10e2a982a35b5f6a20e0a010366f45ddc11b",
+      "bytes": 3326744
+    },
+    {
+      "path": "archive-art/drive/46dcfee5418f/publication/creatures/originals/tiger/04.png",
+      "sha256": "2f9d4537e4d4c2895ba3af79763538af1ace7fa0fa7a0e8bcaae7554376d3151",
+      "bytes": 3332368
+    },
+    {
+      "path": "archive-art/drive/19108611680a/originals/abandoned-campsite/normal-01.png",
+      "sha256": "62363884b3ca9259a8e77e07589cee0174a0763074ac276cf9bafb051681c060",
+      "bytes": 3332415
+    },
+    {
+      "path": "archive-art/drive/3e197a7cbfed/originals/excavated-ruins/normal-01.png",
+      "sha256": "5b1ff8acd699bf0696ea21cf618ff8c6127ef772b94750abf4cfbe4715454d3b",
+      "bytes": 3339884
+    }
+  ]
+}
