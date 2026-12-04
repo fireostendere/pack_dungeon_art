@@ -1,0 +1,79 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/creature-murgrik-02-correction1.png",
+      "sha256": "a0c1ff359113e5f9e770e3270bcac552fc1f873c7b4f532a42b7cd402fd41000",
+      "bytes": 2511167
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-myrmex-01.png",
+      "sha256": "445a89add7815a1c29121a41a2f53db87635f06173bda8398785f6ba836e1482",
+      "bytes": 3114954
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-mordovermis_bf-04.png",
+      "sha256": "f70cc800878438c233c0b802bd72e2435d07678727a268bee7f85d6c5101c46d",
+      "bytes": 2582919
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-mordovermis_bf-03.png",
+      "sha256": "b4d9173264c4b18b608f743bb8d74c3e3c517f9bb7a452dceddf7063c244d34b",
+      "bytes": 2481947
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-mordovermis_bf-02.png",
+      "sha256": "1b21d65a3d4b938e501bf2f4b94b44109f06b7e41e652a8c7cadfc9ed3003a8e",
+      "bytes": 2213008
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-mordovermis_bf-01.png",
+      "sha256": "edf456b6c16fe8d8cd8c9f5bea4d05971038adeb8553aa87c5eb66b7ee99a923",
+      "bytes": 2500335
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-moppet-03.png",
+      "sha256": "5c0e2719b5830fead366d1657e294e045cdd1ac62aee8f472246f4b76fde2e73",
+      "bytes": 2013359
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-moppet-04.png",
+      "sha256": "bdf8650f37f66a4c8e9b89afd466076a27c16c9fea01516f7cf35828f1d73bbe",
+      "bytes": 2047506
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-moppet-02.png",
+      "sha256": "4ec8785cf465e55de00ef1e3c13acb1d31e9c78a786e8ec4381764a20c9da2d9",
+      "bytes": 2486064
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-moppet-01.png",
+      "sha256": "35fbe49cd7af031158cb4ba9172fdd4a5306429a9f20c85ecb3557e8d61154af",
+      "bytes": 2086850
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-mire_fiend_bf-04.png",
+      "sha256": "736e2b83f03950c30d8c4a96542e41c58cafd29da4aafa58672dbafa89660231",
+      "bytes": 2600777
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-mire_fiend_bf-03.png",
+      "sha256": "44e2c0df24403102419690154a7a7568478fed81b95c87d5e50a0bfd34ea5912",
+      "bytes": 2617084
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-mire_fiend_bf-01.png",
+      "sha256": "9a34788d9649cd3fcc381b6d140f7b2e7c214512ec4db27ac10b17972ca8a7cc",
+      "bytes": 2516909
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-marsh-dire-04.png",
+      "sha256": "f8d99bdb72d8a90a91fba958a3d64392eb1327ac0fd8beaad65a72207c536c2d",
+      "bytes": 2657348
+    },
+    {
+      "path": "originals/drive/dungeon-art/creature-mire_fiend_bf-02-correction1.png",
+      "sha256": "f581ef0140a29da4aaa952931f411f0265f23245a525e8de8a4d23fce099edc2",
+      "bytes": 2721764
+    }
+  ]
+}
