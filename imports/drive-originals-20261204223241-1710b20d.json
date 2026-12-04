@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/roster-6e70633a2d6669786572-03.png",
+      "sha256": "69255e29466cc4c19b18b387ca4bdb09ba24c8849ee8bb8e22f8f493e524d1d4",
+      "bytes": 2134805
+    },
+    {
+      "path": "originals/drive/dungeon-art/roster-6e70633a2d6669786572-02.png",
+      "sha256": "22a928a1ced78b67ae27ee0233da8d3dd4acf27dbbc96e03e4cbba68b5f86bfc",
+      "bytes": 2239466
+    },
+    {
+      "path": "originals/drive/dungeon-art/roster-6e70633a2d6669786572-01.png",
+      "sha256": "747f8db9086415ea5515cfb0985770bbc87fead8b59490738705baa16c9ae9a3",
+      "bytes": 2272517
+    },
+    {
+      "path": "originals/drive/dungeon-art/roster-6e70633a2d66697273742d73657276616e74-04.png",
+      "sha256": "546cc6192aebaeb934212f978a5c07d7539c35e9269d21f527c5ff0db873d12f",
+      "bytes": 2829367
+    },
+    {
+      "path": "originals/drive/dungeon-art/roster-6e70633a2d66697273742d73657276616e74-03.png",
+      "sha256": "fb26672f8d98ae0952e1e398b5bb19f358fe8dbe518c433937a1b47014198421",
+      "bytes": 2451100
+    },
+    {
+      "path": "originals/drive/dungeon-art/roster-6e70633a2d66697273742d73657276616e74-02.png",
+      "sha256": "cac8dc9d28afaedac7c447a3b80e9d9015f96c2ab445becf75bfbf08feb057d1",
+      "bytes": 2603988
+    },
+    {
+      "path": "originals/drive/dungeon-art/roster-6e70633a2d66697273742d73657276616e74-01.png",
+      "sha256": "0ecd9614a778d5a67a47ffe44d080d668bf6cdd760c6032338df5a9a28dc51f2",
+      "bytes": 2387139
+    },
+    {
+      "path": "originals/drive/dungeon-art/yavalnoi-04.png",
+      "sha256": "0124862b89805837c6cd14857ad79f9f6caa1b607a9edcb837505e51ca9e809c",
+      "bytes": 3087654
+    },
+    {
+      "path": "originals/drive/dungeon-art/yavalnoi-01.png",
+      "sha256": "9cdc18cdc9ed058cc0e1a28a9c32cc1ed680f94e7906dad33993fcbf5fd67769",
+      "bytes": 2693749
+    },
+    {
+      "path": "originals/drive/dungeon-art/yavalnoi-03.png",
+      "sha256": "57386904b4dc8c9d3e3e5ca28d50541393fdbe275b36761b25f67b3f008c9c9f",
+      "bytes": 2677290
+    },
+    {
+      "path": "originals/drive/dungeon-art/yavalnoi-02.png",
+      "sha256": "8fc4b61d540d5208d5f536f2c96b09645b9b89126933964c559091a6658294e9",
+      "bytes": 2629788
+    },
+    {
+      "path": "originals/drive/dungeon-art/tree-skinner-04.png",
+      "sha256": "1d6de1ef7200d1a057bcf35a8f969396c659973e6fb922ee5e650af8363138de",
+      "bytes": 2428332
+    }
+  ]
+}
