@@ -1,0 +1,124 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/fishing-village--normal-02.png",
+      "sha256": "636cc30c4f37dd096a576181508656ad9ff9d99b72f3e4fd4dede03bdf184e6b",
+      "bytes": 2912049
+    },
+    {
+      "path": "originals/drive/dungeon-art/fey-court--normal-02.png",
+      "sha256": "31d0efa5e4b24f2113d28db730abc58fc960fe2f4e40d5caa06f5175a95b2adf",
+      "bytes": 3149382
+    },
+    {
+      "path": "originals/drive/dungeon-art/fairy-ring--normal-02.png",
+      "sha256": "b54cd34f748d91e2692e02d843a5ab4c4ad0a3219d4f9c3c8be61ce2937ccd00",
+      "bytes": 3012454
+    },
+    {
+      "path": "originals/drive/dungeon-art/ferry-crossing--normal-02.png",
+      "sha256": "eaab9df345bd11499429a083d56bf80fe92ebb31d97d64ec571a4970617d0b07",
+      "bytes": 3106641
+    },
+    {
+      "path": "originals/drive/dungeon-art/elven-city--normal-02.png",
+      "sha256": "de0573405894f1ecbe521563632a58fee0b2a0097f41e4b7789e7ca8b5d66044",
+      "bytes": 3414768
+    },
+    {
+      "path": "originals/drive/dungeon-art/dwarven-city--normal-02.png",
+      "sha256": "20a1aa9a3f6b56cedac4284c9f43f3c8ced1ec482adb7fb9e44c7d054c9c2e17",
+      "bytes": 2833855
+    },
+    {
+      "path": "originals/drive/dungeon-art/dungeon-cell--normal-02.png",
+      "sha256": "3fda2d6076c863ecc0d75b0db004e7e9cbed2174613a83503fe405057ec3151e",
+      "bytes": 2612782
+    },
+    {
+      "path": "originals/drive/dungeon-art/duergar-fortress--normal-02.png",
+      "sha256": "664de3c9ac96f59fe97e109b5eb92f6a3fc7c9322d59595378b22f74198e7e62",
+      "bytes": 2524509
+    },
+    {
+      "path": "originals/drive/dungeon-art/dream-realm--normal-02.png",
+      "sha256": "00f6ef77dc180361a164a837d0c57b863751daf722fa1dd0ab3aa973114a8b9c",
+      "bytes": 3002566
+    },
+    {
+      "path": "originals/drive/dungeon-art/drowned-ruins--normal-02.png",
+      "sha256": "31a231b8adda42c13d035c67c25e50d87e042194cae4bb266877a7b826bf39c9",
+      "bytes": 2976449
+    },
+    {
+      "path": "originals/drive/dungeon-art/desert-city--normal-02.png",
+      "sha256": "def94f9f4df3e3b016e7358ce353a810cfc24799b70e07fdff472ec015f9c69d",
+      "bytes": 2904617
+    },
+    {
+      "path": "originals/drive/dungeon-art/cursed-village--normal-02.png",
+      "sha256": "84e860d91c3b4920397bed0dbf9edebca72bd1a30997090aec735d2390215adf",
+      "bytes": 3072916
+    },
+    {
+      "path": "originals/drive/dungeon-art/desert-badlands--normal-02.png",
+      "sha256": "25483e0e44d8ca80315c3a0d953eeb496a8d93d25e56aeedb6aa7910d8a26621",
+      "bytes": 3528002
+    },
+    {
+      "path": "originals/drive/dungeon-art/deep-gnome-village--normal-02.png",
+      "sha256": "29085d1923d70d7735452a8bac88a13e3d6f88f2fd515c549a53cabfb777dff5",
+      "bytes": 2917698
+    },
+    {
+      "path": "originals/drive/dungeon-art/courthouse--normal-02.png",
+      "sha256": "d183e26c1a6655f69b13cdbd3c10241e3de91d335b78c9d34817b8822a382271",
+      "bytes": 2371639
+    },
+    {
+      "path": "originals/drive/dungeon-art/chasm-lift--normal-02.png",
+      "sha256": "3e94e2a06106ceae289ef662a54191968cf9ef8a1e5a8fb217656053a97cf4b8",
+      "bytes": 2606529
+    },
+    {
+      "path": "originals/drive/dungeon-art/cathedral--normal-02.png",
+      "sha256": "d142037a3ab7da7c8123947e5797353c472ca500313a7f3a35318fec90f296e1",
+      "bytes": 2679883
+    },
+    {
+      "path": "originals/drive/dungeon-art/city-canal--normal-02.png",
+      "sha256": "1d15a15d8005db746f82ea900d496607021d537778b7ba725312d616338b496f",
+      "bytes": 3098299
+    },
+    {
+      "path": "originals/drive/dungeon-art/carpenter--normal-02.png",
+      "sha256": "e1ea926895cde2c5f14b0f257efe903c0e0607dcf2e0aecd2cbc49c10ee32715",
+      "bytes": 2819286
+    },
+    {
+      "path": "originals/drive/dungeon-art/caravanserai--normal-02.png",
+      "sha256": "e041c7dcb885a4aaa4bd22499825ddcb665e86840ed34c5887229e9fc5693285",
+      "bytes": 3203641
+    },
+    {
+      "path": "originals/drive/dungeon-art/burned-forest--normal-02.png",
+      "sha256": "d1f8164ea6b9759509813074acfebfa09a9d8a36728490369b79b6bba0ec7339",
+      "bytes": 3022719
+    },
+    {
+      "path": "originals/drive/dungeon-art/butcher--normal-02.png",
+      "sha256": "e13becef20ab676ba44c27cd9349c783e7280b5c583a6d4674cab7a942ec7422",
+      "bytes": 2828459
+    },
+    {
+      "path": "originals/drive/dungeon-art/brewery--normal-02.png",
+      "sha256": "6f91e4d8690ef411dc509d65ad7900b081f671b0211274573785ef0a0479cfde",
+      "bytes": 2940183
+    },
+    {
+      "path": "originals/drive/dungeon-art/bog--normal-02.png",
+      "sha256": "2db1746a6602f96aeb3bc3570e2b43eb9c365128a1c550d7104cf275ff7da019",
+      "bytes": 2831324
+    }
+  ]
+}
