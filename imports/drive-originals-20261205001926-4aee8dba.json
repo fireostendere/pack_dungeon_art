@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/sasquatch-04.png",
+      "sha256": "b46c237cffc159760cfa8014b536863d4f9fe098005abbebcd5357bc455efd04",
+      "bytes": 3019596
+    },
+    {
+      "path": "originals/drive/dungeon-art/sasquatch-02.png",
+      "sha256": "9a970856ec2f6a1e9d0acf8420b0136be035369bed5f772054c647b56c94e5ec",
+      "bytes": 3233622
+    },
+    {
+      "path": "originals/drive/dungeon-art/sarsaok-04.png",
+      "sha256": "9d9a1c7545ad07f981e891ec38274198374b313bad807667c8a4bd3c51093804",
+      "bytes": 2303515
+    },
+    {
+      "path": "originals/drive/dungeon-art/sasquatch-01.png",
+      "sha256": "c9816fd9f0bc36a0c62832401544447d05a8fe932ace2ada3ec16426d8b4fc75",
+      "bytes": 2690067
+    },
+    {
+      "path": "originals/drive/dungeon-art/sarsaok-01.png",
+      "sha256": "2f790c3d025dfe0c54fab5a637184f25f74f89ee9ae72564caecd7cc1496bf93",
+      "bytes": 2944915
+    },
+    {
+      "path": "originals/drive/dungeon-art/sarsaok-02.png",
+      "sha256": "4d322339ed99150f2e7aeec76032549c5eb23debab2be63dc69bdb1ddc8b7bb2",
+      "bytes": 2904649
+    },
+    {
+      "path": "originals/drive/dungeon-art/sarsaok-03.png",
+      "sha256": "5507eeb83e8f83e6a715648e824f54e958c742fb5db254816b058c2b7c4beaea",
+      "bytes": 2666917
+    },
+    {
+      "path": "originals/drive/dungeon-art/qiqirn-04.png",
+      "sha256": "fc083fb3f9b238fc837090dc2228719da97df069157460dc04d0ffaf4b0497ee",
+      "bytes": 2655776
+    },
+    {
+      "path": "originals/drive/dungeon-art/qiqirn-02.png",
+      "sha256": "0bf0c7d17b0defc4af1d580433e142d92b2b4c4788f4a011ab0b31281f589ec4",
+      "bytes": 2469774
+    },
+    {
+      "path": "originals/drive/dungeon-art/qiqirn-03.png",
+      "sha256": "4bb316ce726859837c9f075351221ce12051b0b33d8a830f7cd1ca6f7231374d",
+      "bytes": 2576749
+    },
+    {
+      "path": "originals/drive/dungeon-art/warhorse-skeleton-03.png",
+      "sha256": "98a16c25e14d78282822d95e947904392ca064ba23fcd78ef27b1c4ed5c3af26",
+      "bytes": 2369991
+    },
+    {
+      "path": "originals/drive/dungeon-art/warhorse-skeleton-04.png",
+      "sha256": "72d0c1d6e9d5ee51c7f0c2317660eb1a287f552171338122d4276d372818fcab",
+      "bytes": 2378669
+    }
+  ]
+}
