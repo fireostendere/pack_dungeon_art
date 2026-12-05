@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/thug-03.png",
+      "sha256": "1d9431c2dc684285a6a5e7fb5cef796433490718a5793f382fcc973beeddb945",
+      "bytes": 2542937
+    },
+    {
+      "path": "originals/drive/dungeon-art/thug-01.png",
+      "sha256": "10afdb2c954a5989aa298e68310abc9054b21f8acc4af31bd9453b365b934683",
+      "bytes": 2663330
+    },
+    {
+      "path": "originals/drive/dungeon-art/spy-02.png",
+      "sha256": "65023274d713e48cc6bc781c2e970f0a9d0349c35b9b94f30dd6ed5ad2ff4a15",
+      "bytes": 2334369
+    },
+    {
+      "path": "originals/drive/dungeon-art/thug-02.png",
+      "sha256": "70eadbf642751080378048e3598335c62b78e231584d33e1cc43fa0a961e038e",
+      "bytes": 2639000
+    },
+    {
+      "path": "originals/drive/dungeon-art/spy-01.png",
+      "sha256": "45389a4015f141a4bbc0ee2cf5ff7c5e38a4e92cefd912556b8102c88cc3f2c2",
+      "bytes": 2284030
+    },
+    {
+      "path": "originals/drive/dungeon-art/spy-03.png",
+      "sha256": "48382f86e210263d7fe2e607cff09f24f08a2be7bd1ca74da4e6fd205d3c598f",
+      "bytes": 2422804
+    },
+    {
+      "path": "originals/drive/dungeon-art/spy-04.png",
+      "sha256": "0d1c7dc6fecb914d2ea4f6dfcbd186f85aaec810dae2d2a82e89e6b3e6c3ff66",
+      "bytes": 2422181
+    },
+    {
+      "path": "originals/drive/dungeon-art/vulture-04.png",
+      "sha256": "1e94f3a5abfe7b2bad86f7d127f1f2c4b58a748273c6a5cdd8cdbd6a37ac42c4",
+      "bytes": 2396891
+    },
+    {
+      "path": "originals/drive/dungeon-art/vulture-03.png",
+      "sha256": "143bbf1f0922a311a35d43ea2e26ae50b9b489a138cd11062d5a49a781815524",
+      "bytes": 2584489
+    },
+    {
+      "path": "originals/drive/dungeon-art/scout-04.png",
+      "sha256": "dfb26abf43a18881efdcfcafdbffe880588fde30b9fb88f06a423307999a09b6",
+      "bytes": 2935995
+    },
+    {
+      "path": "originals/drive/dungeon-art/scout-01.png",
+      "sha256": "a5393d77a5b5a2f9eb8eb1206c4503f796d59bbef1422e6db0677c9a4be2e99b",
+      "bytes": 3007297
+    },
+    {
+      "path": "originals/drive/dungeon-art/scout-02.png",
+      "sha256": "9cb03c0340122055a0b184deaaee1a4a3e8a3b02b8f0a787797c6834992d8be1",
+      "bytes": 2686336
+    }
+  ]
+}
