@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/shurale-01.png",
+      "sha256": "abb8fcf48df2c775d6869f56107063cbfe6942a0b15be90e8c1c51f5f88f6310",
+      "bytes": 2834033
+    },
+    {
+      "path": "originals/drive/dungeon-art/shriekbat-02.png",
+      "sha256": "c6b3c363ff3f07eb3520aecf0204e7bb36ab3190aa9c1b240b2c4149035aa07c",
+      "bytes": 2920435
+    },
+    {
+      "path": "originals/drive/dungeon-art/shimmer-seal-04.png",
+      "sha256": "9194b80a74bfc630a106ca47f95a49ea2ee1fd0b0859066a41837a563cef10fd",
+      "bytes": 2382452
+    },
+    {
+      "path": "originals/drive/dungeon-art/shriekbat-01.png",
+      "sha256": "6f9cb446a2594fe1afd371674e188e7e686dc4e54ab8c8db57e2c23134fd1fc1",
+      "bytes": 2734273
+    },
+    {
+      "path": "originals/drive/dungeon-art/shimmer-seal-03.png",
+      "sha256": "90bcaae8932b75fbfba79dff4f851550e5ae52de6d745b867c3810486b90a636",
+      "bytes": 2342283
+    },
+    {
+      "path": "originals/drive/dungeon-art/shimmer-seal-02.png",
+      "sha256": "895161c406f308c9af281820d7a90cc812d0e84189e77ddd5cec016dd92048ed",
+      "bytes": 2791095
+    },
+    {
+      "path": "originals/drive/dungeon-art/shimmer-seal-01.png",
+      "sha256": "1c37c892563c6bb158fb0080a2f3848a812703abd35330ee29456a9ec5df4846",
+      "bytes": 2555330
+    },
+    {
+      "path": "originals/drive/dungeon-art/shiftshroom-04.png",
+      "sha256": "836bef1d7f84514c8b01c863c60831e247b3ea042d35f487e2f5d2dac9bdc6a7",
+      "bytes": 2494501
+    },
+    {
+      "path": "originals/drive/dungeon-art/shiftshroom-02.png",
+      "sha256": "fa7cbb6f8e556b88b9b74f9169145e655d68e1b03f934cfc89d69342ecd8f12f",
+      "bytes": 2050014
+    },
+    {
+      "path": "originals/drive/dungeon-art/shiftshroom-03.png",
+      "sha256": "beedf052e8c0ab5eb00864e12eb318a48d05a35a67f73107df71791b98404358",
+      "bytes": 2551057
+    },
+    {
+      "path": "originals/drive/dungeon-art/shiftshroom-01.png",
+      "sha256": "10bb5c6c7f100eb1b414b9d9e7faf57cecc055adcaa51f386eaa474f2d09e437",
+      "bytes": 2678849
+    },
+    {
+      "path": "originals/drive/dungeon-art/shadow-giant-03.png",
+      "sha256": "99135d5ec96d322b73ba09cf871155ad5ab40c12ea8770a779a90d9278463bcb",
+      "bytes": 2415414
+    }
+  ]
+}
