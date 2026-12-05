@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/oozasis-03.png",
+      "sha256": "b3b82682af95ea6bea58e903f21c981fa21a81c987a422fb0b1cdd3e881d4d16",
+      "bytes": 3013469
+    },
+    {
+      "path": "originals/drive/dungeon-art/oni-04.png",
+      "sha256": "7429494591ddd2f51b98862b4e98ddd6872524a56c36cafd56fc4778e969e19a",
+      "bytes": 2505237
+    },
+    {
+      "path": "originals/drive/dungeon-art/onyx-magistrate-01.png",
+      "sha256": "cc0d061b3ffa0d130b32bff49b7267d1be95cad31f6dc2a43e33fd6f9f48f482",
+      "bytes": 2654901
+    },
+    {
+      "path": "originals/drive/dungeon-art/oni-03.png",
+      "sha256": "71c0ce789a572a61f7e22ddbd403305960cb22fe0cc0665aa52efcc4ec0a125b",
+      "bytes": 2370302
+    },
+    {
+      "path": "originals/drive/dungeon-art/oni-01.png",
+      "sha256": "d38597da90571b2970ca0f159a30f30f740ae7633e2c7076a27d61475b6f96b9",
+      "bytes": 2475896
+    },
+    {
+      "path": "originals/drive/dungeon-art/oni-02.png",
+      "sha256": "9157cfad03e664980ba0fec7ad55b31fc3f0ea8800d8c0b0b3888d20b1ec432c",
+      "bytes": 2630248
+    },
+    {
+      "path": "originals/drive/dungeon-art/onyx-magistrate-02.png",
+      "sha256": "e37de6738777d45aa2811445975f72c2fb16d21cea040efc77fecc591bcce7a5",
+      "bytes": 2528071
+    },
+    {
+      "path": "originals/drive/dungeon-art/one-headed-clockwork-dragon-03.png",
+      "sha256": "28de5e0b86796eec8a1e055afbdaf639bf35f84ae7c6c91aa81dc46464c5c5a8",
+      "bytes": 2539397
+    },
+    {
+      "path": "originals/drive/dungeon-art/one-horned-ogre-01.png",
+      "sha256": "d5f1ba12b8acce99e323c432f6a6e783a5699d28c4dc7fe3390aefa7bbbfed84",
+      "bytes": 2830492
+    },
+    {
+      "path": "originals/drive/dungeon-art/one-horned-ogre-02.png",
+      "sha256": "575a458c100eca9e08efc4e76067a93959fefcf54aff4ced446e8d0cda209c11",
+      "bytes": 2866259
+    },
+    {
+      "path": "originals/drive/dungeon-art/one-horned-ogre-03.png",
+      "sha256": "8889d3bb22eb69b4b214c0683a8853bdbdfe8e1eaaba1a6a2a8b5472fc295729",
+      "bytes": 2756600
+    },
+    {
+      "path": "originals/drive/dungeon-art/one-headed-clockwork-dragon-04.png",
+      "sha256": "32a30b8da1b58c3674dcc9e5f37ff5558143f5a23551d0b71974a144b293da67",
+      "bytes": 2664166
+    }
+  ]
+}
