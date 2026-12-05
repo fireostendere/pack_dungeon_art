@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/one-horned-ogre-04.png",
+      "sha256": "cd1eea1d948a77a60f978adcf29a3f94084267255fbb31aa6f094ddbfcaa8f5b",
+      "bytes": 2430680
+    },
+    {
+      "path": "originals/drive/dungeon-art/oliphaunt-03.png",
+      "sha256": "1f1e71f66f722248c1ac403cc6170e38a9f9c0c40d1982ffe1de70340745662e",
+      "bytes": 2752102
+    },
+    {
+      "path": "originals/drive/dungeon-art/oliphaunt-01.png",
+      "sha256": "432595095e33389f710d6e2af6a9c8b23e381aa364acad0f4fcffd94ef812437",
+      "bytes": 2823481
+    },
+    {
+      "path": "originals/drive/dungeon-art/one-headed-clockwork-dragon-02.png",
+      "sha256": "c424bf9576cefa807f3d6e7f886c5a57be1693a704cab38a5bf048eb058fae38",
+      "bytes": 2870822
+    },
+    {
+      "path": "originals/drive/dungeon-art/oliphaunt-04.png",
+      "sha256": "e435622999604b712b9dfd8239804724f37fe472b71fcd041d1dc3708b82201a",
+      "bytes": 2658823
+    },
+    {
+      "path": "originals/drive/dungeon-art/one-headed-clockwork-dragon-01.png",
+      "sha256": "cb7c31f4f53176fa13536c143553e951500d1a1d9f819e5dec086c248c843d08",
+      "bytes": 2876198
+    },
+    {
+      "path": "originals/drive/dungeon-art/oliphaunt-02.png",
+      "sha256": "146e73265923883024e313b67d05c517bc360bcd13aec16733269c34817f241b",
+      "bytes": 2997379
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogrepede-04.png",
+      "sha256": "ce10f865921fa5dfba37839b322819da6c4a177a0242ea31bb9e11b70aa149f4",
+      "bytes": 2503284
+    },
+    {
+      "path": "originals/drive/dungeon-art/old-salt-04.png",
+      "sha256": "35244af9ae4365b2f44bd8e268c9972e66dd3ada78e0b3963069c71069b28538",
+      "bytes": 2650730
+    },
+    {
+      "path": "originals/drive/dungeon-art/old-salt-03.png",
+      "sha256": "68da8cdb80f98fe5a94261e56de9384c7587c782898b3ee54cbe70b0937d6ee2",
+      "bytes": 2655476
+    },
+    {
+      "path": "originals/drive/dungeon-art/old-salt-01.png",
+      "sha256": "ee589ded740261ac7da5d96ef70a042235bcb21a007f72817cdcbc5445ffae98",
+      "bytes": 2757943
+    },
+    {
+      "path": "originals/drive/dungeon-art/old-salt-02.png",
+      "sha256": "c04be5d950bf4927562804ab14842fc0cae24d17f287790ff3606ab517f67502",
+      "bytes": 2837806
+    }
+  ]
+}
