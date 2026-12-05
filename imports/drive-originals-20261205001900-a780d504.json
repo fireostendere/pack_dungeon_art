@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/tembril-04.png",
+      "sha256": "1db9191ee043217cc97d39adc242963e1151c7e7c986c0c2c0843312069d6fc3",
+      "bytes": 3068641
+    },
+    {
+      "path": "originals/drive/dungeon-art/swampgas-bubble-04.png",
+      "sha256": "fbc58591bcee6d93b1104971dbad2d30751f33d2b4c8c9357cad45c6cda378e5",
+      "bytes": 2397591
+    },
+    {
+      "path": "originals/drive/dungeon-art/swampgas-bubble-02.png",
+      "sha256": "252c5b509ebf7cee8b0d3c83f219607faf05ddc2c6c1002baa2149a3a0b00b1c",
+      "bytes": 2014109
+    },
+    {
+      "path": "originals/drive/dungeon-art/tembril-02.png",
+      "sha256": "9db3acc6d42305203699cb732399e7bc9c4f77df12e7cd6af9ccf7336b059ec9",
+      "bytes": 2876613
+    },
+    {
+      "path": "originals/drive/dungeon-art/tembril-01.png",
+      "sha256": "626142fefd97c659d4bead72b7af5b7ac38fc5b220a41fb2cfe97c8c8819835e",
+      "bytes": 3311289
+    },
+    {
+      "path": "originals/drive/dungeon-art/swampgas-bubble-01.png",
+      "sha256": "3017b5f50283d610719839a9d5961cfd7df1660585bdb94c9ac595efe8ac7814",
+      "bytes": 2163624
+    },
+    {
+      "path": "originals/drive/dungeon-art/swampgas-bubble-03.png",
+      "sha256": "f71ca927ad8ecb9b4d7c4f4d291193e67f7cdac9248cb574a8ea51a79a306145",
+      "bytes": 2199679
+    },
+    {
+      "path": "originals/drive/dungeon-art/sulsha-04.png",
+      "sha256": "def5d8bed64fe38078d19cca33832abbb40d2421a3f228c0f3e2f267a455141b",
+      "bytes": 2737479
+    },
+    {
+      "path": "originals/drive/dungeon-art/sulsha-01.png",
+      "sha256": "6dd7bbe5bec64d6258900cc576de58821a47dfb8b381aefb3312d297bb6cb956",
+      "bytes": 2999972
+    },
+    {
+      "path": "originals/drive/dungeon-art/sulsha-02.png",
+      "sha256": "8326317b82f896dbf2fd715c9a59377f34a699a2d7756b731a001b87197c90af",
+      "bytes": 2786667
+    },
+    {
+      "path": "originals/drive/dungeon-art/strobing-fungus-04.png",
+      "sha256": "e0fbd9dca13a3b85379b764e6428f06a9f68c16e2e9884f60af870cd73402121",
+      "bytes": 2302124
+    },
+    {
+      "path": "originals/drive/dungeon-art/sulsha-03.png",
+      "sha256": "141d4c8f46a2350c49f81d80912dfe7aad844183b7f523fb82f3f8f5d9026f7e",
+      "bytes": 3130902
+    }
+  ]
+}
