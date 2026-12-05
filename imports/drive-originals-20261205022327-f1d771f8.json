@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/plesiosaurus-04.png",
+      "sha256": "8dc8320124d790df7843c630cc6a83ababa177045b6d387a54ae9588e71e38ea",
+      "bytes": 2957200
+    },
+    {
+      "path": "originals/drive/dungeon-art/piercer-a5e-01.png",
+      "sha256": "81c65a3dc4caab6d02241593b0397f5af4f230280631fa69139052c3bc740193",
+      "bytes": 2375123
+    },
+    {
+      "path": "originals/drive/dungeon-art/piercer-a5e-02.png",
+      "sha256": "7ffab064c6f51308e4cb4093840eb763390296ab27de4bf19e1aa5a54274054d",
+      "bytes": 2844637
+    },
+    {
+      "path": "originals/drive/dungeon-art/pine-doom-02.png",
+      "sha256": "0150cb551872b6ccfc610fba6a05f548046e03a5b43735830aad4ffdef732a31",
+      "bytes": 3053119
+    },
+    {
+      "path": "originals/drive/dungeon-art/pine-doom-04.png",
+      "sha256": "e904d94525bd5da8fb14af0289a3be4e227cac43d4b0703ea40bd9f3e49e4e36",
+      "bytes": 3479713
+    },
+    {
+      "path": "originals/drive/dungeon-art/pine-doom-03.png",
+      "sha256": "e83a12a3930d61d5000505a2e966d6e694e6eb8ca1d65024a0412bfacc6790c4",
+      "bytes": 3717429
+    },
+    {
+      "path": "originals/drive/dungeon-art/pine-doom-01.png",
+      "sha256": "8e37e28c32f895cc4bd08bb4ce2c95402818f4a93e3563e67cebe32d91677971",
+      "bytes": 3160809
+    },
+    {
+      "path": "originals/drive/dungeon-art/pillar-of-the-lost-magocracy-04.png",
+      "sha256": "7030cf29a9147064bbeb5f05f1e944b43fde6797e18ba3d360da1659aaad55c0",
+      "bytes": 2432599
+    },
+    {
+      "path": "originals/drive/dungeon-art/pillar-of-the-lost-magocracy-01.png",
+      "sha256": "665a96439b8255b71fdadcb4dc9f9ef5c8bd1a4514feceb03b3815c188da765e",
+      "bytes": 2287465
+    },
+    {
+      "path": "originals/drive/dungeon-art/pillar-of-the-lost-magocracy-02.png",
+      "sha256": "19611047488eb1aa2aa4f667c4d5d48910536d73a19aeb5997698e7098abda95",
+      "bytes": 3361749
+    },
+    {
+      "path": "originals/drive/dungeon-art/pillar-of-the-lost-magocracy-03.png",
+      "sha256": "8603587aa7e6a95868ddb0a61702fad01ac9d8e5a1b834c7ececc6617e4a21c7",
+      "bytes": 2551771
+    },
+    {
+      "path": "originals/drive/dungeon-art/philosophers-ghost-04.png",
+      "sha256": "4caca040a944f15c66ed82b44c52748353f1da7e0b7d0e4ac6778b0a910bde2b",
+      "bytes": 2795284
+    }
+  ]
+}
