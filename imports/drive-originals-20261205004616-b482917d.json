@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-poisonous-snakes-02.png",
+      "sha256": "b88de99780f2cc5952b1e07a3814d6ed106733c14700e10a6578d071d951354a",
+      "bytes": 2589534
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-beetles-01.png",
+      "sha256": "2852c97634a0a207af2667e10717f85f6ffa840a7b6ac0fff4e53b5f0d803e07",
+      "bytes": 2980472
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-beetles-02.png",
+      "sha256": "7f69ba6a6981d592bce3385ee622d3d72accb295d54d5474a7699656fe6c5652",
+      "bytes": 2688825
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-poisonous-snakes-01.png",
+      "sha256": "19befd4121366c3db66faf569ce35b10c0ee5e5bc2afba393ebb9c45017bea16",
+      "bytes": 3024075
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-poisonous-snakes-03.png",
+      "sha256": "d30e7924def0577514e398fe7731d436c1ebec5891d2fc0299d10b11700deb6a",
+      "bytes": 2814843
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-beetles-04.png",
+      "sha256": "72e79e445479def1ecfcfc06b8a155556dd8bce076014033f9e1d06c6130b7f1",
+      "bytes": 2614452
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-beetles-03.png",
+      "sha256": "5b1c6f2c2f34636108064d189ede88913f15215e1e98a962bf12170154931d8b",
+      "bytes": 2783338
+    },
+    {
+      "path": "originals/drive/dungeon-art/warhorse-01.png",
+      "sha256": "00a4128688a252a3c3715ddf26e5dc62e24acfee6e867f8be4a0540efdc3e245",
+      "bytes": 2705896
+    },
+    {
+      "path": "originals/drive/dungeon-art/warhorse-04.png",
+      "sha256": "7626980569a0fda26650a0759d9f0ff508305a77582d6bb15c3c0b776ddbbaae",
+      "bytes": 2753021
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-spiders-03.png",
+      "sha256": "fb01090642c54e8d79431eb87c027d872b269df0dd31e3eb65d6b7c1e74c0247",
+      "bytes": 2510610
+    },
+    {
+      "path": "originals/drive/dungeon-art/warhorse-02.png",
+      "sha256": "fdf2eeb70018a6e6ad5714dd338327f1f90ef76eae06021557f87f5fece527fd",
+      "bytes": 2575883
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-spiders-04.png",
+      "sha256": "c7b16397f1b8bf59137bb8966d26b2c76554e4ad9f8eac02466f547f0591ef2e",
+      "bytes": 3201979
+    }
+  ]
+}
