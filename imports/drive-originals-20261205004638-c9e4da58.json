@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/scout-03.png",
+      "sha256": "481770ff07cebdde7646e8f6a28860bf075e4ef89264adf6924bc0ce435c83e4",
+      "bytes": 2620472
+    },
+    {
+      "path": "originals/drive/dungeon-art/tyrannosaurus-rex-02.png",
+      "sha256": "44be1ba1d384494c8a355ad2d006524e6b545655a2a1c49daedc7dd51999fe1a",
+      "bytes": 2944699
+    },
+    {
+      "path": "originals/drive/dungeon-art/tyrannosaurus-rex-03.png",
+      "sha256": "fb9788479f89de292aa317666232b388770761b7706f2bc70cb66420be521a8f",
+      "bytes": 2974146
+    },
+    {
+      "path": "originals/drive/dungeon-art/tyrannosaurus-rex-04.png",
+      "sha256": "9d735202db0bef05e55a3f6f29d1c992cb537e16b99cb3f2a23b66f7ead9ed95",
+      "bytes": 2703481
+    },
+    {
+      "path": "originals/drive/dungeon-art/vulture-02.png",
+      "sha256": "b88158df9259aa48d789f50c178f352020b9eb160af720f4f46ddeba3e354c98",
+      "bytes": 2759927
+    },
+    {
+      "path": "originals/drive/dungeon-art/tyrannosaurus-rex-01.png",
+      "sha256": "ca8ba95d40b5e74d55a600abf17c55edc94ff1ade37c51e4c4c3e34826c1ff41",
+      "bytes": 2953284
+    },
+    {
+      "path": "originals/drive/dungeon-art/vulture-01.png",
+      "sha256": "b069972ddd2898c51108a70728d6ccc3c2c6b95b960b5bd9d140a34ef51d0251",
+      "bytes": 2535275
+    },
+    {
+      "path": "originals/drive/dungeon-art/triceratops-03.png",
+      "sha256": "fdd10379fd7147932b965c355e48ebdd611fa7ef3b6ec1660c353c96a2bdd8fb",
+      "bytes": 3137327
+    },
+    {
+      "path": "originals/drive/dungeon-art/triceratops-04.png",
+      "sha256": "517c5c8b2f52b9d69dbe2f437439c66dbd329dbca55135e905cd78ac8fb60ffa",
+      "bytes": 2838668
+    },
+    {
+      "path": "originals/drive/dungeon-art/triceratops-01.png",
+      "sha256": "ff9a33848f66d461a103347a6ae630b1f59d180f19e2118c771443b270ad2211",
+      "bytes": 3003115
+    },
+    {
+      "path": "originals/drive/dungeon-art/triceratops-02.png",
+      "sha256": "099a882b306fad7ec118a9dd39b08e099946cd10e154e7c1722a6401bd5afc7b",
+      "bytes": 3182643
+    },
+    {
+      "path": "originals/drive/dungeon-art/tiger-04.png",
+      "sha256": "ddcaeb7e9a56412bbf38a9abedceb743c1870d89b0a06c0f1d1d7a406bd10e73",
+      "bytes": 2719176
+    }
+  ]
+}
