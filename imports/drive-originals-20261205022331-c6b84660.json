@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/philosophers-ghost-03.png",
+      "sha256": "7c5989211ed1d7f791a406bd961da03980113a02f72bcc0617833e1f3a1b3fbd",
+      "bytes": 2517967
+    },
+    {
+      "path": "originals/drive/dungeon-art/philosophers-ghost-02.png",
+      "sha256": "d9e23957cc2ee4073a2e8842a726e0061d0d9496f41731c30c5016d972becc46",
+      "bytes": 2542102
+    },
+    {
+      "path": "originals/drive/dungeon-art/rhinoceros-02.png",
+      "sha256": "f29c4ad93c61bcc8464e49ceba87fe698d3fefe09e671235666c4f2e8a9e4880",
+      "bytes": 3041753
+    },
+    {
+      "path": "originals/drive/dungeon-art/rhinoceros-04.png",
+      "sha256": "9773f4b5ff9795b23b937baa72c48a1d9bc88c9d003e4d6bd51f91aa7e87bbb9",
+      "bytes": 3011406
+    },
+    {
+      "path": "originals/drive/dungeon-art/philosophers-ghost-01.png",
+      "sha256": "0787e70a9e1c7e2a65a8bd6c64b38eea8f62960fd569d58352e5b0e2d380ad75",
+      "bytes": 2586298
+    },
+    {
+      "path": "originals/drive/dungeon-art/rhinoceros-03.png",
+      "sha256": "cfbac0ed93f7baccf9efd01ae76b9c92ee1f53770b5a648c901b1dc060fbf4a0",
+      "bytes": 2927326
+    },
+    {
+      "path": "originals/drive/dungeon-art/rhinoceros-01.png",
+      "sha256": "6c71f226beeddae10b55af699174df99c3d90b968393d8e9651bb23233dd5a3a",
+      "bytes": 3106617
+    },
+    {
+      "path": "originals/drive/dungeon-art/rat-04.png",
+      "sha256": "ebc1a3eba4f7c43b0cafa8438edc2ab37af250b23b3057177036692a95bcb438",
+      "bytes": 2287370
+    },
+    {
+      "path": "originals/drive/dungeon-art/rat-01.png",
+      "sha256": "77c834891dae276e3c37065565a54648e07a7e34a90135d1477eca9f3d0b98da",
+      "bytes": 2531685
+    },
+    {
+      "path": "originals/drive/dungeon-art/rat-02.png",
+      "sha256": "8269be1e84acce50194898e99496786acb94d7f705fc15d471a624698b0e0e7f",
+      "bytes": 2981242
+    },
+    {
+      "path": "originals/drive/dungeon-art/rat-03.png",
+      "sha256": "9d933cbb7ddf8005863f5f814d4334c5fe3de3192f1a5db001799ccf9918216c",
+      "bytes": 2574085
+    },
+    {
+      "path": "originals/drive/dungeon-art/quickstep-03.png",
+      "sha256": "f93b24f1312cd294ad62cd9c9130f981bcba754ae9fdc7f4a24677adbe6824eb",
+      "bytes": 2330114
+    }
+  ]
+}
