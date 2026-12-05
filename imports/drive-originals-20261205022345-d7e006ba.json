@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/phase-spider-04.png",
+      "sha256": "8a5e92c71be83879319b6d1ad46df4641b3583e7f89b2fecd76de1f3e5d1bad0",
+      "bytes": 2734732
+    },
+    {
+      "path": "originals/drive/dungeon-art/phase-spider-02.png",
+      "sha256": "c9124e705d04c0d35de8278438c9ea4db61bfc98d7d45c1467b033d191908729",
+      "bytes": 2542229
+    },
+    {
+      "path": "originals/drive/dungeon-art/phase-spider-01.png",
+      "sha256": "86c79b54f67e7fe500e8bd46ad053016e35f71afe52bd5446940502d4628dcb3",
+      "bytes": 3079801
+    },
+    {
+      "path": "originals/drive/dungeon-art/phase-giant-03.png",
+      "sha256": "1ebd18e8445169694fa2e0d60e6f9df4c17903dd468093bd0db2da8dae57ac2d",
+      "bytes": 2774324
+    },
+    {
+      "path": "originals/drive/dungeon-art/phase-giant-04.png",
+      "sha256": "b6ddec5743aa3e95f961727d7734e4a15204b94bcda886946608e6aa42a20f9a",
+      "bytes": 2923607
+    },
+    {
+      "path": "originals/drive/dungeon-art/phase-giant-02.png",
+      "sha256": "fc0685582de2c4c7235e8090655f798f7c5659914c30e0974b1742b66b34fd21",
+      "bytes": 2981999
+    },
+    {
+      "path": "originals/drive/dungeon-art/phase-giant-01.png",
+      "sha256": "6273d6350474f78fcf0dd55dd5fec086340e2230b88f17ef706773059712b4ca",
+      "bytes": 2468439
+    },
+    {
+      "path": "originals/drive/dungeon-art/phantom-04.png",
+      "sha256": "a1222e182cbff100b7afcab9bc2ab31403baf4652fd3cdb968504311dbaf4a3b",
+      "bytes": 2128787
+    },
+    {
+      "path": "originals/drive/dungeon-art/phantom-03.png",
+      "sha256": "5f3efc0d09c986fe0fc2f6f00237faccf87c1b2abd34a47cbfe779efa4c09b18",
+      "bytes": 2287319
+    },
+    {
+      "path": "originals/drive/dungeon-art/phantom-01.png",
+      "sha256": "1dafd3e0f38b5c2c3a0155c89094539e93ff78a33d6c2418411cb52979a57778",
+      "bytes": 2292755
+    },
+    {
+      "path": "originals/drive/dungeon-art/phantom-02.png",
+      "sha256": "4c16df2341676330fb0a6e1849f61fe1071dde1fe2235b495c30bbbbe8c2c4ac",
+      "bytes": 2098409
+    },
+    {
+      "path": "originals/drive/dungeon-art/pestilence-swarm-03.png",
+      "sha256": "4640e2fa188d1853ba3adebffc2c8017f280d18174db37ba566d9fdfbd6c4652",
+      "bytes": 2748446
+    }
+  ]
+}
