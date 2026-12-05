@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/pegasus-04.png",
+      "sha256": "925259c6c933ccb30324d08716559717143c55e0dfea13d7f6315a7be7dab462",
+      "bytes": 2777616
+    },
+    {
+      "path": "originals/drive/dungeon-art/pegasus-02.png",
+      "sha256": "d980152c9318e106c09d71aa2c89ef7643ada3615e08757a2b5bb9259af35eec",
+      "bytes": 2791330
+    },
+    {
+      "path": "originals/drive/dungeon-art/pegasus-01.png",
+      "sha256": "4bfd4a8521641d42a71cdb0abbb9bed7753859ad0a94a686deb8b30f1489249e",
+      "bytes": 2936958
+    },
+    {
+      "path": "originals/drive/dungeon-art/pech-stonemaster-04.png",
+      "sha256": "94a9253526c690d6badb731b3db4d40902ed6dc72178e8814c5b8f8207f697c5",
+      "bytes": 2918630
+    },
+    {
+      "path": "originals/drive/dungeon-art/pech-stonemaster-03.png",
+      "sha256": "bb492c14412e698cb8c22ba0d981661b6b8d04883911a8cda9a560a68dc74967",
+      "bytes": 3135123
+    },
+    {
+      "path": "originals/drive/dungeon-art/pech-stonemaster-02.png",
+      "sha256": "7f057faa73bbefcbc3aada8f5fb28f21ae865238b9c285847024d9703522ac76",
+      "bytes": 2464446
+    },
+    {
+      "path": "originals/drive/dungeon-art/pech-stonemaster-01.png",
+      "sha256": "2e6cb4640d0560bae268d5743bcd4c1c22a7ce7fa5d7ae13ad586e3f3a55eeaa",
+      "bytes": 2717632
+    },
+    {
+      "path": "originals/drive/dungeon-art/pech-lithlord-03.png",
+      "sha256": "0a9d481a81376c07fda4717f0b781bb9c7e6adbf9c6f1d9a72352ce1665dbafa",
+      "bytes": 3039041
+    },
+    {
+      "path": "originals/drive/dungeon-art/pech-lithlord-04.png",
+      "sha256": "889e3b7f0dea33be1d4ebbff16d14889f09320f8b2619cd10743087bd605ff15",
+      "bytes": 2711574
+    },
+    {
+      "path": "originals/drive/dungeon-art/pech-lithlord-02.png",
+      "sha256": "82ff8183ffb2c79c0a29aed672f185de02c4376a55edaeacb3f1632ea17d5d1e",
+      "bytes": 2601766
+    },
+    {
+      "path": "originals/drive/dungeon-art/pech-lithlord-01.png",
+      "sha256": "a277e437c8f71247f311724b92af865d73cef801e2ba533b50701a6e6d3b0059",
+      "bytes": 3120674
+    },
+    {
+      "path": "originals/drive/dungeon-art/pech-03.png",
+      "sha256": "ae4941a11ddd16384c3a4b11a9480d731f491cfe0967c833c4cf4dd2f4ca70b7",
+      "bytes": 2591892
+    }
+  ]
+}
