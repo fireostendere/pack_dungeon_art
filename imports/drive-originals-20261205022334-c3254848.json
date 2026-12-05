@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/quickstep-04.png",
+      "sha256": "f01259f1e4de3da8a856520c01158de693b89037877ec9b1e323e4ce2fd907b2",
+      "bytes": 2263853
+    },
+    {
+      "path": "originals/drive/dungeon-art/quickstep-02.png",
+      "sha256": "ba884a54ea023d27cacd4b6ebfe905d061ecba10add20e5127d884e0b03c2e49",
+      "bytes": 2665997
+    },
+    {
+      "path": "originals/drive/dungeon-art/pugilist-a5e-03.png",
+      "sha256": "f717fcf9200d4e405ae1396a9ac36722e8af9f06da6a6aaba5aa1cc52727d2ab",
+      "bytes": 2129293
+    },
+    {
+      "path": "originals/drive/dungeon-art/quickstep-01.png",
+      "sha256": "236f10ac2ccaf5402d7ab3ced74de9018e4c32654e7bad32770154e97edcc635",
+      "bytes": 2850031
+    },
+    {
+      "path": "originals/drive/dungeon-art/pugilist-a5e-04.png",
+      "sha256": "e95d89d2a4550679ec400bb534949b1718da094a7ad5dec3097d5219720940bf",
+      "bytes": 2180885
+    },
+    {
+      "path": "originals/drive/dungeon-art/pugilist-a5e-02.png",
+      "sha256": "890e8784b5d3daa6b7097248b0e51223326d09a45839bec15b8f1dd9b80c2485",
+      "bytes": 2403738
+    },
+    {
+      "path": "originals/drive/dungeon-art/pugilist-a5e-01.png",
+      "sha256": "134090067c5f348041d4d5299768cfb38337bb18e6b75474032f1aa6e3263421",
+      "bytes": 2249456
+    },
+    {
+      "path": "originals/drive/dungeon-art/puffinfolk-04.png",
+      "sha256": "7b462211cb516a5c596c3c338bc6452dd3d9a727b6182d9bfdde464edefc1e7a",
+      "bytes": 2247021
+    },
+    {
+      "path": "originals/drive/dungeon-art/puffinfolk-03.png",
+      "sha256": "ea0372191bd7e95edec440f1371b86c6231388ba9e4152a78af6048881ffb1b9",
+      "bytes": 2863429
+    },
+    {
+      "path": "originals/drive/dungeon-art/puffinfolk-01.png",
+      "sha256": "424a4538c30651b7019d8adbc5dc9ea966391da4afcb3fd3b1a12705642412cc",
+      "bytes": 2711186
+    },
+    {
+      "path": "originals/drive/dungeon-art/puffinfolk-02.png",
+      "sha256": "852c08154db68022740555aa4aa67446da3a60619120c458ace4aa5ce5961f5a",
+      "bytes": 2730786
+    },
+    {
+      "path": "originals/drive/dungeon-art/priest-04.png",
+      "sha256": "15b4953ac61ca9646c58ce9e643150db8dee8cf7bde5b76433c222f7102f05a5",
+      "bytes": 2356822
+    }
+  ]
+}
