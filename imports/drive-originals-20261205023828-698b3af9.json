@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/ouroban-04.png",
+      "sha256": "5348b9820398596dfa2cfa041a9f4645109da500bd54c78d9a7ab6216afae564",
+      "bytes": 2762211
+    },
+    {
+      "path": "originals/drive/dungeon-art/ouroban-02.png",
+      "sha256": "e5315e1aed52c6f11e26995ebc164ffbbcac860b5bf1fcefb9eff9e6b1bb260a",
+      "bytes": 2826414
+    },
+    {
+      "path": "originals/drive/dungeon-art/otyugh-04.png",
+      "sha256": "307eb01754d123d3449de2caeee2de6924850165b66bfbb287ac4218b223327b",
+      "bytes": 2849230
+    },
+    {
+      "path": "originals/drive/dungeon-art/ouroban-01.png",
+      "sha256": "20837bfc0c52a88a90d86c6cd343a55cdfb94eabd8439a6fdd1c9a7c2e18200d",
+      "bytes": 2775049
+    },
+    {
+      "path": "originals/drive/dungeon-art/otyugh-02.png",
+      "sha256": "b8edf19b99bec7362ebaff97bca80c20702ceff8a075ba466a24c665ea3545de",
+      "bytes": 2384617
+    },
+    {
+      "path": "originals/drive/dungeon-art/otyugh-03.png",
+      "sha256": "6b89eb04ba78ab1d9b4b4fe50d18cf5e4ce6ba7860a19e872356ff0d1c9edcce",
+      "bytes": 2957398
+    },
+    {
+      "path": "originals/drive/dungeon-art/otyugh-01.png",
+      "sha256": "c0293e89fbf2fec50772155b99f5acd9e1295f00ef9bd961e0563ecbaa57b466",
+      "bytes": 3019419
+    },
+    {
+      "path": "originals/drive/dungeon-art/otterfolk-04.png",
+      "sha256": "f367b4996844fd4eaaaceeca3e5a50b368d72712e9995d984c502586aa3e9416",
+      "bytes": 2542853
+    },
+    {
+      "path": "originals/drive/dungeon-art/otterfolk-02.png",
+      "sha256": "4fb9069c7d952e7a3d68e432b4fd840d15b2aa5a42f508f2408ee1f107d59951",
+      "bytes": 2927716
+    },
+    {
+      "path": "originals/drive/dungeon-art/otterfolk-03.png",
+      "sha256": "577c6df150b20797af7eeb43a7ffe280cc4979a02e29dd003c6d95650bd03544",
+      "bytes": 2677247
+    },
+    {
+      "path": "originals/drive/dungeon-art/otterfolk-01.png",
+      "sha256": "a1b9a016887bb936814afacf3007b563e52fb37220678a48b3cd09c9ca07a0e9",
+      "bytes": 2374320
+    },
+    {
+      "path": "originals/drive/dungeon-art/oth-04.png",
+      "sha256": "1fd3dc2f70c86439f94cb01bd2b4737c65e69d63e4e71a366cad3be63b30aa53",
+      "bytes": 2432855
+    }
+  ]
+}
