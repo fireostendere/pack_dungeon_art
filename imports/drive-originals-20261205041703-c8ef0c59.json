@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/ooze-manure-01.png",
+      "sha256": "2a7dbe57ac7490f49a832aa702f6f6835e6b60dd6afdb2c8d7eba01f326f75e1",
+      "bytes": 2881466
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-leavesrot-01.png",
+      "sha256": "40564d316ae018de0074db903104567910c2fca3aaa4299f8db840674962e490",
+      "bytes": 2959185
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-leavesrot-02.png",
+      "sha256": "494089a625f6b0494ee8db70d26e635e9d2cd4e6a77cc3b29678d1b9f97fcc3c",
+      "bytes": 3019212
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-leavesrot-04.png",
+      "sha256": "4c6113233ef344f22faa93f700329c44e0499320523405f533b883d2b5dbb20a",
+      "bytes": 3139414
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-manure-02.png",
+      "sha256": "e6a9932f68d943bdb032089367290c379000062c631cdb70e02d93d299da1501",
+      "bytes": 2831606
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-leavesrot-03.png",
+      "sha256": "ff494442a09b8aad7f2feeda2f5ef345fcf6b80d90113539213fbd9886ee92d2",
+      "bytes": 3090128
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-manure-03.png",
+      "sha256": "90bb3b2dd6a7e3217d630177bb06f9fa3823245632504a3f9eb77d07093e6a04",
+      "bytes": 2945160
+    },
+    {
+      "path": "originals/drive/dungeon-art/oozasis-02.png",
+      "sha256": "72037693195812c828459752aa8c9c1cf73507ebc18949c60613aab638f2f2f8",
+      "bytes": 2790321
+    },
+    {
+      "path": "originals/drive/dungeon-art/onyx-magistrate-03.png",
+      "sha256": "b74ce1c49b1e82188a4f44d99f6a4ae4a274187dca47c0c1cf68bb91018947ae",
+      "bytes": 2427802
+    },
+    {
+      "path": "originals/drive/dungeon-art/oozasis-04.png",
+      "sha256": "84829704df5aa2d92c45723d7f3836591a56673775c8b042177441f16e8098a0",
+      "bytes": 3053734
+    },
+    {
+      "path": "originals/drive/dungeon-art/oozasis-01.png",
+      "sha256": "a0c72f71cc24bda7daf771da24d4db02d659bcc46809dd865e7cba789846e48e",
+      "bytes": 2722306
+    },
+    {
+      "path": "originals/drive/dungeon-art/onyx-magistrate-04.png",
+      "sha256": "db2573b4d0fc6721018feae836f623a71952ede0784d024ca1b24053f77d8d75",
+      "bytes": 2703643
+    }
+  ]
+}
