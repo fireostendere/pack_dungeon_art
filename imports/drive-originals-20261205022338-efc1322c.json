@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/priest-03.png",
+      "sha256": "2172954e41789a77acdcf31b797e1bae4eb1268046fb8c27f1e7019ee35022d0",
+      "bytes": 2232210
+    },
+    {
+      "path": "originals/drive/dungeon-art/priest-02.png",
+      "sha256": "9062230fa0b077ba326cc49fe55b4fc14d3b8dcd936625eca8764526b6b5b493",
+      "bytes": 2507174
+    },
+    {
+      "path": "originals/drive/dungeon-art/priest-01.png",
+      "sha256": "1b3ce7d3432970aa2a62d08f085a1265f3ff93474d279dbf31023e29c6384146",
+      "bytes": 2314765
+    },
+    {
+      "path": "originals/drive/dungeon-art/pombero-04.png",
+      "sha256": "dbe2432d68831ebea9df959b27025682474e099de7186a402087e9d334eb7325",
+      "bytes": 2458151
+    },
+    {
+      "path": "originals/drive/dungeon-art/pombero-02.png",
+      "sha256": "6826a54b63b4bfa028e7c5b7253783e2184a7b3932bbd2799358a0d16bb8d2b4",
+      "bytes": 2596974
+    },
+    {
+      "path": "originals/drive/dungeon-art/pombero-03.png",
+      "sha256": "fce30e921b9c18e99a595e8479bb78427c49b6b4f246e6c6daf74cbc59f80f66",
+      "bytes": 2858874
+    },
+    {
+      "path": "originals/drive/dungeon-art/pombero-01.png",
+      "sha256": "6bc0b1de75af4312b2c50aa97bf2ca8d46be7aaeaef30d2bcba67d68a6b29cd6",
+      "bytes": 2966140
+    },
+    {
+      "path": "originals/drive/dungeon-art/planetar-03.png",
+      "sha256": "c5ee182a30a2b127003fd2b1a5682f90eacb8dc01a65ac001668536d6263e39e",
+      "bytes": 2699118
+    },
+    {
+      "path": "originals/drive/dungeon-art/planetar-02.png",
+      "sha256": "02aaadd5f9f5554c74307b3c0b80d214b74b4107a30cb36a59ad4aba3d70efa7",
+      "bytes": 2630234
+    },
+    {
+      "path": "originals/drive/dungeon-art/planetar-04.png",
+      "sha256": "5cd6d7808cd39f1b9ad4ec8d89f450ef4fa89fb0a91c1322b7b42c341c309ae6",
+      "bytes": 2911524
+    },
+    {
+      "path": "originals/drive/dungeon-art/plague-spirit-03.png",
+      "sha256": "bcaae9fba806944331aaba342160a9c56ae2ef61469b352150d65f7b94bebe2c",
+      "bytes": 2376035
+    },
+    {
+      "path": "originals/drive/dungeon-art/plague-spirit-04.png",
+      "sha256": "2df516b8d640bff12db10e3c89096dd0b817f822efce37e22ef93c554ee607a0",
+      "bytes": 2403459
+    }
+  ]
+}
