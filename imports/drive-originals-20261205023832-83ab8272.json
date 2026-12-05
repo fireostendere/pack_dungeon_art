@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/oth-03.png",
+      "sha256": "8f114169f549643dee154e87e677b7a4d1cd3452981482e30f1dea7b9f17df55",
+      "bytes": 2614024
+    },
+    {
+      "path": "originals/drive/dungeon-art/oth-01.png",
+      "sha256": "2fde36789ea58254539728dced8c99082a5a5288e140cb2369dc18e7b0584f89",
+      "bytes": 2432797
+    },
+    {
+      "path": "originals/drive/dungeon-art/oth-02.png",
+      "sha256": "8d399af13e1b0fadf5d8720fad3eae66da17954996ea7d3183f6eb52b6ef2c86",
+      "bytes": 2557114
+    },
+    {
+      "path": "originals/drive/dungeon-art/orthrus-04.png",
+      "sha256": "7029c565a82d0617aaa117f8eec7fa7e3e612578a18c14cb872367fcd9d07dfc",
+      "bytes": 2512504
+    },
+    {
+      "path": "originals/drive/dungeon-art/orthrus-02.png",
+      "sha256": "5d40d0a79d6a21e664e4e9187f11de84bb66121c8f413f36e485ade151208047",
+      "bytes": 2468945
+    },
+    {
+      "path": "originals/drive/dungeon-art/orthrus-03.png",
+      "sha256": "f7de399fb5ac18dfc06a5c88ba13487f56fe871c8f4ff21407bd8654cf0914a0",
+      "bytes": 2794956
+    },
+    {
+      "path": "originals/drive/dungeon-art/orobas-devil-04.png",
+      "sha256": "81bcb1f4c08ee8650cd0717559e266d3c278b01fce2c54f5fa28b8d46a675690",
+      "bytes": 2424456
+    },
+    {
+      "path": "originals/drive/dungeon-art/orthrus-01.png",
+      "sha256": "673b0408770a32d115c17cb237e509277b9f4f75a40f30551041fe5f65e2777e",
+      "bytes": 2650722
+    },
+    {
+      "path": "originals/drive/dungeon-art/orobas-devil-03.png",
+      "sha256": "5d34686bbf28c15a047fa2880b1bbf71d8881fdab8fb13a32875cd9122d18fd2",
+      "bytes": 2754157
+    },
+    {
+      "path": "originals/drive/dungeon-art/orobas-devil-02.png",
+      "sha256": "8e1ce664de76c2a479388ebfd4d3f2c1890e426a8bb75e5fb18cb85f60f0075f",
+      "bytes": 2496185
+    },
+    {
+      "path": "originals/drive/dungeon-art/orobas-devil-01.png",
+      "sha256": "a892fcebd6eb4f83044f3b8525cd266e67d1a6f6662ee2d2c74858731f9f8f81",
+      "bytes": 2535501
+    },
+    {
+      "path": "originals/drive/dungeon-art/ork-urk-a5e-04.png",
+      "sha256": "832b9d132d44b7fd87ed26710cab0a8d359aa9789e2984f73a6f3f063feaf8b0",
+      "bytes": 2928127
+    }
+  ]
+}
