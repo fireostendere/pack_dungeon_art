@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/qiqirn-01.png",
+      "sha256": "e6b5ef08558709ed5ce65e83d9f622fc2cb29d3110831c2e0a3bc220aa32f496",
+      "bytes": 2703706
+    },
+    {
+      "path": "originals/drive/dungeon-art/warhorse-skeleton-02.png",
+      "sha256": "7e48747b8e9483305a67f1517dc2a50733c9e67258507fded892c70df6d31cde",
+      "bytes": 2389587
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-wasps-04.png",
+      "sha256": "49cac41e467ec099def8630363877e200fefd043cac21dafd13a797b3a97bbb5",
+      "bytes": 2768198
+    },
+    {
+      "path": "originals/drive/dungeon-art/warhorse-skeleton-01.png",
+      "sha256": "f4902e48db615f3f5c5c3dae8a33cce6bbbe82bc72b41b9d980b272d0096e0e2",
+      "bytes": 2541284
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-wasps-01.png",
+      "sha256": "1425a216d40e49ca76f8e4fc1c8bedacee7028db6007447a2d4b8747e24ed86e",
+      "bytes": 2520688
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-wasps-02.png",
+      "sha256": "3ee6b77c436ae6fe68b1aaa5d7eb446c48317d898e09cd07f5193715aa473981",
+      "bytes": 2484866
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-wasps-03.png",
+      "sha256": "bc3569be459f8a66cf02a7bfd2f618a2ce1f20fdf0d043e7e7a0f816c1a24d6a",
+      "bytes": 2577266
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-quippers-04.png",
+      "sha256": "d69c68fe7e7be3f92a2882f681ee66f508db50fc7b9f5f068fd31234d3818028",
+      "bytes": 3108116
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-quippers-02.png",
+      "sha256": "8ae7f7c7a6ef42a90349c42134794bc5babdb6a43272616cc270ad910a9edaf9",
+      "bytes": 2592206
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-quippers-03.png",
+      "sha256": "d6aa97bedd0996b33a2a56cf43cc222c272ba0888813f289294dcf637e1be2ac",
+      "bytes": 2541370
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-quippers-01.png",
+      "sha256": "baa4c6df94afc0c42dcb09b825c6929f0b432a94bceacbf6c66866d09958bc21",
+      "bytes": 2930597
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-poisonous-snakes-04.png",
+      "sha256": "e91daabf523d9db5348e85455d043eeab96fd5536fd6ab514e12d992fb0a5ebf",
+      "bytes": 3075036
+    }
+  ]
+}
