@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/pactvampire-tob1-2023-03.png",
+      "sha256": "24b739ae12779971ba424ef31398535e269124592747df09ccb8f6b21a42aa33",
+      "bytes": 2300245
+    },
+    {
+      "path": "originals/drive/dungeon-art/pactvampire-tob1-2023-02.png",
+      "sha256": "1422f806c2824f151e44e64df5c04a9f02b2f7babe5637532262d425862bc8c2",
+      "bytes": 3127886
+    },
+    {
+      "path": "originals/drive/dungeon-art/owlbear-recluse-a5e-03.png",
+      "sha256": "083fe4bd73caaa545f60f9f1b0145c08aa257a2095763f9390682421a6696a12",
+      "bytes": 3002638
+    },
+    {
+      "path": "originals/drive/dungeon-art/owlbear-recluse-a5e-04.png",
+      "sha256": "ca70b4eb99127d4cb8422ac47a1fb26de083bb4486466ddfb03e879bf60fa88c",
+      "bytes": 3997271
+    },
+    {
+      "path": "originals/drive/dungeon-art/owlbear-recluse-a5e-02.png",
+      "sha256": "3ffac3e31e859fcaf5cab37df963c81f144ecc86d5ee4cfd2254bd644afce256",
+      "bytes": 3316116
+    },
+    {
+      "path": "originals/drive/dungeon-art/pactvampire-tob1-2023-01.png",
+      "sha256": "a59ce7ecceec6dbaa024c78ab53820367da540baf5b9a7b3583e364e49bea351",
+      "bytes": 2406456
+    },
+    {
+      "path": "originals/drive/dungeon-art/owlbear-recluse-a5e-01.png",
+      "sha256": "744191cedd7e7c5a37113d16f17849cf592c3fe6937e12507858decd0c8f104b",
+      "bytes": 2938004
+    },
+    {
+      "path": "originals/drive/dungeon-art/owl_giant_bf-04.png",
+      "sha256": "bee52542eb89b33271d1fb8d09e20c2e67332cf1c0028e5f72c42f3746857a30",
+      "bytes": 2820753
+    },
+    {
+      "path": "originals/drive/dungeon-art/owl_giant_bf-03.png",
+      "sha256": "439a1eadf94cb0ea93ca2bdbd25ad15d32efa62b49faae4004d5f786d0d41284",
+      "bytes": 2831656
+    },
+    {
+      "path": "originals/drive/dungeon-art/owl_giant_bf-02.png",
+      "sha256": "7194e138bde6432e3ec078f76184ec89399dae6cc98e4a153fcc78f1e75dc9e1",
+      "bytes": 3304383
+    },
+    {
+      "path": "originals/drive/dungeon-art/owl-04.png",
+      "sha256": "b5c120145830406554a06037ff4fd59922211fcb550d8159affd71ae752baf25",
+      "bytes": 2318314
+    },
+    {
+      "path": "originals/drive/dungeon-art/owl-03.png",
+      "sha256": "e14328d570c520266fbc6717f8b3d30a1c0cc0039549114bb484f24c483ae080",
+      "bytes": 2142926
+    }
+  ]
+}
