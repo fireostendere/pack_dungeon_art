@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/pech-04.png",
+      "sha256": "2d0e5aabe8d40765855ff8e51b4e3adf284264b6056b39f512f91a44585e2b7e",
+      "bytes": 2714284
+    },
+    {
+      "path": "originals/drive/dungeon-art/pech-02.png",
+      "sha256": "a50bc153a6165a81da17749be88be64c917e6f964ee028d20dde872f9c44767a",
+      "bytes": 2740320
+    },
+    {
+      "path": "originals/drive/dungeon-art/pech-01.png",
+      "sha256": "35f93f5e2f70c923b46e2348253782277b0f2fcf9f2f88fb33434469b8328751",
+      "bytes": 2888228
+    },
+    {
+      "path": "originals/drive/dungeon-art/peat-mammoth-04.png",
+      "sha256": "22558c6706606a8688c3738f1962b1633c82cd88f06fff0dc21f9071628ab4fc",
+      "bytes": 3419521
+    },
+    {
+      "path": "originals/drive/dungeon-art/peat-mammoth-03.png",
+      "sha256": "cca13f8f0cb3e71ba03bf5f89bc292c003c454205e6226f82be652a1a6428b33",
+      "bytes": 3094579
+    },
+    {
+      "path": "originals/drive/dungeon-art/peat-mammoth-01.png",
+      "sha256": "92f7e713acd26fbce3a507c42708cd6bbdead374588d07f9ae7254f489c1b19f",
+      "bytes": 3083519
+    },
+    {
+      "path": "originals/drive/dungeon-art/peat-mammoth-02.png",
+      "sha256": "ec36556dc1a756dbda171b739805697fa09a8aa14b2964aa20608d00ff0e6a34",
+      "bytes": 3104115
+    },
+    {
+      "path": "originals/drive/dungeon-art/pattern-dancer-03.png",
+      "sha256": "70001a47006917878258940c0e06c29ff4d876618e47c909cd5c808543f0d070",
+      "bytes": 2221189
+    },
+    {
+      "path": "originals/drive/dungeon-art/pattern-dancer-04.png",
+      "sha256": "800dba291c0a925fc447909fa0754193da7771781d73262202982e4e6bf0b57d",
+      "bytes": 2479707
+    },
+    {
+      "path": "originals/drive/dungeon-art/pattern-dancer-01.png",
+      "sha256": "9e93da5fe6367f9a1e02cbaf6abaa9776730b6d1ff138d80c8bbeef4cd8dbf8a",
+      "bytes": 2128402
+    },
+    {
+      "path": "originals/drive/dungeon-art/parzzval-04.png",
+      "sha256": "2911c9a447517135ec2075a0d5adab5baa2633af2ce1e10f3ecb678254302fba",
+      "bytes": 2507328
+    },
+    {
+      "path": "originals/drive/dungeon-art/pattern-dancer-02.png",
+      "sha256": "05f6f3d5cebfe91bef6b4976e04f3a4a54e0ab9c9736727d171878e0e75674d9",
+      "bytes": 2268328
+    }
+  ]
+}
