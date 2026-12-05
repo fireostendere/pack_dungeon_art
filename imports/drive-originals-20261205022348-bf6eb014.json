@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/pestilence-swarm-04.png",
+      "sha256": "6da63df07f06cb1637809701b20c0f0a471e634f42c104aeac55cf040f2cede9",
+      "bytes": 2510993
+    },
+    {
+      "path": "originals/drive/dungeon-art/pestilence-swarm-01.png",
+      "sha256": "5f842b18d2a6ae9bfb61fbace6e08b3023e2436f3feffde14e9af9b548203e57",
+      "bytes": 2747704
+    },
+    {
+      "path": "originals/drive/dungeon-art/pestilence-swarm-02.png",
+      "sha256": "fbf65087813e6b67ff9b1f10d6cc3a3df096913aa7a158aca9753ad6b70591aa",
+      "bytes": 3079327
+    },
+    {
+      "path": "originals/drive/dungeon-art/pescavitus-04.png",
+      "sha256": "63d4258c10b666c3926e09548723c96b36af0f01e637c29f5d6af8e5044e3d7f",
+      "bytes": 2614860
+    },
+    {
+      "path": "originals/drive/dungeon-art/pescavitus-03.png",
+      "sha256": "13a1deacff1f640dfade58f4afa37220bc3b19bc991c3b9db144d8c95e210393",
+      "bytes": 2789113
+    },
+    {
+      "path": "originals/drive/dungeon-art/pescavitus-02.png",
+      "sha256": "af135916122eb0d82a4080f5eb5549df2a5950e49662b200744dd33e72c76f4d",
+      "bytes": 2326400
+    },
+    {
+      "path": "originals/drive/dungeon-art/pescavitus-01.png",
+      "sha256": "79c537c9a17e08844df11c4880e96b8b5286d2ef9f95d8fc16a40c7403442401",
+      "bytes": 2896435
+    },
+    {
+      "path": "originals/drive/dungeon-art/peryton-a5e-04.png",
+      "sha256": "9185315c4b486683e9caf8f1e513d246932ef4f437606b681dde7d0b1def5263",
+      "bytes": 3016333
+    },
+    {
+      "path": "originals/drive/dungeon-art/peryton-a5e-03.png",
+      "sha256": "e6a084ac1b2096abd7baa5ff391a3816042142492bcc76d1d6d8a888a3f47de4",
+      "bytes": 2780292
+    },
+    {
+      "path": "originals/drive/dungeon-art/peryton-a5e-02.png",
+      "sha256": "4284149d339e2110544f9c418a3ec26b32dab9e11acb7b12ff9f8a8710337fc9",
+      "bytes": 2944586
+    },
+    {
+      "path": "originals/drive/dungeon-art/peryton-a5e-01.png",
+      "sha256": "862a1bb9f2d4fa69f4116c4f60842575682db62b8098f17dd0c263544478242b",
+      "bytes": 2613183
+    },
+    {
+      "path": "originals/drive/dungeon-art/pegasus-03.png",
+      "sha256": "9f15e8e2133b5555391faef4e253a743434d4ea0e3424ae97222a37d10b9945d",
+      "bytes": 2547813
+    }
+  ]
+}
