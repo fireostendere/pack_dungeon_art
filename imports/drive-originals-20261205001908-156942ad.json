@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/stone-creeper-03.png",
+      "sha256": "6b16ded42deead1e3651b92e7529dbbbde4cfd8742deee9842b074a43ffbefad",
+      "bytes": 2799591
+    },
+    {
+      "path": "originals/drive/dungeon-art/stone-creeper-02.png",
+      "sha256": "1e2b79285f97bebfba8d771d2b3d2e92b67523bcaf8ea6db00737546514f49e8",
+      "bytes": 2544023
+    },
+    {
+      "path": "originals/drive/dungeon-art/stone-creeper-01.png",
+      "sha256": "c0f0ddb5adf2a33d9256077a59173114393ed2249230a8e850840193fce046e9",
+      "bytes": 3363289
+    },
+    {
+      "path": "originals/drive/dungeon-art/stellar-rorqual-04.png",
+      "sha256": "d2ed351611bd25f8a5acfee7dd1611c448ad14c8b646d0b11de5f7625fed6db6",
+      "bytes": 3179406
+    },
+    {
+      "path": "originals/drive/dungeon-art/stellar-rorqual-01.png",
+      "sha256": "eee6b6d9136a3713bad73f4c4cc074fd67632f3caec563c15bc3acc87bc9e6b9",
+      "bytes": 2836481
+    },
+    {
+      "path": "originals/drive/dungeon-art/stellar-rorqual-03.png",
+      "sha256": "4fb7f1740943491a1b35028e6c77a5c3b37c55719de3beb3bd0138930a422eb9",
+      "bytes": 2726782
+    },
+    {
+      "path": "originals/drive/dungeon-art/stellar-rorqual-02.png",
+      "sha256": "ae1030d7e3be8e10f693ef615a8a144b3d24bc31f6591f162c0adf96cd4e8e76",
+      "bytes": 2801410
+    },
+    {
+      "path": "originals/drive/dungeon-art/ssadar-04.png",
+      "sha256": "67fc1a38b3d017e4b1aa9ab1086434806a87ed18508fa74c0bedcdb9f93599dd",
+      "bytes": 2806455
+    },
+    {
+      "path": "originals/drive/dungeon-art/ssadar-03.png",
+      "sha256": "6abcbb19084de920cdb695a99e4d2b2968e4ddf2c142260ff6fb45f4dad8f5cc",
+      "bytes": 2908420
+    },
+    {
+      "path": "originals/drive/dungeon-art/ssadar-02.png",
+      "sha256": "1546784735fea5ddb82c49fb2ed4d619fd5430ceb5b60591b60f1c378eeb56c4",
+      "bytes": 2617706
+    },
+    {
+      "path": "originals/drive/dungeon-art/ssadar-01.png",
+      "sha256": "44259b8dacc3ab822395162cce3150eae6061abde648fc637fce30824c480fcb",
+      "bytes": 2568351
+    },
+    {
+      "path": "originals/drive/dungeon-art/spellhound-04.png",
+      "sha256": "a552fcfb403e94e52d3ca6d4e0b7078e5c5d121904580f6b06e9dfd919370566",
+      "bytes": 2846374
+    }
+  ]
+}
