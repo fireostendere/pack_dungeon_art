@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/shadow-giant-04.png",
+      "sha256": "46c4aaa0d17ac1665d7675cad8c749a65d9a4701aafe44dedd4f8e212de782a2",
+      "bytes": 2453807
+    },
+    {
+      "path": "originals/drive/dungeon-art/shadow-giant-02.png",
+      "sha256": "46f9a67f30f447874639e00c0e381906d941acd62669ce909bee17759dc917e6",
+      "bytes": 2808155
+    },
+    {
+      "path": "originals/drive/dungeon-art/shadow-giant-01.png",
+      "sha256": "c1bf0fcd4219ca6e8e1b91323946c3c97dbb5c5e0d1eb3b4ffa3cde33208c7e1",
+      "bytes": 2405875
+    },
+    {
+      "path": "originals/drive/dungeon-art/scrofin-04.png",
+      "sha256": "0399a37b71cd975f55e4ebfc742523b43f61c83472fa8a9fb192606bdd18bc34",
+      "bytes": 2415806
+    },
+    {
+      "path": "originals/drive/dungeon-art/scrofin-02.png",
+      "sha256": "a070fc1c5e7c494b63b42c16dac5fab8dd3125f7cfc831f0a242836396accf71",
+      "bytes": 2905644
+    },
+    {
+      "path": "originals/drive/dungeon-art/scrofin-01.png",
+      "sha256": "babd107b92e5b0338c94895e34f5ed0ce6eacd2f89ed0f760653fa0359401768",
+      "bytes": 2936043
+    },
+    {
+      "path": "originals/drive/dungeon-art/scrofin-03.png",
+      "sha256": "9ca38c9f23aba5fe0bac929669925b4b7fe63dfd2b385ef9ce0d95765c550c81",
+      "bytes": 2854033
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-insects-04.png",
+      "sha256": "fad7ba0277b6f433e2b11262afb4e3ede0737370a86aa9e2f7c7051878033dea",
+      "bytes": 2652512
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-insects-02.png",
+      "sha256": "d172596c8e207e3fbb1aee7f5da4cbdc00a1f98e804dabfed9b9a8c0c17571a2",
+      "bytes": 2633858
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-insects-03.png",
+      "sha256": "d02ff4c3efe67717e349cca59b50de5a16e33e0be555f007418ad94bcb04a60b",
+      "bytes": 2989358
+    },
+    {
+      "path": "originals/drive/dungeon-art/sasquatch-03.png",
+      "sha256": "e8d6e5ca93072bc021309cc6e8f63d818f1edd1b5579235d5b169ad8222473d4",
+      "bytes": 2770969
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-insects-01.png",
+      "sha256": "c93a316f16d862877a6e701582b9db118b12ce2d6a10d3f243420b632ffdf315",
+      "bytes": 2597536
+    }
+  ]
+}
