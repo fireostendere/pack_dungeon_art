@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/ooze-sinkhole-03.png",
+      "sha256": "c916248b611d2192e635ff44aa46350e3805706d95e9176974be05ec2d325d03",
+      "bytes": 3056451
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-sinkhole-02.png",
+      "sha256": "a2c51a605941cd21d1fbee3fd12ac95b5bd0c3026d99dea4a6ec8b8926fe9e48",
+      "bytes": 2762498
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-shoal-04.png",
+      "sha256": "caffa55be0c0b29454641a9d581e190c3798d4755235ed015d042e25afdbe80c",
+      "bytes": 3051714
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-sinkhole-01.png",
+      "sha256": "3afcfea0638a12c5aa482f023ab6b249b21cda1b583b153f7e2ea937984d2ce0",
+      "bytes": 2989282
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-shoal-02.png",
+      "sha256": "15250c9be66ea0ba100bb97e9cf0d0ee7bb5b3c28d2f92a329a6145483a35df0",
+      "bytes": 2685745
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-shoal-03.png",
+      "sha256": "b900079b53d945a93564e652c5bd4f4cf52156c47dc03c533861444bd51bc2fa",
+      "bytes": 2893598
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-shoal-01.png",
+      "sha256": "82ecf1ee7aa58f4bf98e2563c9b179aa54916d58b93b75b314262d82d1cf5b0a",
+      "bytes": 2846253
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-scintillating-04.png",
+      "sha256": "b5ba97f3eeec30cdab4b5bdd623a2fa80bfdae8e34e7d503b21b49d5cec6823f",
+      "bytes": 2507721
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-scintillating-02.png",
+      "sha256": "9839ae1abf7d4c4cae92f38c297e62534c4b7d0f9ae6957309cec98b43a7941f",
+      "bytes": 2519612
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-scintillating-01.png",
+      "sha256": "c2a1d3e77c92aa98521a3f82d10d095b28dde380676b482a4082ec62f9dcbb90",
+      "bytes": 2714829
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-scintillating-03.png",
+      "sha256": "2459f10d68af1db3e1dd38275a64ee115814548c34990d83c240b97a3d943fe8",
+      "bytes": 2678297
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-manure-04.png",
+      "sha256": "2840cfdaa344d026d9440e1b06d7cf392e1651edd459eca8eef78c6168b343d0",
+      "bytes": 2502187
+    }
+  ]
+}
