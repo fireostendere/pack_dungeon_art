@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/warhorse-03.png",
+      "sha256": "f9037db024a3ba3d0e9f3c8f76a2b8067c343cbf01d86b7beb507359205eb923",
+      "bytes": 2843502
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-spiders-01.png",
+      "sha256": "878f665a1673dc188333562482378840075c34b14721874f75ae118d20156f71",
+      "bytes": 3036520
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-rats-04.png",
+      "sha256": "2a7560906f8f5c9c8d1b648bc747d353ccba3aad52c733511f7fa1bbce4ecd76",
+      "bytes": 3043793
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-spiders-02.png",
+      "sha256": "f87e563981786fa2b0e24f438381e9a8e1ec28d3f84fa4a7c4f2442f8ea61770",
+      "bytes": 2648349
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-rats-02.png",
+      "sha256": "62b23ed7e31e27cee859459639b0334d96de2a7179ccede30f6f00d744988d4e",
+      "bytes": 2761928
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-rats-03.png",
+      "sha256": "ee0319358ffe148665fc744d048a661ff919da0930e21ba317109fe55a794ffa",
+      "bytes": 2656543
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-rats-01.png",
+      "sha256": "b279e3105254e4a5d11f3468e174edb651aa0c90cb06649c371fdd93f717a75e",
+      "bytes": 2889220
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-centipedes-01.png",
+      "sha256": "18e0faae1983d047726f14b1f14bec594fa03f12d048e105638570980bcfea28",
+      "bytes": 2945365
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-centipedes-02.png",
+      "sha256": "3bcd659fb1d06e9b2f068c054ff51754e3abb74c6f99d1a934ae5fb12be15be7",
+      "bytes": 2462782
+    },
+    {
+      "path": "originals/drive/dungeon-art/winter-wolf-04.png",
+      "sha256": "7a6dc043bf05e2e556af8177bbf1ec06cc7abfd0d62735c312a49c9bf63c3d5c",
+      "bytes": 2744238
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-centipedes-04.png",
+      "sha256": "ec9c1a0fc4dedca8e21be2d318c76af3ee676f8eee8819c248bc7734b4c5f9a4",
+      "bytes": 2747890
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-centipedes-03.png",
+      "sha256": "e81bf6c0066d56325e7011c39f09bdcfbfbf89cef3d686bda75b5216f45e4d53",
+      "bytes": 2900258
+    }
+  ]
+}
