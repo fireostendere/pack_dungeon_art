@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/poisonous-snake-02.png",
+      "sha256": "1dbdf87f54e60eefff3128500198f5970b286da65e752317fa772b20d4a787f9",
+      "bytes": 2154969
+    },
+    {
+      "path": "originals/drive/dungeon-art/poisonous-snake-01.png",
+      "sha256": "0a16cab40e53e8faa0c2eee0626effd2925cfddb56f52a8a0ff706a9d1602a56",
+      "bytes": 2656471
+    },
+    {
+      "path": "originals/drive/dungeon-art/poisonous-snake-04.png",
+      "sha256": "29d20b8b2ea71db480d0f31031a95453e842bdb49b193be839fd81603bf41d25",
+      "bytes": 2441632
+    },
+    {
+      "path": "originals/drive/dungeon-art/pyrite-pile-01.png",
+      "sha256": "0121076de80a1d5641f268a1c80b24654a0b60a3b533cb6390213fee49e4cc50",
+      "bytes": 2571438
+    },
+    {
+      "path": "originals/drive/dungeon-art/poisonous-snake-03.png",
+      "sha256": "4710443005398f652ae656674d524df5b5d910c79c40a1e22750dc46dcbeea5d",
+      "bytes": 2156931
+    },
+    {
+      "path": "originals/drive/dungeon-art/pyrite-pile-03.png",
+      "sha256": "b86a96ef5834620f29f7bce283f8aea69379116ee7bc7de8a0f0b912442ebf7b",
+      "bytes": 2938292
+    },
+    {
+      "path": "originals/drive/dungeon-art/pyrite-pile-02.png",
+      "sha256": "8d124a81aa221091ab859f440bea51126510d8c41bed7b042599d92a8303da0f",
+      "bytes": 2762494
+    },
+    {
+      "path": "originals/drive/dungeon-art/plesiosaurus-03.png",
+      "sha256": "f5006373941cbc46b60752941be60d3be7175987d7c84132eb617d4908cae179",
+      "bytes": 2929329
+    },
+    {
+      "path": "originals/drive/dungeon-art/plesiosaurus-01.png",
+      "sha256": "58d12249db0131d9013ac3fc7229cb42bb635d8daf9370cbe4bf4e7c1ab976ec",
+      "bytes": 2760463
+    },
+    {
+      "path": "originals/drive/dungeon-art/plesiosaurus-02.png",
+      "sha256": "30c688cabde4c91bae0bef1a03fcb3643fbfe9e95b5a922f53c512916de53c72",
+      "bytes": 2261643
+    },
+    {
+      "path": "originals/drive/dungeon-art/piercer-a5e-04.png",
+      "sha256": "45cb2e50cb115c074273d497e2de3c772f58c450fe0e65591904b84c683db614",
+      "bytes": 2475582
+    },
+    {
+      "path": "originals/drive/dungeon-art/piercer-a5e-03.png",
+      "sha256": "856de73e479197ffcb24732149e598f838dfed203a054b846ffde244358f36d0",
+      "bytes": 2107747
+    }
+  ]
+}
