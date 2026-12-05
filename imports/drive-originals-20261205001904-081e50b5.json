@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/strobing-fungus-03.png",
+      "sha256": "50015ca7765fcf049bfaa45e287efdceeecab766898df7892fd27e12a0d6036a",
+      "bytes": 2549265
+    },
+    {
+      "path": "originals/drive/dungeon-art/strobing-fungus-02.png",
+      "sha256": "2029d2bc8b7aabc096e6bff3fd4e618f3cb0fc6314269f5d7df2a85567f7477c",
+      "bytes": 2173717
+    },
+    {
+      "path": "originals/drive/dungeon-art/stormboar-04.png",
+      "sha256": "cab2fc2139bb1f814c067deea0b3c88daf496a8951b2419c20fc63a73bbd736b",
+      "bytes": 2699099
+    },
+    {
+      "path": "originals/drive/dungeon-art/strobing-fungus-01.png",
+      "sha256": "d166a226aea627fdf020698df9534637cf4e5ba637a75ee417929c8a2185a6ec",
+      "bytes": 2216820
+    },
+    {
+      "path": "originals/drive/dungeon-art/stormboar-02.png",
+      "sha256": "2d2965d099fd6d5d267aeb9f7a2adbfaab714560f2a13fae76c1a689f73de69f",
+      "bytes": 3177186
+    },
+    {
+      "path": "originals/drive/dungeon-art/stormboar-03.png",
+      "sha256": "4a7437d3184754ad1fa326f99a67ef3afbeea10df40d1ed00a619907772a0434",
+      "bytes": 2864774
+    },
+    {
+      "path": "originals/drive/dungeon-art/stormboar-01.png",
+      "sha256": "839e2a18b773e2d9c3d0c1a15becd5821fc2cf647ec5b1b2abdb162a02f389c9",
+      "bytes": 2963096
+    },
+    {
+      "path": "originals/drive/dungeon-art/storm-maiden-04.png",
+      "sha256": "afde850d77067548f3ed9f376235e5b14728f24be57837fbd15ac37a25b98241",
+      "bytes": 2556206
+    },
+    {
+      "path": "originals/drive/dungeon-art/storm-maiden-01.png",
+      "sha256": "03de737f71b203d2ca3155d55c9607b8c0e454f1dddae5b8729f1d8992855a63",
+      "bytes": 2789735
+    },
+    {
+      "path": "originals/drive/dungeon-art/stone-creeper-04.png",
+      "sha256": "dda29d8f4c7a5a5e6bdbaefa19edf477b9e14babfbd2d2ee1a0f2930189bf1d2",
+      "bytes": 3365615
+    },
+    {
+      "path": "originals/drive/dungeon-art/storm-maiden-03.png",
+      "sha256": "d9ea41645921de85ae4a58d96c0120a1be8b250b6f9c9ca8d616e962607a3506",
+      "bytes": 2923411
+    },
+    {
+      "path": "originals/drive/dungeon-art/storm-maiden-02.png",
+      "sha256": "efad451992a9aaff402fc1bffbd5a9bf51e75f24f52f7ce3c9e3efd8e36fed89",
+      "bytes": 2678381
+    }
+  ]
+}
