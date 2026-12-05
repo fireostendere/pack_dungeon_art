@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/spellhound-03.png",
+      "sha256": "81b4cf530dc53fe64e7ddeb41b5913f52d13f9ab4d14957c94a66c44b0550e07",
+      "bytes": 3006929
+    },
+    {
+      "path": "originals/drive/dungeon-art/spellhound-02.png",
+      "sha256": "4731429510bd276fe8c2cb58ed6852318ee0f49e10592f7840f53cc40cf1c1c6",
+      "bytes": 3105008
+    },
+    {
+      "path": "originals/drive/dungeon-art/spellhound-01.png",
+      "sha256": "6cb66bfdeecc40bbc7e1a48ab54d1473590e73c8a2a26e0ed1decb720facbed7",
+      "bytes": 3103827
+    },
+    {
+      "path": "originals/drive/dungeon-art/snow-terror-04.png",
+      "sha256": "d25b5b56baa81b83ef475025bfe616d8c21b4756b3645a8d7a7d8061cfeb3be5",
+      "bytes": 2812533
+    },
+    {
+      "path": "originals/drive/dungeon-art/snow-terror-03.png",
+      "sha256": "cda0abbd93bfb961d5f75bf29d20261e63d143eb3b52f8df51ccdb7e452ecad0",
+      "bytes": 2748783
+    },
+    {
+      "path": "originals/drive/dungeon-art/snow-terror-02.png",
+      "sha256": "35e20d5eda24664a6d6f9ff76b751a259e4ea8b02b2f676e3d2f69b35829a1aa",
+      "bytes": 2765417
+    },
+    {
+      "path": "originals/drive/dungeon-art/snow-terror-01.png",
+      "sha256": "2f0ce4001208ca9daf657af05770bb1ce47496d0d7fe6e0761747e66906f29f2",
+      "bytes": 2351047
+    },
+    {
+      "path": "originals/drive/dungeon-art/snow-giant-04.png",
+      "sha256": "95b95a6c387ff14e351509930210905855b922baec57cf38cea864ffc4ff5dbd",
+      "bytes": 2921499
+    },
+    {
+      "path": "originals/drive/dungeon-art/snow-giant-03.png",
+      "sha256": "5c23f160499db9945e9a202dabb7d392b9dc35d3c7314b2f703ecf4506ace0a1",
+      "bytes": 2959005
+    },
+    {
+      "path": "originals/drive/dungeon-art/snow-giant-02.png",
+      "sha256": "8d2d044062f9f8e26d292c935ee5cd1ce09abc1b21914b8c5a5911705629d188",
+      "bytes": 2847388
+    },
+    {
+      "path": "originals/drive/dungeon-art/snake-with-a-hundred-mage-hands-04.png",
+      "sha256": "d3f1a7a3f21ed2b74f84cfbeeb679348b4d549131bc3264aa0cc10cfa478452a",
+      "bytes": 2219914
+    },
+    {
+      "path": "originals/drive/dungeon-art/snow-giant-01.png",
+      "sha256": "338e6c9ff9450c9f6d63d69846df46900103443425b0bda265ea3bcf41ab1156",
+      "bytes": 2653266
+    }
+  ]
+}
