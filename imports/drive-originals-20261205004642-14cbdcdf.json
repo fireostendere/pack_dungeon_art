@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/tiger-03.png",
+      "sha256": "15611f66b01f2484c2945ecf0bdfcaebfe82cf4b12074673ad66939daf9a9b83",
+      "bytes": 3341412
+    },
+    {
+      "path": "originals/drive/dungeon-art/tiger-02.png",
+      "sha256": "f7f737aa137e7e7406aed53fe7a11b12f460b4e57bd1f41304a37328c33cb5cb",
+      "bytes": 3053494
+    },
+    {
+      "path": "originals/drive/dungeon-art/tiger-01.png",
+      "sha256": "b6024b8c42571582ca8967c4fb929ded52791d411350d2b35200ad4bd2a59ab3",
+      "bytes": 3064144
+    },
+    {
+      "path": "originals/drive/dungeon-art/spider-03.png",
+      "sha256": "dbe5a3a9c68a3f1aee991c37cb49b135811bd91c2893b2f725e827d76a9bcead",
+      "bytes": 2020735
+    },
+    {
+      "path": "originals/drive/dungeon-art/spider-02.png",
+      "sha256": "077e944f0a80b8284dc91e4c4df2bd386a1987d86fb92217e724a264e02c49ef",
+      "bytes": 2670301
+    },
+    {
+      "path": "originals/drive/dungeon-art/spider-04.png",
+      "sha256": "ed9fb6d36956e55021569453826f9b3c623e355ce90c9bc500cfc3bb3795c4e4",
+      "bytes": 2614090
+    },
+    {
+      "path": "originals/drive/dungeon-art/spider-01.png",
+      "sha256": "d2d44d4d3aa9c7098128c45b0eb7372744f43683c661d418561f75921ad0de79",
+      "bytes": 2279325
+    },
+    {
+      "path": "originals/drive/dungeon-art/sea-horse-04.png",
+      "sha256": "24544a504146bdf547c4d5a41f929ad6310ed2578ecd760c9078ee1ea5cc4331",
+      "bytes": 2596366
+    },
+    {
+      "path": "originals/drive/dungeon-art/sea-horse-02.png",
+      "sha256": "b8b69d47e73b2ee279304e4afbede2aab21d9c84e704f121fa0dd40b58d94d6b",
+      "bytes": 2160834
+    },
+    {
+      "path": "originals/drive/dungeon-art/sea-horse-03.png",
+      "sha256": "6b400cd82cb56015c14b0ccc0592714225eaea6e7d45aa464b32d0e0688f34eb",
+      "bytes": 2185659
+    },
+    {
+      "path": "originals/drive/dungeon-art/sea-horse-01.png",
+      "sha256": "759ae64f41df9af23d30d583263a2196dc18f4675e35a9964f4bf3d3e2bb247c",
+      "bytes": 2431337
+    },
+    {
+      "path": "originals/drive/dungeon-art/scorpion-04.png",
+      "sha256": "fdb30b3d31c5344961b02e6ef5334bda1aac8a7f37b83f861e38280775b59d9f",
+      "bytes": 2341704
+    }
+  ]
+}
