@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-ravens-03.png",
+      "sha256": "2b3e3d823e9019947d5353a1aa6498b009e6ff380dc71b8e0c1b202aa28b93bb",
+      "bytes": 2940693
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-bats-01.png",
+      "sha256": "c6e8b1b20dd314a82bf397e6fbd5ffc115de466abd12c4ce014977ca3e1539fe",
+      "bytes": 2599639
+    },
+    {
+      "path": "originals/drive/dungeon-art/veteran-01.png",
+      "sha256": "6ced39ec64a836fa32ca83f6a956ff6d2934063af3df8122a9a05f1d3831d69a",
+      "bytes": 2772724
+    },
+    {
+      "path": "originals/drive/dungeon-art/veteran-03.png",
+      "sha256": "128b3c7a26b3431f0d237462bf12bb6b7038c990491c413b6ba96f459612bfa9",
+      "bytes": 2682883
+    },
+    {
+      "path": "originals/drive/dungeon-art/veteran-02.png",
+      "sha256": "09c7011ca404cfb0d0325fd6f3ccfc3ec438972c8e15cffcd6917e69746ab334",
+      "bytes": 2576565
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-bats-02.png",
+      "sha256": "cd54befd66c1296e4d7f4357ab1b59ce6ec80d0bb1fa7bd8e531d46bdfa5daf9",
+      "bytes": 2343844
+    },
+    {
+      "path": "originals/drive/dungeon-art/veteran-04.png",
+      "sha256": "ea7b65785050f9214d4ee5b8f350ad13daa0ffd806385f1837820974c7aaa9ab",
+      "bytes": 2677143
+    },
+    {
+      "path": "originals/drive/dungeon-art/weasel-02.png",
+      "sha256": "71177b1d443b5c2a7c1e56f6eef33ca5732865de0ee52dc453a633bc37d3f4e9",
+      "bytes": 2636833
+    },
+    {
+      "path": "originals/drive/dungeon-art/weasel-01.png",
+      "sha256": "bb00ecfa122a12b4062a130933bae08851eb899f5b3598b5deadb480d47dcba7",
+      "bytes": 2488440
+    },
+    {
+      "path": "originals/drive/dungeon-art/weasel-03.png",
+      "sha256": "d6fabea86835a616862515feeb051e2629645330687277255ee52f1b677f998b",
+      "bytes": 2768867
+    },
+    {
+      "path": "originals/drive/dungeon-art/thug-04.png",
+      "sha256": "7928221b523579c0b9189bb18d4e200dacd580a257051b363063f87263353692",
+      "bytes": 2320003
+    },
+    {
+      "path": "originals/drive/dungeon-art/weasel-04.png",
+      "sha256": "995cab08025f9b65a14d922c1da70aba4d0801bcff0b4d87a92703d0e1be67ba",
+      "bytes": 2137593
+    }
+  ]
+}
