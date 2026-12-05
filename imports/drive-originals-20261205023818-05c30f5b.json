@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/panther-03.png",
+      "sha256": "ddf57b1649faa016d9526512db3d943321f8b36abb6275e82196cf8c934765a6",
+      "bytes": 2988490
+    },
+    {
+      "path": "originals/drive/dungeon-art/panther-02.png",
+      "sha256": "ac39f15c8b7114884f5cab7e4473225d7eb3242cd5486aacfdf02effbfab7c14",
+      "bytes": 2849157
+    },
+    {
+      "path": "originals/drive/dungeon-art/pale-screamer-03.png",
+      "sha256": "636e23d7798631645a543555cc7f7d1c36542f17e259db5c527fce2c0fc3fbf8",
+      "bytes": 2462220
+    },
+    {
+      "path": "originals/drive/dungeon-art/pale-screamer-04.png",
+      "sha256": "e8596fd1914657ba0718f3dbf7bd85502a092455fc3b4c5c6fc2679d5de88cfa",
+      "bytes": 2321018
+    },
+    {
+      "path": "originals/drive/dungeon-art/panther-01.png",
+      "sha256": "b3df3690aee33c08b391ccca787efdad68e32c5ac4864622f4d46a47b2397a06",
+      "bytes": 2771116
+    },
+    {
+      "path": "originals/drive/dungeon-art/pale-screamer-02.png",
+      "sha256": "a1e0d58e5c9621b7b9b2ef5cb28bb8000ec3fa0b9ed0076fe92f62394f002a8c",
+      "bytes": 2117473
+    },
+    {
+      "path": "originals/drive/dungeon-art/pale-screamer-01.png",
+      "sha256": "e91055080743b99e5b6cc87bfdf6ceb5da793a65e09131b59a730a699e036f32",
+      "bytes": 2684337
+    },
+    {
+      "path": "originals/drive/dungeon-art/painted-phantasm-04.png",
+      "sha256": "06ed7e94647995ba70be9c44094d4960425f86f74211e946ff7a6e7b44d3ca4d",
+      "bytes": 2673859
+    },
+    {
+      "path": "originals/drive/dungeon-art/pactvampire-tob1-2023-04.png",
+      "sha256": "83984b5d46b2ecb7b07a8abb7567952815094e454e589cd7f731ee94b1ffae85",
+      "bytes": 2473619
+    },
+    {
+      "path": "originals/drive/dungeon-art/painted-phantasm-02.png",
+      "sha256": "27f22af21e8126b25d3a3f597d8955f7eaf73acee78a6baf675404f79469952a",
+      "bytes": 3342968
+    },
+    {
+      "path": "originals/drive/dungeon-art/painted-phantasm-03.png",
+      "sha256": "21cea415360837a2b613feedbefc67440310d3e6753f09454f34b60ff2f6054d",
+      "bytes": 2551518
+    },
+    {
+      "path": "originals/drive/dungeon-art/painted-phantasm-01.png",
+      "sha256": "8e9939b5137064219274061ed79647a6713ba398f8ec9d8bb231060ab37c848a",
+      "bytes": 2502475
+    }
+  ]
+}
