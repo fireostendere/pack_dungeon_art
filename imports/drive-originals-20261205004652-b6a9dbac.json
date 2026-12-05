@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/pony-03.png",
+      "sha256": "d42ed9f3b40c52a173c88ada874a79c4da09623bc9c836c2964394511d35c66a",
+      "bytes": 3075247
+    },
+    {
+      "path": "originals/drive/dungeon-art/pony-02.png",
+      "sha256": "2c16ea5f859a5f361095916c5056aa4ffacc75068f7c6dc784ab577adeab86af",
+      "bytes": 2966795
+    },
+    {
+      "path": "originals/drive/dungeon-art/polar-bear-03.png",
+      "sha256": "a25b4c1ea02e26688116c1e3d4cc9cef29ed4f587f70d79652d17ac3bcb5a593",
+      "bytes": 2520756
+    },
+    {
+      "path": "originals/drive/dungeon-art/polar-bear-02.png",
+      "sha256": "7e4e7f559d299dc20a4b89af0034ac23353803c149315eaff5b0dcb63d5b15a3",
+      "bytes": 2504407
+    },
+    {
+      "path": "originals/drive/dungeon-art/pony-01.png",
+      "sha256": "0b6e9d7ab13389eb02405037076c830e99c34c569493c53c222177f513c20eae",
+      "bytes": 2743153
+    },
+    {
+      "path": "originals/drive/dungeon-art/polar-bear-04.png",
+      "sha256": "66796d46e2b4edc38cfc21c00da1cc0f9ff569c0de3679964659ccc07c248555",
+      "bytes": 2558053
+    },
+    {
+      "path": "originals/drive/dungeon-art/polar-bear-01.png",
+      "sha256": "23a121839d8edaa37d5eb23ac6fbe01b13e81985b1ea82167b76337b3fb939bb",
+      "bytes": 2511594
+    },
+    {
+      "path": "originals/drive/dungeon-art/plaresh-04.png",
+      "sha256": "54b698ebb2ea3f78655916dd6089200cc2dd70eda1aa473b831e073cdccdfe14",
+      "bytes": 2685363
+    },
+    {
+      "path": "originals/drive/dungeon-art/pyrite-pile-04.png",
+      "sha256": "d53876527330ae8774006588e6b9e4636981f00fb7eb3c2ad8f462f5c42bdb6c",
+      "bytes": 2579291
+    },
+    {
+      "path": "originals/drive/dungeon-art/plaresh-02.png",
+      "sha256": "5214998201ac335a30513cbd1aff140ddc7133f73a657072893833cc5dcd69c8",
+      "bytes": 2066921
+    },
+    {
+      "path": "originals/drive/dungeon-art/plaresh-03.png",
+      "sha256": "969bbd38f73fd6c9e7510cb59dd90d971ca9b4a2dbf679a75b48ca51461d013d",
+      "bytes": 2485891
+    },
+    {
+      "path": "originals/drive/dungeon-art/plaresh-01.png",
+      "sha256": "9015f1f6d7496b8b90b5b53918a993cf4ad50d71f1f4f161581e112d6d4ef075",
+      "bytes": 2772419
+    }
+  ]
+}
