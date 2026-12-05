@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/winter-wolf-03.png",
+      "sha256": "826c2fedb1f9a02443934c65ddaf0d06cea39a5075dfea08168eedf4d5254990",
+      "bytes": 2868211
+    },
+    {
+      "path": "originals/drive/dungeon-art/tribal-warrior-03.png",
+      "sha256": "2c576fbc18308c0085cc950a3111bdf9e818ac3abdd7117015ee76d808a5f680",
+      "bytes": 2587847
+    },
+    {
+      "path": "originals/drive/dungeon-art/tribal-warrior-02.png",
+      "sha256": "9a5283020d8afe9135b028a02977b34165891124a7ad3cef0d61120c2a61d3f9",
+      "bytes": 2751421
+    },
+    {
+      "path": "originals/drive/dungeon-art/winter-wolf-01.png",
+      "sha256": "78d0bc066cf72fc3b6d5baa178b8dd3833038dfbb4c9cd4395fe0b76d2dea37c",
+      "bytes": 2576604
+    },
+    {
+      "path": "originals/drive/dungeon-art/tribal-warrior-01.png",
+      "sha256": "33c9cdf0ed5ad54c8acf208947716bc12bb5b85a02b308ad41446195561f7157",
+      "bytes": 2833120
+    },
+    {
+      "path": "originals/drive/dungeon-art/tribal-warrior-04.png",
+      "sha256": "2e263d756499de18695655fb97a521a8a1016d74e1ce98c774871779cd732203",
+      "bytes": 3032168
+    },
+    {
+      "path": "originals/drive/dungeon-art/winter-wolf-02.png",
+      "sha256": "b05f88552cea382a6cf853f7ba39f71114a92eb64cdc89672220154fa01ae528",
+      "bytes": 2923210
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-ravens-04.png",
+      "sha256": "440b01fe5344a4d72e251e8e1a9073e00aa7710d43c7d035a35b77e620d53227",
+      "bytes": 2563746
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-bats-03.png",
+      "sha256": "fb8559ac8cfbd5422d7e4bcb12271a7bae9347e5105689aecfa2e691feed02ae",
+      "bytes": 2400844
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-ravens-02.png",
+      "sha256": "c5b5e8d42b33c48e4d72d59c0321d90abbea97b7d4e4cbdb7a3e5bd654127593",
+      "bytes": 2476929
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-ravens-01.png",
+      "sha256": "91757b1ee9d45255846cd790efdf63231f7c8b505b96a1367c28c9e538cb1538",
+      "bytes": 2353549
+    },
+    {
+      "path": "originals/drive/dungeon-art/swarm-of-bats-04.png",
+      "sha256": "fe1303de5371f295242a700bb35749182373a0ba2e230bbdfcf73bb06693f0d7",
+      "bytes": 3110812
+    }
+  ]
+}
