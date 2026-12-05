@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/thrummren-04.png",
+      "sha256": "45f2739ddbf6f41936fe0ca6725beed800c9e0ab2c0e9681491d722b0ec9a2fc",
+      "bytes": 3216307
+    },
+    {
+      "path": "originals/drive/dungeon-art/thrummren-03.png",
+      "sha256": "6fc450e1a51c6fcb721e059c87173d9853aa855a1a0e65a9b4c56e738423e14f",
+      "bytes": 2663675
+    },
+    {
+      "path": "originals/drive/dungeon-art/tormented-qiqirn-01.png",
+      "sha256": "d7bc9e557ae941d93912fcc642939282016483a4b56a65237bcee019c55ced18",
+      "bytes": 2621220
+    },
+    {
+      "path": "originals/drive/dungeon-art/tormented-qiqirn-03.png",
+      "sha256": "ab8158b9da9246df1bbb9303f9ad361a22cdf8f3cd061c5d352aa3dda2652fcc",
+      "bytes": 2724810
+    },
+    {
+      "path": "originals/drive/dungeon-art/thrummren-01.png",
+      "sha256": "12fe7c3ffd08f11cbec6144378c3647dc882f9f2f86e92d4fda4235dfc7b53e0",
+      "bytes": 2775951
+    },
+    {
+      "path": "originals/drive/dungeon-art/tormented-qiqirn-02.png",
+      "sha256": "0b66cddaf0a06c9cff223383a7b1862819fa3315d7235fb9023f23651e816e15",
+      "bytes": 3208500
+    },
+    {
+      "path": "originals/drive/dungeon-art/thrummren-02.png",
+      "sha256": "1a9b50776909168c6f52da3332a932323bda4ed099173ac8da3c62ead03a0d7a",
+      "bytes": 2927812
+    },
+    {
+      "path": "originals/drive/dungeon-art/thin-giant-01.png",
+      "sha256": "cebba798ebe0292f081ab80bdf8c26dfc03ef8ceb75deecf44f70f611e776dee",
+      "bytes": 2266484
+    },
+    {
+      "path": "originals/drive/dungeon-art/tembril-03.png",
+      "sha256": "1d0c7046043669ec12e0abb30689b5d145ab3aced0d0ba2c9a8d29da122ce636",
+      "bytes": 2829199
+    },
+    {
+      "path": "originals/drive/dungeon-art/thin-giant-02.png",
+      "sha256": "eef1c6066ad4a52be028b05a59d6b4b2c1a95d42d48a86adc39b7e3b9e67a6bf",
+      "bytes": 2167651
+    },
+    {
+      "path": "originals/drive/dungeon-art/thin-giant-03.png",
+      "sha256": "b92709d38dee9c18a7e1eccb49a5e2e5d523c3da4e7ee236089818a657030ad8",
+      "bytes": 2382097
+    },
+    {
+      "path": "originals/drive/dungeon-art/thin-giant-04.png",
+      "sha256": "09a245745251fce9ea69f2b4a9760dc3527bd9225cb333901a02dd6d93ff8241",
+      "bytes": 2237485
+    }
+  ]
+}
