@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/owl_giant_bf-01.png",
+      "sha256": "36e4a45a47f3d77f8a4a4da891050fea879565b0bf1e6828defd8544cd4b3454",
+      "bytes": 2971219
+    },
+    {
+      "path": "originals/drive/dungeon-art/owl-02.png",
+      "sha256": "b9507e27569035aeeb3afb5c164422fd3a2a3302ef7b87d67eb37265dceef519",
+      "bytes": 2919641
+    },
+    {
+      "path": "originals/drive/dungeon-art/owl-01.png",
+      "sha256": "3e2a72eeb850ed32bf4b4c5a944981416c43633cc0372e70f473357750fa75a9",
+      "bytes": 2679199
+    },
+    {
+      "path": "originals/drive/dungeon-art/overshadow-04.png",
+      "sha256": "d0d840d8aaef8c5f233772b197246181215e63614d035050f9651f159206b4e0",
+      "bytes": 2579874
+    },
+    {
+      "path": "originals/drive/dungeon-art/overshadow-02.png",
+      "sha256": "b5ea2c1cfd083fb361e24ba803dc388e9449613a264c0f6705bcd70211d70c11",
+      "bytes": 2210947
+    },
+    {
+      "path": "originals/drive/dungeon-art/overshadow-01.png",
+      "sha256": "87d40555467ebae0b155677d6f04118e5c54888ed02addc17782ce22c6908ac3",
+      "bytes": 2591830
+    },
+    {
+      "path": "originals/drive/dungeon-art/overshadow-03.png",
+      "sha256": "1ec03bb603342690ce1b6f9704120759a3eef8604769be113d50c33754ffc445",
+      "bytes": 2152971
+    },
+    {
+      "path": "originals/drive/dungeon-art/ouroboros-04.png",
+      "sha256": "a78bc14fbd88238edafed8d8c7537f23658feb3fffb3dc48cd1c6019fe94e7dd",
+      "bytes": 2684795
+    },
+    {
+      "path": "originals/drive/dungeon-art/ouroboros-03.png",
+      "sha256": "10208bed194661b4c1ed4220e64e1686832910d1421a8a38b695e7a8590d1249",
+      "bytes": 2554860
+    },
+    {
+      "path": "originals/drive/dungeon-art/ouroboros-02.png",
+      "sha256": "af98cfe8e3d8d7c6194b58a6448fb0c26b3df816bfc35b3d20fb46617741a0ee",
+      "bytes": 2635627
+    },
+    {
+      "path": "originals/drive/dungeon-art/ouroboros-01.png",
+      "sha256": "7420982a148998aab9808c8768b050a36dbad10102d568b21d1a1bdf8c3673fa",
+      "bytes": 2785361
+    },
+    {
+      "path": "originals/drive/dungeon-art/ouroban-03.png",
+      "sha256": "1b006002a8ad3d682443b7181d768c056f027b73b7965879f32549b44dbd99c6",
+      "bytes": 2656254
+    }
+  ]
+}
