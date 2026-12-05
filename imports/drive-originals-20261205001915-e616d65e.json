@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/snake-with-a-hundred-mage-hands-03.png",
+      "sha256": "cfab8c331d125c6575e87b419afe0b065b78f6c7cede514b8702d0f4a33ad621",
+      "bytes": 2009272
+    },
+    {
+      "path": "originals/drive/dungeon-art/snake-with-a-hundred-mage-hands-02.png",
+      "sha256": "cf3769c7288a109b91f930fd00a7782e9175fd329c02b65d8b88cb64182b5fb8",
+      "bytes": 2059292
+    },
+    {
+      "path": "originals/drive/dungeon-art/snake-with-a-hundred-mage-hands-01.png",
+      "sha256": "8f5047e0b9e298ca78a01494b0192c17613f0fa6a5f71806207d8f60cc820dea",
+      "bytes": 2331674
+    },
+    {
+      "path": "originals/drive/dungeon-art/silenal-04.png",
+      "sha256": "a82c991d48872a470a3a982f770020c00dd437d7c7f183f866d8be425b6a49c5",
+      "bytes": 2471269
+    },
+    {
+      "path": "originals/drive/dungeon-art/silenal-03.png",
+      "sha256": "29ec141a07cd0b47b4fae95c7afbb219d2c9a8444774e16a53b533345f9728f3",
+      "bytes": 2587315
+    },
+    {
+      "path": "originals/drive/dungeon-art/silenal-02.png",
+      "sha256": "886aa21477bced92f42056e54c4b01fe1e931b1acf9a7559ef2c34af03291292",
+      "bytes": 2929681
+    },
+    {
+      "path": "originals/drive/dungeon-art/silenal-01.png",
+      "sha256": "bc1761b7f4da0f93ff0019a9d0b6b6631e1985766d344544cfdb2f3d5d47fa92",
+      "bytes": 2328108
+    },
+    {
+      "path": "originals/drive/dungeon-art/shurale-04.png",
+      "sha256": "e094f4315fa1289336e2f4c56e354a54bc1d1f96b33b610601aea3c0da6d0488",
+      "bytes": 2461481
+    },
+    {
+      "path": "originals/drive/dungeon-art/shurale-03.png",
+      "sha256": "4f6e8d2e525a37077da3e1a98a3802c30e2f0d9255d0a0874874c1dbfeca31fa",
+      "bytes": 2859015
+    },
+    {
+      "path": "originals/drive/dungeon-art/shurale-02.png",
+      "sha256": "936234d9a21a2d53fedc87561e4ad011f50d6f438c42437f85e5c390ebeee392",
+      "bytes": 2733959
+    },
+    {
+      "path": "originals/drive/dungeon-art/shriekbat-04.png",
+      "sha256": "bd2295427b267403907a4d191bf9dd78a20cd5b2475e3c451a852d27a996658f",
+      "bytes": 2825621
+    },
+    {
+      "path": "originals/drive/dungeon-art/shriekbat-03.png",
+      "sha256": "ea61fc9c9aaf06a6192727dc68c4371f9b9d358fe683091bd1313f9a0e66ad2e",
+      "bytes": 2589838
+    }
+  ]
+}
