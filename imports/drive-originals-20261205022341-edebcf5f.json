@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/planetar-01.png",
+      "sha256": "d2e57318984508eba7d8ef290757e9f05821224ab5b250070f2734ba8e5ec0ee",
+      "bytes": 2696050
+    },
+    {
+      "path": "originals/drive/dungeon-art/plague-spirit-02.png",
+      "sha256": "df31deedeae4cb595f651b4b32f3ff7d62d70249721d54187c9f96b4cd025c23",
+      "bytes": 2726358
+    },
+    {
+      "path": "originals/drive/dungeon-art/plague-spirit-01.png",
+      "sha256": "f0d27ec26e9354e5867d457fcee9d113a3b201be0e821ead1779fe0b0e49a2a4",
+      "bytes": 2372259
+    },
+    {
+      "path": "originals/drive/dungeon-art/pirate-captain-a5e-04.png",
+      "sha256": "44a145fd5dd6af2d75d687b57b5a066fe834a4c832a95da2d20f2a48f9ba81b7",
+      "bytes": 2415715
+    },
+    {
+      "path": "originals/drive/dungeon-art/pirate-captain-a5e-03.png",
+      "sha256": "a6a9a2a0b3ec2eb37a426215cd77f56f67651cfbe0e64e26caf34a42fc99724b",
+      "bytes": 2508993
+    },
+    {
+      "path": "originals/drive/dungeon-art/pirate-captain-a5e-01.png",
+      "sha256": "6224c6dd940de98a296c9afff57bf47426906b8e1b894ae08f68b003e4e419dc",
+      "bytes": 2625384
+    },
+    {
+      "path": "originals/drive/dungeon-art/pirate-captain-a5e-02.png",
+      "sha256": "1c53a80a514c4b008f811545734d8fd17ba810ac3ec1f0d962f99ccf088c9d4f",
+      "bytes": 2694464
+    },
+    {
+      "path": "originals/drive/dungeon-art/pirate-a5e-03.png",
+      "sha256": "789f0df58563962195849af25f29ce03aa96229ece22bae57842946050a0fa5b",
+      "bytes": 2604688
+    },
+    {
+      "path": "originals/drive/dungeon-art/pirate-a5e-04.png",
+      "sha256": "347b77a7dac26806b92509ddfd509108100801af4a1c608c4045f7f2f7a6c0f8",
+      "bytes": 2688530
+    },
+    {
+      "path": "originals/drive/dungeon-art/pirate-a5e-01.png",
+      "sha256": "bbe62c4c53e295bccd38fe920b6afcf13f132af230c19cdf4d9db8a4e2c81931",
+      "bytes": 2375658
+    },
+    {
+      "path": "originals/drive/dungeon-art/pirate-a5e-02.png",
+      "sha256": "d693bdb50e902ced4ebb5ed7cd06959ef6859bb9c0bd9bb8ef6ba8f1f12c87b4",
+      "bytes": 2564384
+    },
+    {
+      "path": "originals/drive/dungeon-art/phase-spider-03.png",
+      "sha256": "11c7922c408ac7d5a0cca8d468235124de485b6ccf3c550349f0b702f6948eff",
+      "bytes": 2955587
+    }
+  ]
+}
