@@ -1,0 +1,19 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/ogrepede-03.png",
+      "sha256": "5f671ddcab79d8561739ac0919f63128417b9fe267be3a9eeb57182f7d61aa4c",
+      "bytes": 2644706
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogrepede-01.png",
+      "sha256": "be62af4646b0cfb7f241a11820c98d6bb50c3e7e8df86558864f6ca57f3251b6",
+      "bytes": 2567370
+    },
+    {
+      "path": "originals/drive/dungeon-art/ogrepede-02.png",
+      "sha256": "ca8be39ba60c186bd9e0191fbef6ffea5c2c4dff96f7ed58ceea571cc9f5f555",
+      "bytes": 2834966
+    }
+  ]
+}
