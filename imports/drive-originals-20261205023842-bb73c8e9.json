@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/ophanim-03.png",
+      "sha256": "ff3f287fed6695b6a3f3287b0e10269994f1ca11ad1eca4e00bd7869b1c6404b",
+      "bytes": 2298268
+    },
+    {
+      "path": "originals/drive/dungeon-art/ophanim-02.png",
+      "sha256": "0eb8d0366de7691000c879e236f671f81de00270d7149067e054c77c5ade9bd6",
+      "bytes": 2639971
+    },
+    {
+      "path": "originals/drive/dungeon-art/ophanim-01.png",
+      "sha256": "5644538f7d9ca285fea47c4957e671bf2587faa8e54d92583c731700b47cf3c4",
+      "bytes": 2233533
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-snow-04.png",
+      "sha256": "ea4eba7d40445c24c147c6d69b0630fdb3bd4e04f755413c1f5e1ae7f9262073",
+      "bytes": 2608144
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-snow-02.png",
+      "sha256": "4c85f355b0f571a8d8c1d3d5ff681a82cc0a100d7b4bff366e72f6b66573b345",
+      "bytes": 2451032
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-snow-03.png",
+      "sha256": "dd0038c1f2864edb0ba1d7af7a5d8d8fac327af1ca88793a0005e08859ff0eaf",
+      "bytes": 2934199
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-snow-01.png",
+      "sha256": "21462e1faa823b4508f23fe471f82c23e69677f61dada46018234a60b9292846",
+      "bytes": 2791780
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-sinoper-04.png",
+      "sha256": "d54ac64703acd9b3d1d1a3a2a0c39cec8cf5f57987deecc5eae8afcfdda396bf",
+      "bytes": 2585788
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-sinoper-02.png",
+      "sha256": "c15fd95db9d00a67fe106db980428dd4876c0683bf5b01f220ad1c0e4ae703a3",
+      "bytes": 2704330
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-sinoper-03.png",
+      "sha256": "219fd46c99391514084c1ca17bb95dd86d94394523b81348ec5f84d5fe30a5bc",
+      "bytes": 2922040
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-sinkhole-04.png",
+      "sha256": "cb188e2fb8c25f4a25daf2062d891738839cc0cd71f1fb8cae33c209cc7b508e",
+      "bytes": 3157646
+    },
+    {
+      "path": "originals/drive/dungeon-art/ooze-sinoper-01.png",
+      "sha256": "6760fd6718270cd75db0809b21d55a23bcb283fa6198c97ae72083a476ba0b9e",
+      "bytes": 2657373
+    }
+  ]
+}
