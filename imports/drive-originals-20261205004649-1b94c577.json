@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/riding-horse-03.png",
+      "sha256": "cc997b1324cfbe6058f6735880b37342aee39f0870be02e149bc23acfac7585d",
+      "bytes": 2946686
+    },
+    {
+      "path": "originals/drive/dungeon-art/riding-horse-02.png",
+      "sha256": "1d61e0ae03b2a7d857f5e4ecfa0554015b368009dab8f287928e0ba56a019737",
+      "bytes": 3006906
+    },
+    {
+      "path": "originals/drive/dungeon-art/riding-horse-01.png",
+      "sha256": "71ec17f0c00c330a765237955faa14ac6058ef59dc9b774d149ba7bcd3f43035",
+      "bytes": 2765111
+    },
+    {
+      "path": "originals/drive/dungeon-art/raven-04.png",
+      "sha256": "5ca90307dedac997fbc787bdd80ada9a3b4fb202e15d9e1815635e2638bf0a6b",
+      "bytes": 2971889
+    },
+    {
+      "path": "originals/drive/dungeon-art/raven-03.png",
+      "sha256": "3f307f959e0180f1a951542394875cf769320fbd29663456e9c8932ff346b340",
+      "bytes": 2351841
+    },
+    {
+      "path": "originals/drive/dungeon-art/raven-02.png",
+      "sha256": "9faf97542d5199c302b00397a6dfaabf3f2ee4e2363780a55eb6428b590e3633",
+      "bytes": 2495875
+    },
+    {
+      "path": "originals/drive/dungeon-art/raven-01.png",
+      "sha256": "96f8d72cc0f5dce98ab93c32382edb6f285e1b67812ea0f3022046e2b35381cc",
+      "bytes": 2379923
+    },
+    {
+      "path": "originals/drive/dungeon-art/quipper-04.png",
+      "sha256": "b25d36fef0737809429e658278aff43a072b35c762e40f82b5cf82d7fb0d9591",
+      "bytes": 2434910
+    },
+    {
+      "path": "originals/drive/dungeon-art/quipper-03.png",
+      "sha256": "7f5c7c7c82fda1c228c25792edc694cd7ee8a4af3164bb7a4ceaef80857c5701",
+      "bytes": 2852344
+    },
+    {
+      "path": "originals/drive/dungeon-art/pony-04.png",
+      "sha256": "94e77ec506e7fb5732d748a1fdc030368cd73e662ef9905c17d36b3970387149",
+      "bytes": 2614036
+    },
+    {
+      "path": "originals/drive/dungeon-art/quipper-02.png",
+      "sha256": "685e697b520e6feda14abad142d1b019ac93afa4ce98649212806e84fee01d29",
+      "bytes": 2511455
+    },
+    {
+      "path": "originals/drive/dungeon-art/quipper-01.png",
+      "sha256": "28c450e148ea16e81d0831498038311d8b1dd874fb2f4d0d1f37087dbb74346d",
+      "bytes": 2366105
+    }
+  ]
+}
