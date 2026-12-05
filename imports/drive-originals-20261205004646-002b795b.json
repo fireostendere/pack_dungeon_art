@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/scorpion-03.png",
+      "sha256": "589f89572e3d3918aed2d83c31e24145a6e16e196bc83b87852a3bfff3a8351f",
+      "bytes": 2517905
+    },
+    {
+      "path": "originals/drive/dungeon-art/scorpion-02.png",
+      "sha256": "561bff8a18da3b4952057afb2a3018be18b59e1612c6fa0e502031fea35b00c9",
+      "bytes": 2587182
+    },
+    {
+      "path": "originals/drive/dungeon-art/saber-toothed-tiger-02.png",
+      "sha256": "928a429028a403cadeb8386e5ae6faccfdb76ad4c7e825ee878832f81b149a83",
+      "bytes": 3013276
+    },
+    {
+      "path": "originals/drive/dungeon-art/saber-toothed-tiger-04.png",
+      "sha256": "1dc0bafba13a9bdfb6a1e54eb964f8edd9bf5f6d378a5e0a78b42b8bca61703a",
+      "bytes": 2730475
+    },
+    {
+      "path": "originals/drive/dungeon-art/saber-toothed-tiger-03.png",
+      "sha256": "10ab23c1bb377a4639bc01ca9ab0694af5200160216cbb0d4427f04f69578cd6",
+      "bytes": 3045101
+    },
+    {
+      "path": "originals/drive/dungeon-art/scorpion-01.png",
+      "sha256": "75d54b66967c2e693753e19654097e56c042b7478b12ba8e632d2df60c3caed8",
+      "bytes": 2692908
+    },
+    {
+      "path": "originals/drive/dungeon-art/saber-toothed-tiger-01.png",
+      "sha256": "329c57225e184685e4fe8566a080c4fa499d87e3a973d2ccf4fb98f599e66428",
+      "bytes": 2814960
+    },
+    {
+      "path": "originals/drive/dungeon-art/reef-shark-04.png",
+      "sha256": "01772f6ac003314e942f72f9a5c21bf2cca8cd39fef2dab84a75ec92e238d242",
+      "bytes": 2774959
+    },
+    {
+      "path": "originals/drive/dungeon-art/reef-shark-01.png",
+      "sha256": "5a778428b0e93ef51dfd4b4b079b60856d21d8ae7b1b14176122a6c66df864bd",
+      "bytes": 2874883
+    },
+    {
+      "path": "originals/drive/dungeon-art/reef-shark-03.png",
+      "sha256": "cb5826415c16717d1df487c13222d489c0da2edd39059d49f3698876abbb67b8",
+      "bytes": 2979523
+    },
+    {
+      "path": "originals/drive/dungeon-art/riding-horse-04.png",
+      "sha256": "38a09a250c64a928b67ba1fb34f34498dd2d404726dfa73d1181cfbd8e70a299",
+      "bytes": 2674393
+    },
+    {
+      "path": "originals/drive/dungeon-art/reef-shark-02.png",
+      "sha256": "5182e786c558c47388a8ced16ad6c70e9811ef273f1f943843ce576f8a32ce14",
+      "bytes": 2429377
+    }
+  ]
+}
