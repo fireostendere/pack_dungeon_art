@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/orc_warlord_bf-03.png",
+      "sha256": "df5edf1e16f69e0ef949474bba2fe82557c596ae53650ad9d1943385f94dfe1f",
+      "bytes": 2420773
+    },
+    {
+      "path": "originals/drive/dungeon-art/orc_warlord_bf-01.png",
+      "sha256": "41edd5814ec622c4810f4ba32763be428e6d80cebffd6b0bf0a0633b58ea6f8f",
+      "bytes": 2562460
+    },
+    {
+      "path": "originals/drive/dungeon-art/orc_warlord_bf-02.png",
+      "sha256": "ea31b66f54c93a557509a0e69faafc40b67ccd1bd873e22838771c6b4a9c35d8",
+      "bytes": 2770218
+    },
+    {
+      "path": "originals/drive/dungeon-art/orc-04.png",
+      "sha256": "19de5c9168a9cdf711e272bb0c44fd0deb207963c1f6b96496bffc5bddc7076e",
+      "bytes": 2885157
+    },
+    {
+      "path": "originals/drive/dungeon-art/orc-03.png",
+      "sha256": "a0c4da5e9388e4413f14d87a36d98e4c0f4c6ef8dcf4f468b42dd32db9f07fe4",
+      "bytes": 3113241
+    },
+    {
+      "path": "originals/drive/dungeon-art/orc-02.png",
+      "sha256": "1bfe12c5bba53a9a34ac0116fb04d15ba8ae923ed4ff3df4048d37cd7fa0cc9e",
+      "bytes": 2470639
+    },
+    {
+      "path": "originals/drive/dungeon-art/orc-01.png",
+      "sha256": "fe2d8f7508455241c549056a3c95ca90be5d44a92bca7a1d5ac7afe7ec43ed14",
+      "bytes": 2665517
+    },
+    {
+      "path": "originals/drive/dungeon-art/ophio-fungus-04.png",
+      "sha256": "756037fcd0ae3c779b5def91787ed1f5b2948225e1f1716201f9529e3caf9f29",
+      "bytes": 3130238
+    },
+    {
+      "path": "originals/drive/dungeon-art/ophio-fungus-03.png",
+      "sha256": "b153992aa8fb1739aa1b7763ef1b07a07cb08d4e340756f666d0406a1741c443",
+      "bytes": 3193810
+    },
+    {
+      "path": "originals/drive/dungeon-art/ophio-fungus-02.png",
+      "sha256": "e56827f435387edfa0a05382c56a71f6d25bb83489b886c4242a858c5393d7f4",
+      "bytes": 3376678
+    },
+    {
+      "path": "originals/drive/dungeon-art/ophio-fungus-01.png",
+      "sha256": "280ab6453a52c75e456adc33c412e6d080adaa8975c1dacad3dff957eecc5a61",
+      "bytes": 3417897
+    },
+    {
+      "path": "originals/drive/dungeon-art/ophanim-04.png",
+      "sha256": "ad646faf871224d078337f2bd36d2582eb4dbd0b72d37b9f04b855c9c49d7cb2",
+      "bytes": 2709639
+    }
+  ]
+}
