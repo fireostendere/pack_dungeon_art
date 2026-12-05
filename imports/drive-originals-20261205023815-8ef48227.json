@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "path": "originals/drive/dungeon-art/parzzval-02.png",
+      "sha256": "a21c34a84d92771a42160f3b05cb3464267d3c89a4235e91a4199f2a0017d8c8",
+      "bytes": 2809265
+    },
+    {
+      "path": "originals/drive/dungeon-art/paper-golem-swarm-04.png",
+      "sha256": "ca072f17b58bfde47305d3a64e49aafb0fe529aed180c14bbb5a450e654f6f9e",
+      "bytes": 2264696
+    },
+    {
+      "path": "originals/drive/dungeon-art/paper-golem-swarm-02.png",
+      "sha256": "1de02e21a70cc5d75b3b63b43fe14f4e08405a085a9ea67eccfff901dbed069b",
+      "bytes": 2465062
+    },
+    {
+      "path": "originals/drive/dungeon-art/parzzval-03.png",
+      "sha256": "70139c8f8b339d65b9aed69c7bfbe336e1c9bb2a798fd2403b4bc2a44b086307",
+      "bytes": 2539279
+    },
+    {
+      "path": "originals/drive/dungeon-art/paper-golem-swarm-01.png",
+      "sha256": "ead998d48ee81ac3d9598c625a6a4942d81ba6f2b9c7b5a21e7132d66a82a4d8",
+      "bytes": 2399216
+    },
+    {
+      "path": "originals/drive/dungeon-art/paper-golem-swarm-03.png",
+      "sha256": "d2580feaa830aae279249c3d2a64a0ff667fe01e4017ff52314bbcef9cf6498e",
+      "bytes": 2661156
+    },
+    {
+      "path": "originals/drive/dungeon-art/parzzval-01.png",
+      "sha256": "22f91c36c73d2b8dc419ae2c94b70837738a014cb3e83063e702a9f558b4db67",
+      "bytes": 2819882
+    },
+    {
+      "path": "originals/drive/dungeon-art/paper-golem-04.png",
+      "sha256": "133240cfd406825661ce0267648c872ee86349e5fc455d6bdb3271e6a447903c",
+      "bytes": 1867917
+    },
+    {
+      "path": "originals/drive/dungeon-art/paper-golem-03.png",
+      "sha256": "ec6f5dc699e73a805bc5af0147fee04f2eecb43a0b44d4720950217059a34fc3",
+      "bytes": 2036491
+    },
+    {
+      "path": "originals/drive/dungeon-art/panther-04.png",
+      "sha256": "a4b05078040b9b7477ff3558be3a006479e333c22199b07fc831c86d910e8283",
+      "bytes": 2482338
+    },
+    {
+      "path": "originals/drive/dungeon-art/paper-golem-01.png",
+      "sha256": "5ea8ed00df4265e2e2e6f68b93e46605d195f7df494cbaf4f27dcb6b0c4c3ff2",
+      "bytes": 2053820
+    },
+    {
+      "path": "originals/drive/dungeon-art/paper-golem-02.png",
+      "sha256": "16d74cc1dd8c88faaa713be2f3fd5dd0473253e5daccd2019c8403b12ca9e867",
+      "bytes": 2076967
+    }
+  ]
+}
