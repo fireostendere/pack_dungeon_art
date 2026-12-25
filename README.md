@@ -2,7 +2,7 @@
 
 ## 3D figures (2026-12-25)
 
-415 baked parts and 375 stills of the game's 3D figures: 328 creatures and the heroes of
+450 baked parts and 434 stills of the game's 3D figures: 387 creatures and the heroes of
 32 peoples, in [public/assets/figures/](public/assets/figures/). They are sculpted, painted and
 baked by the game's own code (`src/lib/creatures3d` in `fireostendere/dungeon_master`), without
 outside models or image generators. `manifest.json` lists every file with its SHA-256; the game
