@@ -1,13 +1,14 @@
 # Dungeon art library
 
-## 3D figures (2026-12-25)
+## 3D figures (2026-12-28)
 
-496 baked parts and 480 stills of the game's 3D figures: 433 creatures and the heroes of
-32 peoples, in [public/assets/figures/](public/assets/figures/). They are sculpted, painted and
-baked by the game's own code (`src/lib/creatures3d` in `fireostendere/dungeon_master`), without
-outside models or image generators. `manifest.json` lists every file with its SHA-256; the game
-takes parts from here on demand. The folder is written whole by `scripts/pack-figures.mjs` of the
-game, so do not edit it by hand.
+1133 baked parts and 480 stills of the game's 3D figures: 433 creatures, the heroes of 32 peoples,
+and what heroes wear and hold (13 kinds of armour cut for 21 builds, weapons, shields, headwear,
+masks, cloaks and jewellery), in [public/assets/figures/](public/assets/figures/). They are
+sculpted, painted and baked by the game's own code (`src/lib/creatures3d` in
+`fireostendere/dungeon_master`), without outside models or image generators. `manifest.json` lists
+every file with its SHA-256; the game takes parts from here on demand. The folder is written whole
+by `scripts/pack-figures.mjs` of the game, so do not edit it by hand.
 
 ## Silver Dragon Wyrmling (2026-10-25)
 
